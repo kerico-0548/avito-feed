@@ -333,9 +333,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8262775097,
-      "bid_rub": 130,
-      "daily_limit_rub": 390,
-      "pricing": "tutoring_minus5_20261129",
+      "bid_rub": 140,
+      "daily_limit_rub": 420,
+      "pricing": "selective_tutoring_20261202",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-novosibirsk-1"
@@ -347,9 +347,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8294423893,
-      "bid_rub": 135,
-      "daily_limit_rub": 405,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 100,
+      "daily_limit_rub": 300,
+      "pricing": "selective_tutoring_20261202",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-ekaterinburg-1"
@@ -445,9 +445,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8437094817,
-      "bid_rub": 135,
-      "daily_limit_rub": 405,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 120,
+      "daily_limit_rub": 360,
+      "pricing": "selective_tutoring_20261202",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-samara-1"
@@ -487,9 +487,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8491637725,
-      "bid_rub": 110,
-      "daily_limit_rub": 330,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 100,
+      "daily_limit_rub": 300,
+      "pricing": "selective_tutoring_20261202",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-voronezh-1"
@@ -515,9 +515,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8577474886,
-      "bid_rub": 135,
-      "daily_limit_rub": 405,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 125,
+      "daily_limit_rub": 375,
+      "pricing": "selective_tutoring_20261202",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-volgograd-1"
@@ -706,9 +706,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8502118962,
-      "bid_rub": 95,
-      "daily_limit_rub": 285,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 105,
+      "daily_limit_rub": 315,
+      "pricing": "selective_tutoring_20261202",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r29",
@@ -1028,9 +1028,9 @@
       "was_active": false,
       "restored": false,
       "avito_id": 8495421587,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 80,
+      "daily_limit_rub": 240,
+      "pricing": "selective_tutoring_20261202",
       "autoload_id": "tutoring-top50-20261111-r49",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
       "base_minimum_rub": 25.5
@@ -4261,6 +4261,246 @@
       "daily_limit_rub": null,
       "pricing": "base_minimum_verified",
       "publication_state": "active"
+    },
+    {
+      "autoload_id": "ml-20261202b-r121",
+      "rank": 121,
+      "city": "Копейск",
+      "population": 143800,
+      "direction": "ml",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "ml-20261202b-r123",
+      "rank": 123,
+      "city": "Пятигорск",
+      "population": 142900,
+      "direction": "ml",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "ml-20261202b-r125",
+      "rank": 125,
+      "city": "Майкоп",
+      "population": 137900,
+      "direction": "ml",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "ml-20261202b-r127",
+      "rank": 127,
+      "city": "Нефтекамск",
+      "population": 133900,
+      "direction": "ml",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "ml-20261202b-r128",
+      "rank": 128,
+      "city": "Находка",
+      "population": 133900,
+      "direction": "ml",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "ml-20261202b-r129",
+      "rank": 129,
+      "city": "Каспийск",
+      "population": 133100,
+      "direction": "ml",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "ml-20261202b-r130",
+      "rank": 130,
+      "city": "Обнинск",
+      "population": 133000,
+      "direction": "ml",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "ml-20261202b-r131",
+      "rank": 131,
+      "city": "Березники",
+      "population": 132800,
+      "direction": "ml",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "ml-20261202b-r133",
+      "rank": 133,
+      "city": "Кызыл",
+      "population": 132000,
+      "direction": "ml",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "ml-20261202b-r134",
+      "rank": 134,
+      "city": "Дербент",
+      "population": 128100,
+      "direction": "ml",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "programming-20261202b-r117",
+      "rank": 117,
+      "city": "Северодвинск",
+      "population": 155400,
+      "direction": "programming",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "programming-20261202b-r118",
+      "rank": 118,
+      "city": "Керчь",
+      "population": 151100,
+      "direction": "programming",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "programming-20261202b-r119",
+      "rank": 119,
+      "city": "Миасс",
+      "population": 146700,
+      "direction": "programming",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "programming-20261202b-r120",
+      "rank": 120,
+      "city": "Салават",
+      "population": 145000,
+      "direction": "programming",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "programming-20261202b-r121",
+      "rank": 121,
+      "city": "Копейск",
+      "population": 143800,
+      "direction": "programming",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "programming-20261202b-r123",
+      "rank": 123,
+      "city": "Пятигорск",
+      "population": 142900,
+      "direction": "programming",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "programming-20261202b-r125",
+      "rank": 125,
+      "city": "Майкоп",
+      "population": 137900,
+      "direction": "programming",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "programming-20261202b-r127",
+      "rank": 127,
+      "city": "Нефтекамск",
+      "population": 133900,
+      "direction": "programming",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "programming-20261202b-r128",
+      "rank": 128,
+      "city": "Находка",
+      "population": 133900,
+      "direction": "programming",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
+    },
+    {
+      "autoload_id": "programming-20261202b-r129",
+      "rank": 129,
+      "city": "Каспийск",
+      "population": 133100,
+      "direction": "programming",
+      "avito_id": null,
+      "kind": "new",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification"
     }
   ],
   "pending_publication_time_moscow": null,
@@ -4298,7 +4538,7 @@
     "updated_on": "2026-11-13",
     "pricing": "base_minimum_without_daily_limit"
   },
-  "verified_at_moscow": "2026-12-02T19:10:30+03:00",
+  "verified_at_moscow": "2026-12-02T20:44:33+03:00",
   "manual_pricing_count": 172,
   "base_minimum_exceptions_count": 4,
   "active_count": 287,
@@ -16640,5 +16880,248 @@
         "base_minimum_rub": 12.2
       }
     }
+  },
+  "selective_tutoring_20261202": {
+    "items": [
+      {
+        "city": "Волгоград",
+        "avito_id": 8577474886,
+        "before_bid_rub": 135,
+        "bid_rub": 125,
+        "daily_limit_rub": 375
+      },
+      {
+        "city": "Набережные Челны",
+        "avito_id": 8502118962,
+        "before_bid_rub": 95,
+        "bid_rub": 105,
+        "daily_limit_rub": 315
+      },
+      {
+        "city": "Магнитогорск",
+        "avito_id": 8495421587,
+        "before_bid_rub": 70,
+        "bid_rub": 80,
+        "daily_limit_rub": 240
+      },
+      {
+        "city": "Воронеж",
+        "avito_id": 8491637725,
+        "before_bid_rub": 110,
+        "bid_rub": 100,
+        "daily_limit_rub": 300
+      },
+      {
+        "city": "Самара",
+        "avito_id": 8437094817,
+        "before_bid_rub": 135,
+        "bid_rub": 120,
+        "daily_limit_rub": 360
+      },
+      {
+        "city": "Екатеринбург",
+        "avito_id": 8294423893,
+        "before_bid_rub": 135,
+        "bid_rub": 100,
+        "daily_limit_rub": 300
+      },
+      {
+        "city": "Новосибирск",
+        "avito_id": 8262775097,
+        "before_bid_rub": 130,
+        "bid_rub": 140,
+        "daily_limit_rub": 420
+      }
+    ],
+    "one_time": true,
+    "verified_at_moscow": "2026-12-02T20:44:33+03:00"
+  },
+  "expansion20_followup_20261202": {
+    "state": "ready_to_upload",
+    "population_source": "https://www.mojgorod.ru/cities/pop2025_3.html",
+    "additions": [
+      {
+        "autoload_id": "ml-20261202b-r121",
+        "rank": 121,
+        "city": "Копейск",
+        "population": 143800,
+        "direction": "ml",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "ml-20261202b-r123",
+        "rank": 123,
+        "city": "Пятигорск",
+        "population": 142900,
+        "direction": "ml",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "ml-20261202b-r125",
+        "rank": 125,
+        "city": "Майкоп",
+        "population": 137900,
+        "direction": "ml",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "ml-20261202b-r127",
+        "rank": 127,
+        "city": "Нефтекамск",
+        "population": 133900,
+        "direction": "ml",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "ml-20261202b-r128",
+        "rank": 128,
+        "city": "Находка",
+        "population": 133900,
+        "direction": "ml",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "ml-20261202b-r129",
+        "rank": 129,
+        "city": "Каспийск",
+        "population": 133100,
+        "direction": "ml",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "ml-20261202b-r130",
+        "rank": 130,
+        "city": "Обнинск",
+        "population": 133000,
+        "direction": "ml",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "ml-20261202b-r131",
+        "rank": 131,
+        "city": "Березники",
+        "population": 132800,
+        "direction": "ml",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "ml-20261202b-r133",
+        "rank": 133,
+        "city": "Кызыл",
+        "population": 132000,
+        "direction": "ml",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "ml-20261202b-r134",
+        "rank": 134,
+        "city": "Дербент",
+        "population": 128100,
+        "direction": "ml",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "programming-20261202b-r117",
+        "rank": 117,
+        "city": "Северодвинск",
+        "population": 155400,
+        "direction": "programming",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "programming-20261202b-r118",
+        "rank": 118,
+        "city": "Керчь",
+        "population": 151100,
+        "direction": "programming",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "programming-20261202b-r119",
+        "rank": 119,
+        "city": "Миасс",
+        "population": 146700,
+        "direction": "programming",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "programming-20261202b-r120",
+        "rank": 120,
+        "city": "Салават",
+        "population": 145000,
+        "direction": "programming",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "programming-20261202b-r121",
+        "rank": 121,
+        "city": "Копейск",
+        "population": 143800,
+        "direction": "programming",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "programming-20261202b-r123",
+        "rank": 123,
+        "city": "Пятигорск",
+        "population": 142900,
+        "direction": "programming",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "programming-20261202b-r125",
+        "rank": 125,
+        "city": "Майкоп",
+        "population": 137900,
+        "direction": "programming",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "programming-20261202b-r127",
+        "rank": 127,
+        "city": "Нефтекамск",
+        "population": 133900,
+        "direction": "programming",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "programming-20261202b-r128",
+        "rank": 128,
+        "city": "Находка",
+        "population": 133900,
+        "direction": "programming",
+        "avito_id": null,
+        "kind": "new"
+      },
+      {
+        "autoload_id": "programming-20261202b-r129",
+        "rank": 129,
+        "city": "Каспийск",
+        "population": 133100,
+        "direction": "programming",
+        "avito_id": null,
+        "kind": "new"
+      }
+    ],
+    "base_limit_rub": 25,
+    "prepared_at": "2026-12-02T20:44:51+03:00"
   }
 }

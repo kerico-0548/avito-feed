@@ -81,8 +81,8 @@
     "city": "Новосибирск",
     "avito_id": 8262775097,
     "promo": {
-      "bid": 130,
-      "daily_limit": 390
+      "bid": 140,
+      "daily_limit": 420
     },
     "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
   },
@@ -103,8 +103,8 @@
     "city": "Екатеринбург",
     "avito_id": 8294423893,
     "promo": {
-      "bid": 135,
-      "daily_limit": 405
+      "bid": 100,
+      "daily_limit": 300
     },
     "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
   },
@@ -158,8 +158,8 @@
     "city": "Самара",
     "avito_id": 8437094817,
     "promo": {
-      "bid": 135,
-      "daily_limit": 405
+      "bid": 120,
+      "daily_limit": 360
     },
     "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
   },
@@ -180,8 +180,8 @@
     "city": "Воронеж",
     "avito_id": 8491637725,
     "promo": {
-      "bid": 110,
-      "daily_limit": 330
+      "bid": 100,
+      "daily_limit": 300
     },
     "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
   },
@@ -202,8 +202,8 @@
     "city": "Волгоград",
     "avito_id": 8577474886,
     "promo": {
-      "bid": 135,
-      "daily_limit": 405
+      "bid": 125,
+      "daily_limit": 375
     },
     "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
   },
@@ -1397,8 +1397,8 @@
     "date_begin": "2026-11-11T17:00:00+03:00",
     "avito_id": 8502118962,
     "promo": {
-      "bid": 95,
-      "daily_limit": 285
+      "bid": 105,
+      "daily_limit": 315
     },
     "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
   },
@@ -1638,8 +1638,8 @@
     "note": "Дополнительные 10 размещений, минимальная ручная ставка и лимит ×3, не менее 50 ₽; запрос 11.11.2026; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
     "avito_id": 8495421587,
     "promo": {
-      "bid": 70,
-      "daily_limit": 210
+      "bid": 80,
+      "daily_limit": 240
     }
   },
   {
@@ -3780,5 +3780,145 @@
     "date_begin": "2026-12-02T19:17:26+03:00",
     "promo": null,
     "avito_id": 8444740394
+  },
+  {
+    "id": "ml-20261202b-r121",
+    "direction": "ml",
+    "city": "Копейск",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261202b-r123",
+    "direction": "ml",
+    "city": "Пятигорск",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261202b-r125",
+    "direction": "ml",
+    "city": "Майкоп",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261202b-r127",
+    "direction": "ml",
+    "city": "Нефтекамск",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261202b-r128",
+    "direction": "ml",
+    "city": "Находка",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261202b-r129",
+    "direction": "ml",
+    "city": "Каспийск",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261202b-r130",
+    "direction": "ml",
+    "city": "Обнинск",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261202b-r131",
+    "direction": "ml",
+    "city": "Березники",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261202b-r133",
+    "direction": "ml",
+    "city": "Кызыл",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261202b-r134",
+    "direction": "ml",
+    "city": "Дербент",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202b-r117",
+    "direction": "programming",
+    "city": "Северодвинск",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202b-r118",
+    "direction": "programming",
+    "city": "Керчь",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202b-r119",
+    "direction": "programming",
+    "city": "Миасс",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202b-r120",
+    "direction": "programming",
+    "city": "Салават",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202b-r121",
+    "direction": "programming",
+    "city": "Копейск",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202b-r123",
+    "direction": "programming",
+    "city": "Пятигорск",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202b-r125",
+    "direction": "programming",
+    "city": "Майкоп",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202b-r127",
+    "direction": "programming",
+    "city": "Нефтекамск",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202b-r128",
+    "direction": "programming",
+    "city": "Находка",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202b-r129",
+    "direction": "programming",
+    "city": "Каспийск",
+    "date_begin": "2026-12-02T20:44:51+03:00",
+    "promo": null
   }
 ]
