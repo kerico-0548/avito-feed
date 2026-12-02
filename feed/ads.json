@@ -3786,139 +3786,159 @@
     "direction": "ml",
     "city": "Копейск",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8468735151
   },
   {
     "id": "ml-20261202b-r123",
     "direction": "ml",
     "city": "Пятигорск",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8567553287
   },
   {
     "id": "ml-20261202b-r125",
     "direction": "ml",
     "city": "Майкоп",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8555336715
   },
   {
     "id": "ml-20261202b-r127",
     "direction": "ml",
     "city": "Нефтекамск",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8477995133
   },
   {
     "id": "ml-20261202b-r128",
     "direction": "ml",
     "city": "Находка",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8652995055
   },
   {
     "id": "ml-20261202b-r129",
     "direction": "ml",
     "city": "Каспийск",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8541479320
   },
   {
     "id": "ml-20261202b-r130",
     "direction": "ml",
     "city": "Обнинск",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8537640574
   },
   {
     "id": "ml-20261202b-r131",
     "direction": "ml",
     "city": "Березники",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8672876780
   },
   {
     "id": "ml-20261202b-r133",
     "direction": "ml",
     "city": "Кызыл",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8527559945
   },
   {
     "id": "ml-20261202b-r134",
     "direction": "ml",
     "city": "Дербент",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8504732028
   },
   {
     "id": "programming-20261202b-r117",
     "direction": "programming",
     "city": "Северодвинск",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8466471895
   },
   {
     "id": "programming-20261202b-r118",
     "direction": "programming",
     "city": "Керчь",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8486460299
   },
   {
     "id": "programming-20261202b-r119",
     "direction": "programming",
     "city": "Миасс",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8585240858
   },
   {
     "id": "programming-20261202b-r120",
     "direction": "programming",
     "city": "Салават",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8533218888
   },
   {
     "id": "programming-20261202b-r121",
     "direction": "programming",
     "city": "Копейск",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8581137135
   },
   {
     "id": "programming-20261202b-r123",
     "direction": "programming",
     "city": "Пятигорск",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8506379779
   },
   {
     "id": "programming-20261202b-r125",
     "direction": "programming",
     "city": "Майкоп",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8537251142
   },
   {
     "id": "programming-20261202b-r127",
     "direction": "programming",
     "city": "Нефтекамск",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8494169828
   },
   {
     "id": "programming-20261202b-r128",
     "direction": "programming",
     "city": "Находка",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8554829422
   },
   {
     "id": "programming-20261202b-r129",
     "direction": "programming",
     "city": "Каспийск",
     "date_begin": "2026-12-02T20:44:51+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8516708332
   }
 ]
