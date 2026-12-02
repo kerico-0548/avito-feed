@@ -115,6 +115,8 @@ def main():
             fields["AvitoId"] = ad["avito_id"]
         if "date_begin" in ad:
             fields["DateBegin"] = ad["date_begin"]
+        if "date_end" in ad:
+            fields["DateEnd"] = ad["date_end"]
         x = "  <Ad>\n"
         for k, v in fields.items():
             if isinstance(v, list):
