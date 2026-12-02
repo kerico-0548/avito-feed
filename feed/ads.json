@@ -2663,7 +2663,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top60-20261122-r57",
@@ -2694,7 +2696,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top60-20261122-r59",
@@ -2951,7 +2955,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top80-20261123-r62",
@@ -2982,7 +2988,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top80-20261123-r64",
@@ -3013,7 +3021,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top80-20261123-r66",
@@ -3033,7 +3043,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top80-20261123-r67",
@@ -3086,7 +3098,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top80-20261123-r71",
@@ -3135,7 +3149,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top80-20261123-r75",
@@ -3379,7 +3395,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261126-r85",
@@ -3441,7 +3459,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261126-r92",
@@ -3496,7 +3516,9 @@
       "Place": "Удалённо",
       "Format": "Онлайн с преподавателем",
       "Classes": "Индивидуальные"
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261126-r98",
@@ -3650,6 +3672,83 @@
     "direction": "programming",
     "city": "Уссурийск",
     "date_begin": "2026-12-02T19:10:51+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r105",
+    "direction": "programming",
+    "city": "Норильск",
+    "date_begin": "2026-12-02T19:17:26+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r106",
+    "direction": "programming",
+    "city": "Прокопьевск",
+    "date_begin": "2026-12-02T19:17:26+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r107",
+    "direction": "programming",
+    "city": "Рыбинск",
+    "date_begin": "2026-12-02T19:17:26+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r108",
+    "direction": "programming",
+    "city": "Альметьевск",
+    "date_begin": "2026-12-02T19:17:26+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r109",
+    "direction": "programming",
+    "city": "Волгодонск",
+    "date_begin": "2026-12-02T19:17:26+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r110",
+    "direction": "programming",
+    "city": "Петропавловск-Камчатский",
+    "date_begin": "2026-12-02T19:17:26+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r111",
+    "direction": "programming",
+    "city": "Хасавюрт",
+    "date_begin": "2026-12-02T19:17:26+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r112",
+    "direction": "programming",
+    "city": "Новочеркасск",
+    "date_begin": "2026-12-02T19:17:26+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r113",
+    "direction": "programming",
+    "city": "Каменск-Уральский",
+    "date_begin": "2026-12-02T19:17:26+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r114",
+    "direction": "programming",
+    "city": "Сызрань",
+    "date_begin": "2026-12-02T19:17:26+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261202-r116",
+    "direction": "programming",
+    "city": "Златоуст",
+    "date_begin": "2026-12-02T19:17:26+03:00",
     "promo": null
   }
 ]
