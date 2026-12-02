@@ -2010,7 +2010,7 @@
       "publication_hold": true,
       "publication_disabled": true,
       "publication_state": "pending_unpublication",
-      "date_end": "2026-12-01"
+      "exclude_from_feed": true
     },
     {
       "autoload_id": "tutoring-top75-20261113-r72",
@@ -15128,6 +15128,7 @@
     "previous_date_begin": "2026-11-13T00:40:29+03:00",
     "state": "pending_unpublication",
     "requested_at": "2026-12-02T17:55:28+03:00",
-    "date_end": "2026-12-01"
+    "previous_attempt_date_end": "2026-12-01",
+    "exclude_from_feed": true
   }
 }

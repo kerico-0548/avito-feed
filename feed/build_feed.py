@@ -68,6 +68,8 @@ def main():
     policy = json.loads(policy_path.read_text(encoding="utf-8")) if policy_path.exists() else {}
     excluded_pairs = {(x["direction"], x["city"]) for x in policy.get("permanent_exclusions", [])}
     for ad in ads:
+        if ad.get("exclude_from_feed"):
+            continue
         aid, d = ad["id"], ad["direction"]
         # Retain history while preventing publication even under a new ID.
         if ad.get("permanently_excluded") or (d, ad["city"]) in excluded_pairs:
@@ -115,8 +117,6 @@ def main():
             fields["AvitoId"] = ad["avito_id"]
         if "date_begin" in ad:
             fields["DateBegin"] = ad["date_begin"]
-        if "date_end" in ad:
-            fields["DateEnd"] = ad["date_end"]
         x = "  <Ad>\n"
         for k, v in fields.items():
             if isinstance(v, list):
