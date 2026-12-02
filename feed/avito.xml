@@ -7240,7 +7240,7 @@
     <Address>Йошкар-Ола</Address>
     <ContactMethod>По телефону и в сообщениях</ContactMethod>
     <AvitoId>8589507396</AvitoId>
-    <DateBegin>2026-11-13T00:40:29+03:00</DateBegin>
+    <DateBegin>2030-01-01</DateBegin>
     <PriceList>
       <Service><ServiceName>Подготовка к ЕГЭ</ServiceName><ServiceTitle></ServiceTitle><ServicePrice>1500</ServicePrice><ServiceStartingPrice>Нет</ServiceStartingPrice><ServicePriceType>за услугу</ServicePriceType></Service>
       <Service><ServiceName>Подготовка к ОГЭ</ServiceName><ServiceTitle></ServiceTitle><ServicePrice>1500</ServicePrice><ServiceStartingPrice>Нет</ServiceStartingPrice><ServicePriceType>за услугу</ServicePriceType></Service>

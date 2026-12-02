@@ -1946,13 +1946,14 @@
     "id": "tutoring-top75-20261113-r71",
     "direction": "tutoring",
     "city": "Йошкар-Ола",
-    "date_begin": "2026-11-13T00:40:29+03:00",
+    "date_begin": "2030-01-01",
     "promo": {
       "bid": 75,
       "daily_limit": 225
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8589507396
+    "avito_id": 8589507396,
+    "publication_disabled": true
   },
   {
     "id": "tutoring-top75-20261113-r72",
