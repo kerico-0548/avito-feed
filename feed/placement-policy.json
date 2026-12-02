@@ -2009,8 +2009,9 @@
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication",
-      "exclude_from_feed": true
+      "publication_state": "unpublished",
+      "exclude_from_feed": true,
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r72",
@@ -3863,10 +3864,10 @@
     "updated_on": "2026-11-13",
     "pricing": "base_minimum_without_daily_limit"
   },
-  "verified_at_moscow": "2026-11-29T19:16:26+03:00",
+  "verified_at_moscow": "2026-12-02T18:09:17+03:00",
   "manual_pricing_count": 172,
   "base_minimum_exceptions_count": 4,
-  "active_count": 225,
+  "active_count": 257,
   "unwanted_active_count": 0,
   "additional_tutoring_date": "2026-11-11T18:00:00+03:00",
   "additional_tutoring_count": 10,
@@ -15126,9 +15127,11 @@
     "direction": "tutoring",
     "city": "Йошкар-Ола",
     "previous_date_begin": "2026-11-13T00:40:29+03:00",
-    "state": "pending_unpublication",
+    "state": "verified_unpublished",
     "requested_at": "2026-12-02T17:55:28+03:00",
     "previous_attempt_date_end": "2026-12-01",
-    "exclude_from_feed": true
+    "exclude_from_feed": true,
+    "verified_at": "2026-12-02T18:09:17+03:00",
+    "actual_avito_status": "old"
   }
 }
