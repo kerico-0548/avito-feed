@@ -3863,404 +3863,404 @@
     },
     {
       "autoload_id": "ml-20261202-r105",
-      "avito_id": null,
+      "avito_id": 8585366079,
       "direction": "ml",
       "city": "Норильск",
       "rank": 105,
       "population": 175800,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r106",
-      "avito_id": null,
+      "avito_id": 8640117537,
       "direction": "ml",
       "city": "Прокопьевск",
       "rank": 106,
       "population": 170400,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r107",
-      "avito_id": null,
+      "avito_id": 8519545570,
       "direction": "ml",
       "city": "Рыбинск",
       "rank": 107,
       "population": 169600,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r108",
-      "avito_id": null,
+      "avito_id": 8516630500,
       "direction": "ml",
       "city": "Альметьевск",
       "rank": 108,
       "population": 164300,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r109",
-      "avito_id": null,
+      "avito_id": 8578640528,
       "direction": "ml",
       "city": "Волгодонск",
       "rank": 109,
       "population": 162900,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r110",
-      "avito_id": null,
+      "avito_id": 8478740248,
       "direction": "ml",
       "city": "Петропавловск-Камчатский",
       "rank": 110,
       "population": 162500,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 6.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r111",
-      "avito_id": null,
+      "avito_id": 8567787283,
       "direction": "ml",
       "city": "Хасавюрт",
       "rank": 111,
       "population": 161100,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 6.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r112",
-      "avito_id": null,
+      "avito_id": 8578865948,
       "direction": "ml",
       "city": "Новочеркасск",
       "rank": 112,
       "population": 161100,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r113",
-      "avito_id": null,
+      "avito_id": 8580920670,
       "direction": "ml",
       "city": "Каменск-Уральский",
       "rank": 113,
       "population": 160300,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r114",
-      "avito_id": null,
+      "avito_id": 8670885708,
       "direction": "ml",
       "city": "Сызрань",
       "rank": 114,
       "population": 159600,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r116",
-      "avito_id": null,
+      "avito_id": 8537255120,
       "direction": "ml",
       "city": "Златоуст",
       "rank": 116,
       "population": 157200,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r117",
-      "avito_id": null,
+      "avito_id": 8537412899,
       "direction": "ml",
       "city": "Северодвинск",
       "rank": 117,
       "population": 155400,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r118",
-      "avito_id": null,
+      "avito_id": 8555065242,
       "direction": "ml",
       "city": "Керчь",
       "rank": 118,
       "population": 151100,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 4.0,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r119",
-      "avito_id": null,
+      "avito_id": 8673305974,
       "direction": "ml",
       "city": "Миасс",
       "rank": 119,
       "population": 146700,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261202-r120",
-      "avito_id": null,
+      "avito_id": 8532859000,
       "direction": "ml",
       "city": "Салават",
       "rank": 120,
       "population": 145000,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r101",
-      "avito_id": null,
+      "avito_id": 8579764399,
       "direction": "programming",
       "city": "Южно-Сахалинск",
       "rank": 101,
       "population": 182000,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r102",
-      "avito_id": null,
+      "avito_id": 8565878345,
       "direction": "programming",
       "city": "Балаково",
       "rank": 102,
       "population": 180700,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r103",
-      "avito_id": null,
+      "avito_id": 8516051750,
       "direction": "programming",
       "city": "Бийск",
       "rank": 103,
       "population": 179200,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r104",
-      "avito_id": null,
+      "avito_id": 8580946243,
       "direction": "programming",
       "city": "Уссурийск",
       "rank": 104,
       "population": 178800,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r105",
-      "avito_id": null,
+      "avito_id": 8506534349,
       "direction": "programming",
       "city": "Норильск",
       "rank": 105,
       "population": 175800,
       "kind": "new",
       "replaces_rejected": "programming-top60-20261122-r56",
-      "bid_rub": null,
+      "bid_rub": 13.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r106",
-      "avito_id": null,
+      "avito_id": 8578469455,
       "direction": "programming",
       "city": "Прокопьевск",
       "rank": 106,
       "population": 170400,
       "kind": "new",
       "replaces_rejected": "programming-top60-20261122-r58",
-      "bid_rub": null,
+      "bid_rub": 13.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r107",
-      "avito_id": null,
+      "avito_id": 8595312787,
       "direction": "programming",
       "city": "Рыбинск",
       "rank": 107,
       "population": 169600,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r61",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r108",
-      "avito_id": null,
+      "avito_id": 8578958098,
       "direction": "programming",
       "city": "Альметьевск",
       "rank": 108,
       "population": 164300,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r63",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r109",
-      "avito_id": null,
+      "avito_id": 8585741992,
       "direction": "programming",
       "city": "Волгодонск",
       "rank": 109,
       "population": 162900,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r65",
-      "bid_rub": null,
+      "bid_rub": 8.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r110",
-      "avito_id": null,
+      "avito_id": 8585733392,
       "direction": "programming",
       "city": "Петропавловск-Камчатский",
       "rank": 110,
       "population": 162500,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r66",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r111",
-      "avito_id": null,
+      "avito_id": 8533349603,
       "direction": "programming",
       "city": "Хасавюрт",
       "rank": 111,
       "population": 161100,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r70",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r112",
-      "avito_id": null,
+      "avito_id": 8566192621,
       "direction": "programming",
       "city": "Новочеркасск",
       "rank": 112,
       "population": 161100,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r74",
-      "bid_rub": null,
+      "bid_rub": 8.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r113",
-      "avito_id": null,
+      "avito_id": 8519663756,
       "direction": "programming",
       "city": "Каменск-Уральский",
       "rank": 113,
       "population": 160300,
       "kind": "new",
       "replaces_rejected": "programming-20261126-r84",
-      "bid_rub": null,
+      "bid_rub": 12.2,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r114",
-      "avito_id": null,
+      "avito_id": 8673095761,
       "direction": "programming",
       "city": "Сызрань",
       "rank": 114,
       "population": 159600,
       "kind": "new",
       "replaces_rejected": "programming-20261126-r91",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261202-r116",
-      "avito_id": null,
+      "avito_id": 8444740394,
       "direction": "programming",
       "city": "Златоуст",
       "rank": 116,
       "population": 157200,
       "kind": "new",
       "replaces_rejected": "programming-20261126-r97",
-      "bid_rub": null,
+      "bid_rub": 12.2,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "publish_later"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     }
   ],
   "pending_publication_time_moscow": null,
@@ -4301,7 +4301,7 @@
   "verified_at_moscow": "2026-12-02T19:10:30+03:00",
   "manual_pricing_count": 172,
   "base_minimum_exceptions_count": 4,
-  "active_count": 257,
+  "active_count": 287,
   "unwanted_active_count": 0,
   "additional_tutoring_date": "2026-11-11T18:00:00+03:00",
   "additional_tutoring_count": 10,
@@ -16068,7 +16068,7 @@
     ]
   },
   "expansion30_20261202": {
-    "state": "awaiting_publication",
+    "state": "verified_complete",
     "population_source": "https://www.mojgorod.ru/cities/pop2025_3.html",
     "additions": [
       {
@@ -16454,190 +16454,190 @@
         "kind": "category_fix"
       }
     ],
-    "verified_at_moscow": "2026-12-02T19:31:47+03:00",
+    "verified_at_moscow": "2026-12-02T19:36:52+03:00",
     "upload_id": 645067554,
-    "active_in_batch": 0,
-    "verified_minimum_count": 0,
+    "active_in_batch": 30,
+    "verified_minimum_count": 30,
     "status_by_id": {
       "ml-20261202-r105": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8585366079,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 8.7
       },
       "ml-20261202-r106": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8640117537,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 8.7
       },
       "ml-20261202-r107": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8519545570,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 8.7
       },
       "ml-20261202-r108": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8516630500,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.1
       },
       "ml-20261202-r109": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8578640528,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 8.7
       },
       "ml-20261202-r110": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8478740248,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 6.5
       },
       "ml-20261202-r111": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8567787283,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 6.5
       },
       "ml-20261202-r112": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8578865948,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 8.7
       },
       "ml-20261202-r113": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8580920670,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.1
       },
       "ml-20261202-r114": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8670885708,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.1
       },
       "ml-20261202-r116": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8537255120,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.1
       },
       "ml-20261202-r117": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8537412899,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 8.7
       },
       "ml-20261202-r118": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8555065242,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 4.0
       },
       "ml-20261202-r119": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8673305974,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.1
       },
       "ml-20261202-r120": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8532859000,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.1
       },
       "programming-20261202-r101": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8579764399,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.1
       },
       "programming-20261202-r102": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8565878345,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 15.5
       },
       "programming-20261202-r103": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8516051750,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.3
       },
       "programming-20261202-r104": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8580946243,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.1
       },
       "programming-20261202-r105": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8506534349,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.3
       },
       "programming-20261202-r106": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8578469455,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.3
       },
       "programming-20261202-r107": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8595312787,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 15.5
       },
       "programming-20261202-r108": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8578958098,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 15.5
       },
       "programming-20261202-r109": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8585741992,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 8.1
       },
       "programming-20261202-r110": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8585733392,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 13.1
       },
       "programming-20261202-r111": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8533349603,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 8.7
       },
       "programming-20261202-r112": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8566192621,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 8.1
       },
       "programming-20261202-r113": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8519663756,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 12.2
       },
       "programming-20261202-r114": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8673095761,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 15.5
       },
       "programming-20261202-r116": {
-        "avito_id": null,
-        "active": false,
-        "state": "publish_later",
-        "base_minimum_rub": null
+        "avito_id": 8444740394,
+        "active": true,
+        "state": "success_skipped",
+        "base_minimum_rub": 12.2
       }
     }
   }
