@@ -108,7 +108,7 @@ def main():
         if not photos:
             errors.append(f"{aid}: нет фото")
 
-        fields = {"Id": aid, **cfg["fields"],
+        fields = {"Id": aid, **ad.get("category_fields", cfg["fields"]),
                   "Title": title,
                   "Price": str(price),
                   "Address": ad["city"],
