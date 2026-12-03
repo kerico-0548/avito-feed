@@ -319,9 +319,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 7590759606,
-      "bid_rub": 110,
-      "daily_limit_rub": 330,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 105,
+      "daily_limit_rub": 315,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-spb-1"
@@ -347,9 +347,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8294423893,
-      "bid_rub": 100,
-      "daily_limit_rub": 300,
-      "pricing": "selective_tutoring_20261202",
+      "bid_rub": 95,
+      "daily_limit_rub": 285,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-ekaterinburg-1"
@@ -361,9 +361,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8294587560,
-      "bid_rub": 135,
-      "daily_limit_rub": 405,
-      "pricing": "tutoring_minus5_20261129",
+      "bid_rub": 130,
+      "daily_limit_rub": 390,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-kazan-1"
@@ -403,9 +403,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8262283953,
-      "bid_rub": 110,
-      "daily_limit_rub": 330,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 105,
+      "daily_limit_rub": 315,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-chelyabinsk-m8262283953"
@@ -431,9 +431,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8294792978,
-      "bid_rub": 125,
-      "daily_limit_rub": 375,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 120,
+      "daily_limit_rub": 360,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-krasnodar-m8294792978"
@@ -445,9 +445,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8437094817,
-      "bid_rub": 120,
-      "daily_limit_rub": 360,
-      "pricing": "selective_tutoring_20261202",
+      "bid_rub": 115,
+      "daily_limit_rub": 345,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-samara-1"
@@ -487,9 +487,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8491637725,
-      "bid_rub": 100,
-      "daily_limit_rub": 300,
-      "pricing": "selective_tutoring_20261202",
+      "bid_rub": 95,
+      "daily_limit_rub": 285,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-voronezh-1"
@@ -515,9 +515,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8577474886,
-      "bid_rub": 125,
-      "daily_limit_rub": 375,
-      "pricing": "selective_tutoring_20261202",
+      "bid_rub": 120,
+      "daily_limit_rub": 360,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-volgograd-1"
@@ -529,9 +529,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8491675631,
-      "bid_rub": 115,
-      "daily_limit_rub": 345,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 110,
+      "daily_limit_rub": 330,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-saratov-1"
@@ -543,9 +543,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8463208523,
-      "bid_rub": 115,
-      "daily_limit_rub": 345,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 110,
+      "daily_limit_rub": 330,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-tyumen-1"
@@ -557,9 +557,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8423019101,
-      "bid_rub": 90,
-      "daily_limit_rub": 270,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 85,
+      "daily_limit_rub": 255,
+      "pricing": "retune_20261203",
       "was_active": true,
       "restored": false,
       "autoload_id": "tutoring-togliatti-1"
@@ -585,9 +585,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8367415107,
-      "bid_rub": 90,
-      "daily_limit_rub": 270,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 85,
+      "daily_limit_rub": 255,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r21",
@@ -600,9 +600,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8394289705,
-      "bid_rub": 115,
-      "daily_limit_rub": 345,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 110,
+      "daily_limit_rub": 330,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r22",
@@ -630,9 +630,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8274229851,
-      "bid_rub": 115,
-      "daily_limit_rub": 345,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 110,
+      "daily_limit_rub": 330,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r24",
@@ -645,9 +645,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8268727585,
-      "bid_rub": 115,
-      "daily_limit_rub": 345,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 110,
+      "daily_limit_rub": 330,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r25",
@@ -660,9 +660,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8395816602,
-      "bid_rub": 115,
-      "daily_limit_rub": 345,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 110,
+      "daily_limit_rub": 330,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r26",
@@ -675,9 +675,9 @@
       "direction": "tutoring",
       "existing": true,
       "avito_id": 8394092526,
-      "bid_rub": 115,
-      "daily_limit_rub": 345,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 110,
+      "daily_limit_rub": 330,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r27",
@@ -690,9 +690,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8446031739,
-      "bid_rub": 85,
-      "daily_limit_rub": 255,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 80,
+      "daily_limit_rub": 240,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r28",
@@ -722,9 +722,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8446499417,
-      "bid_rub": 95,
-      "daily_limit_rub": 285,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 90,
+      "daily_limit_rub": 270,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r30",
@@ -754,9 +754,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8549067615,
-      "bid_rub": 95,
-      "daily_limit_rub": 285,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 90,
+      "daily_limit_rub": 270,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r32",
@@ -770,9 +770,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8379972437,
-      "bid_rub": 95,
-      "daily_limit_rub": 285,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 90,
+      "daily_limit_rub": 270,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r33",
@@ -786,9 +786,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8402250822,
-      "bid_rub": 95,
-      "daily_limit_rub": 285,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 90,
+      "daily_limit_rub": 270,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r34",
@@ -802,9 +802,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8454411889,
-      "bid_rub": 95,
-      "daily_limit_rub": 285,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 90,
+      "daily_limit_rub": 270,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r35",
@@ -834,9 +834,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8471828907,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r37",
@@ -850,9 +850,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8433827775,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r38",
@@ -866,9 +866,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8379045508,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r39",
@@ -882,9 +882,9 @@
       "direction": "tutoring",
       "existing": false,
       "avito_id": 8576794181,
-      "bid_rub": 95,
-      "daily_limit_rub": 285,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 90,
+      "daily_limit_rub": 270,
+      "pricing": "retune_20261203",
       "was_active": false,
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r40",
@@ -900,9 +900,9 @@
       "was_active": false,
       "restored": false,
       "avito_id": 8452024639,
-      "bid_rub": 80,
-      "daily_limit_rub": 240,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 75,
+      "daily_limit_rub": 225,
+      "pricing": "retune_20261203",
       "autoload_id": "tutoring-top50-20261111-r41",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
       "base_minimum_rub": 26.8
@@ -916,9 +916,9 @@
       "was_active": false,
       "restored": false,
       "avito_id": 8609683573,
-      "bid_rub": 85,
-      "daily_limit_rub": 255,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 80,
+      "daily_limit_rub": 240,
+      "pricing": "retune_20261203",
       "autoload_id": "tutoring-top50-20261111-r42",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
       "base_minimum_rub": 18.7
@@ -932,9 +932,9 @@
       "was_active": false,
       "restored": false,
       "avito_id": 8505627938,
-      "bid_rub": 95,
-      "daily_limit_rub": 285,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 90,
+      "daily_limit_rub": 270,
+      "pricing": "retune_20261203",
       "autoload_id": "tutoring-top50-20261111-r43",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
       "base_minimum_rub": 21.6
@@ -948,9 +948,9 @@
       "was_active": false,
       "restored": false,
       "avito_id": 8545913530,
-      "bid_rub": 80,
-      "daily_limit_rub": 240,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 75,
+      "daily_limit_rub": 225,
+      "pricing": "retune_20261203",
       "autoload_id": "tutoring-top50-20261111-r44",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
       "base_minimum_rub": 18.7
@@ -964,9 +964,9 @@
       "was_active": false,
       "restored": false,
       "avito_id": 8523418223,
-      "bid_rub": 95,
-      "daily_limit_rub": 285,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 90,
+      "daily_limit_rub": 270,
+      "pricing": "retune_20261203",
       "autoload_id": "tutoring-top50-20261111-r45",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
       "base_minimum_rub": 20.4
@@ -980,9 +980,9 @@
       "was_active": false,
       "restored": false,
       "avito_id": 8392163644,
-      "bid_rub": 80,
-      "daily_limit_rub": 240,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 75,
+      "daily_limit_rub": 225,
+      "pricing": "retune_20261203",
       "autoload_id": "tutoring-top50-20261111-r46",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
       "base_minimum_rub": 9.9
@@ -996,9 +996,9 @@
       "was_active": false,
       "restored": false,
       "avito_id": 8380812752,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "autoload_id": "tutoring-top50-20261111-r47",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
       "base_minimum_rub": 25.5
@@ -1044,9 +1044,9 @@
       "was_active": false,
       "restored": false,
       "avito_id": 8392113328,
-      "bid_rub": 85,
-      "daily_limit_rub": 255,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 80,
+      "daily_limit_rub": 240,
+      "pricing": "retune_20261203",
       "autoload_id": "tutoring-top50-20261111-r50",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
       "base_minimum_rub": 15.2
@@ -1060,9 +1060,9 @@
       "existing": false,
       "was_active": false,
       "avito_id": 8430669158,
-      "pricing": "tutoring_minus5_20261202",
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
+      "pricing": "retune_20261203",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
       "scheduled_at": "2026-11-12T17:35:00+03:00"
     },
     {
@@ -1074,9 +1074,9 @@
       "existing": false,
       "was_active": false,
       "avito_id": 8472696867,
-      "pricing": "tutoring_minus5_20261202",
-      "bid_rub": 60,
-      "daily_limit_rub": 180,
+      "pricing": "retune_20261203",
+      "bid_rub": 55,
+      "daily_limit_rub": 165,
       "scheduled_at": "2026-11-12T17:35:00+03:00"
     },
     {
@@ -1088,9 +1088,9 @@
       "existing": false,
       "was_active": false,
       "avito_id": 8546027167,
-      "pricing": "tutoring_minus5_20261202",
-      "bid_rub": 60,
-      "daily_limit_rub": 180,
+      "pricing": "retune_20261203",
+      "bid_rub": 55,
+      "daily_limit_rub": 165,
       "scheduled_at": "2026-11-12T17:35:00+03:00"
     },
     {
@@ -1102,9 +1102,9 @@
       "existing": false,
       "was_active": false,
       "avito_id": 8396406986,
-      "pricing": "tutoring_minus5_20261202",
-      "bid_rub": 60,
-      "daily_limit_rub": 180,
+      "pricing": "retune_20261203",
+      "bid_rub": 55,
+      "daily_limit_rub": 165,
       "scheduled_at": "2026-11-12T17:35:00+03:00"
     },
     {
@@ -1116,9 +1116,9 @@
       "existing": false,
       "was_active": false,
       "avito_id": 8469710963,
-      "pricing": "tutoring_minus5_20261202",
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
+      "pricing": "retune_20261203",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
       "scheduled_at": "2026-11-12T17:35:00+03:00"
     },
     {
@@ -1130,9 +1130,9 @@
       "existing": false,
       "was_active": false,
       "avito_id": 8545857338,
-      "pricing": "tutoring_minus5_20261202",
-      "bid_rub": 60,
-      "daily_limit_rub": 180,
+      "pricing": "retune_20261203",
+      "bid_rub": 55,
+      "daily_limit_rub": 165,
       "scheduled_at": "2026-11-12T17:35:00+03:00"
     },
     {
@@ -1144,9 +1144,9 @@
       "existing": false,
       "was_active": false,
       "avito_id": 8548892145,
-      "pricing": "tutoring_minus5_20261202",
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
+      "pricing": "retune_20261203",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
       "scheduled_at": "2026-11-12T17:35:00+03:00"
     },
     {
@@ -1158,9 +1158,9 @@
       "existing": false,
       "was_active": false,
       "avito_id": 8454431178,
-      "pricing": "tutoring_minus5_20261202",
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
+      "pricing": "retune_20261203",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
       "scheduled_at": "2026-11-12T17:35:00+03:00"
     },
     {
@@ -1172,9 +1172,9 @@
       "existing": false,
       "was_active": false,
       "avito_id": 8430622077,
-      "pricing": "tutoring_minus5_20261202",
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
+      "pricing": "retune_20261203",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
       "scheduled_at": "2026-11-12T17:35:00+03:00"
     },
     {
@@ -1186,9 +1186,9 @@
       "existing": false,
       "was_active": false,
       "avito_id": 8442229014,
-      "pricing": "tutoring_minus5_20261202",
-      "bid_rub": 71,
-      "daily_limit_rub": 213,
+      "pricing": "retune_20261203",
+      "bid_rub": 66,
+      "daily_limit_rub": 198,
       "scheduled_at": "2026-11-12T17:35:00+03:00"
     },
     {
@@ -1853,9 +1853,9 @@
       "avito_id": 8433435960,
       "was_active": false,
       "restored": false,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -1868,9 +1868,9 @@
       "avito_id": 8441971421,
       "was_active": false,
       "restored": false,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -1883,9 +1883,9 @@
       "avito_id": 8392761856,
       "was_active": false,
       "restored": false,
-      "bid_rub": 60,
-      "daily_limit_rub": 180,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 55,
+      "daily_limit_rub": 165,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -1898,9 +1898,9 @@
       "avito_id": 8430417565,
       "was_active": false,
       "restored": false,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -1913,9 +1913,9 @@
       "avito_id": 8522411708,
       "was_active": false,
       "restored": false,
-      "bid_rub": 60,
-      "daily_limit_rub": 180,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 55,
+      "daily_limit_rub": 165,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -1928,9 +1928,9 @@
       "avito_id": 8379212184,
       "was_active": false,
       "restored": false,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -1958,9 +1958,9 @@
       "avito_id": 8522679605,
       "was_active": false,
       "restored": false,
-      "bid_rub": 60,
-      "daily_limit_rub": 180,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 55,
+      "daily_limit_rub": 165,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -1973,9 +1973,9 @@
       "avito_id": 8522377320,
       "was_active": false,
       "restored": false,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -1988,9 +1988,9 @@
       "avito_id": 8546932797,
       "was_active": false,
       "restored": false,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -2022,9 +2022,9 @@
       "avito_id": 8379631824,
       "was_active": false,
       "restored": false,
-      "bid_rub": 60,
-      "daily_limit_rub": 180,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 55,
+      "daily_limit_rub": 165,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -2037,9 +2037,9 @@
       "avito_id": 8522255150,
       "was_active": false,
       "restored": false,
-      "bid_rub": 71,
-      "daily_limit_rub": 213,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 66,
+      "daily_limit_rub": 198,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -2067,9 +2067,9 @@
       "avito_id": 8392613139,
       "was_active": false,
       "restored": false,
-      "bid_rub": 70,
-      "daily_limit_rub": 210,
-      "pricing": "tutoring_minus5_20261202",
+      "bid_rub": 65,
+      "daily_limit_rub": 195,
+      "pricing": "retune_20261203",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "publication_hold": false
     },
@@ -2894,9 +2894,9 @@
       "rank": 56,
       "population": 335000,
       "avito_id": 8585272772,
-      "bid_rub": null,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -3418,10 +3418,10 @@
       "city": "Таганрог",
       "rank": 81,
       "population": 240100,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8554992341,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r82",
@@ -3429,10 +3429,10 @@
       "city": "Благовещенск",
       "rank": 82,
       "population": 239900,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8434352328,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r84",
@@ -3440,10 +3440,10 @@
       "city": "Петрозаводск",
       "rank": 84,
       "population": 234600,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8503903109,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r85",
@@ -3451,10 +3451,10 @@
       "city": "Комсомольск-на-Амуре",
       "rank": 85,
       "population": 233700,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8536983434,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r87",
@@ -3462,10 +3462,10 @@
       "city": "Великий Новгород",
       "rank": 87,
       "population": 224300,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8464011343,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r88",
@@ -3473,10 +3473,10 @@
       "city": "Энгельс",
       "rank": 88,
       "population": 224100,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8562846391,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r89",
@@ -3484,10 +3484,10 @@
       "city": "Братск",
       "rank": 89,
       "population": 219400,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8411779126,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r90",
@@ -3495,10 +3495,10 @@
       "city": "Шахты",
       "rank": 90,
       "population": 219100,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8563542162,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r91",
@@ -3506,10 +3506,10 @@
       "city": "Сыктывкар",
       "rank": 91,
       "population": 219100,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8533985046,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r92",
@@ -3517,10 +3517,10 @@
       "city": "Ангарск",
       "rank": 92,
       "population": 217000,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8581613299,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r93",
@@ -3528,10 +3528,10 @@
       "city": "Старый Оскол",
       "rank": 93,
       "population": 215900,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8508896402,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r94",
@@ -3539,10 +3539,10 @@
       "city": "Дзержинск",
       "rank": 94,
       "population": 213400,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8578895263,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r97",
@@ -3550,10 +3550,10 @@
       "city": "Псков",
       "rank": 97,
       "population": 185500,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8486592687,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r98",
@@ -3561,10 +3561,10 @@
       "city": "Орск",
       "rank": 98,
       "population": 185400,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8554086288,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r99",
@@ -3572,10 +3572,10 @@
       "city": "Армавир",
       "rank": 99,
       "population": 185400,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8487687763,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r100",
@@ -3583,10 +3583,10 @@
       "city": "Абакан",
       "rank": 100,
       "population": 184300,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8474326096,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r101",
@@ -3594,10 +3594,10 @@
       "city": "Южно-Сахалинск",
       "rank": 101,
       "population": 182000,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8485956996,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r102",
@@ -3605,10 +3605,10 @@
       "city": "Балаково",
       "rank": 102,
       "population": 180700,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8436635726,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r103",
@@ -3616,10 +3616,10 @@
       "city": "Бийск",
       "rank": 103,
       "population": 179200,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8484746127,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261126-r104",
@@ -3627,10 +3627,10 @@
       "city": "Уссурийск",
       "rank": 104,
       "population": 178800,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8509392336,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "programming-20261126-r81",
@@ -3638,10 +3638,10 @@
       "city": "Таганрог",
       "rank": 81,
       "population": 240100,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8534348689,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "programming-20261126-r82",
@@ -3649,10 +3649,10 @@
       "city": "Благовещенск",
       "rank": 82,
       "population": 239900,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8527229675,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "programming-20261126-r83",
@@ -3685,10 +3685,10 @@
       "city": "Комсомольск-на-Амуре",
       "rank": 85,
       "population": 233700,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8428017115,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "programming-20261126-r86",
@@ -3707,10 +3707,10 @@
       "city": "Великий Новгород",
       "rank": 87,
       "population": 224300,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8621742327,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "programming-20261126-r88",
@@ -3729,10 +3729,10 @@
       "city": "Братск",
       "rank": 89,
       "population": 219400,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8487013085,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "programming-20261126-r90",
@@ -3740,10 +3740,10 @@
       "city": "Шахты",
       "rank": 90,
       "population": 219100,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8585474365,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "programming-20261126-r91",
@@ -3765,10 +3765,10 @@
       "city": "Ангарск",
       "rank": 92,
       "population": 217000,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8584842932,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "programming-20261126-r93",
@@ -3776,10 +3776,10 @@
       "city": "Старый Оскол",
       "rank": 93,
       "population": 215900,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8486706209,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "programming-20261126-r94",
@@ -3845,10 +3845,10 @@
       "city": "Армавир",
       "rank": 99,
       "population": 185400,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8534962745,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "programming-20261126-r100",
@@ -3856,10 +3856,10 @@
       "city": "Абакан",
       "rank": 100,
       "population": 184300,
-      "avito_id": null,
-      "pricing": "base_minimum_pending_check_20261126",
-      "bid_rub": null,
-      "daily_limit_rub": null
+      "avito_id": 8464419801,
+      "pricing": "retune_20261203",
+      "bid_rub": 15,
+      "daily_limit_rub": 50
     },
     {
       "autoload_id": "ml-20261202-r105",
@@ -3869,9 +3869,9 @@
       "rank": 105,
       "population": 175800,
       "kind": "new",
-      "bid_rub": 8.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -3882,9 +3882,9 @@
       "rank": 106,
       "population": 170400,
       "kind": "new",
-      "bid_rub": 8.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -3895,9 +3895,9 @@
       "rank": 107,
       "population": 169600,
       "kind": "new",
-      "bid_rub": 8.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -3908,9 +3908,9 @@
       "rank": 108,
       "population": 164300,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -3921,9 +3921,9 @@
       "rank": 109,
       "population": 162900,
       "kind": "new",
-      "bid_rub": 8.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -3934,9 +3934,9 @@
       "rank": 110,
       "population": 162500,
       "kind": "new",
-      "bid_rub": 6.5,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -3947,9 +3947,9 @@
       "rank": 111,
       "population": 161100,
       "kind": "new",
-      "bid_rub": 6.5,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -3960,9 +3960,9 @@
       "rank": 112,
       "population": 161100,
       "kind": "new",
-      "bid_rub": 8.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -3973,9 +3973,9 @@
       "rank": 113,
       "population": 160300,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -3986,9 +3986,9 @@
       "rank": 114,
       "population": 159600,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -3999,9 +3999,9 @@
       "rank": 116,
       "population": 157200,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4012,9 +4012,9 @@
       "rank": 117,
       "population": 155400,
       "kind": "new",
-      "bid_rub": 8.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4025,9 +4025,9 @@
       "rank": 118,
       "population": 151100,
       "kind": "new",
-      "bid_rub": 4.0,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4038,9 +4038,9 @@
       "rank": 119,
       "population": 146700,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4051,9 +4051,9 @@
       "rank": 120,
       "population": 145000,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4064,9 +4064,9 @@
       "rank": 101,
       "population": 182000,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4090,9 +4090,9 @@
       "rank": 103,
       "population": 179200,
       "kind": "new",
-      "bid_rub": 13.3,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4103,9 +4103,9 @@
       "rank": 104,
       "population": 178800,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4117,9 +4117,9 @@
       "population": 175800,
       "kind": "new",
       "replaces_rejected": "programming-top60-20261122-r56",
-      "bid_rub": 13.3,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4131,9 +4131,9 @@
       "population": 170400,
       "kind": "new",
       "replaces_rejected": "programming-top60-20261122-r58",
-      "bid_rub": 13.3,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4173,9 +4173,9 @@
       "population": 162900,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r65",
-      "bid_rub": 8.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4187,9 +4187,9 @@
       "population": 162500,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r66",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4201,9 +4201,9 @@
       "population": 161100,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r70",
-      "bid_rub": 8.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4215,9 +4215,9 @@
       "population": 161100,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r74",
-      "bid_rub": 8.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4229,9 +4229,9 @@
       "population": 160300,
       "kind": "new",
       "replaces_rejected": "programming-20261126-r84",
-      "bid_rub": 12.2,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4257,9 +4257,9 @@
       "population": 157200,
       "kind": "new",
       "replaces_rejected": "programming-20261126-r97",
-      "bid_rub": 12.2,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4270,9 +4270,9 @@
       "direction": "ml",
       "avito_id": 8468735151,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4283,9 +4283,9 @@
       "direction": "ml",
       "avito_id": 8567553287,
       "kind": "new",
-      "bid_rub": 6.5,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4296,9 +4296,9 @@
       "direction": "ml",
       "avito_id": 8555336715,
       "kind": "new",
-      "bid_rub": 8.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4309,9 +4309,9 @@
       "direction": "ml",
       "avito_id": 8477995133,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4322,9 +4322,9 @@
       "direction": "ml",
       "avito_id": 8652995055,
       "kind": "new",
-      "bid_rub": 6.5,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4335,9 +4335,9 @@
       "direction": "ml",
       "avito_id": 8541479320,
       "kind": "new",
-      "bid_rub": 6.5,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4348,9 +4348,9 @@
       "direction": "ml",
       "avito_id": 8537640574,
       "kind": "new",
-      "bid_rub": 8.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4361,9 +4361,9 @@
       "direction": "ml",
       "avito_id": 8672876780,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4374,9 +4374,9 @@
       "direction": "ml",
       "avito_id": 8527559945,
       "kind": "new",
-      "bid_rub": 8.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4387,9 +4387,9 @@
       "direction": "ml",
       "avito_id": 8504732028,
       "kind": "new",
-      "bid_rub": 6.5,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4413,9 +4413,9 @@
       "direction": "programming",
       "avito_id": 8486460299,
       "kind": "new",
-      "bid_rub": 3.7,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4426,9 +4426,9 @@
       "direction": "programming",
       "avito_id": 8585240858,
       "kind": "new",
-      "bid_rub": 12.2,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -4504,9 +4504,9 @@
       "direction": "programming",
       "avito_id": 8554829422,
       "kind": "new",
-      "bid_rub": 13.1,
-      "daily_limit_rub": null,
-      "pricing": "base_minimum_verified",
+      "bid_rub": 15,
+      "daily_limit_rub": 50,
+      "pricing": "retune_20261203",
       "publication_state": "active"
     },
     {
@@ -17909,8 +17909,1051 @@
     "prepared_at": "2026-12-03T19:25:07+03:00"
   },
   "retune_20261203": {
-    "state": "tutoring_price_submitted",
+    "state": "promotions_verified",
     "tutoring_price_rub_60min": 2000,
-    "tutoring_feed_count": 74
+    "tutoring_feed_count": 74,
+    "items": [
+      {
+        "city": "Миасс",
+        "direction": "ml",
+        "avito_id": 8673305974,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Березники",
+        "direction": "ml",
+        "avito_id": 8672876780,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Сызрань",
+        "direction": "ml",
+        "avito_id": 8670885708,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Находка",
+        "direction": "ml",
+        "avito_id": 8652995055,
+        "before_bid_rub": 6.5,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Прокопьевск",
+        "direction": "ml",
+        "avito_id": 8640117537,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Великий Новгород",
+        "direction": "programming",
+        "avito_id": 8621742327,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Астрахань",
+        "direction": "tutoring",
+        "avito_id": 8609683573,
+        "before_bid_rub": 85.0,
+        "bid_rub": 80,
+        "daily_limit_rub": 240
+      },
+      {
+        "city": "Волгодонск",
+        "direction": "programming",
+        "avito_id": 8585741992,
+        "before_bid_rub": 8.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Петропавловск-Камчатский",
+        "direction": "programming",
+        "avito_id": 8585733392,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Шахты",
+        "direction": "programming",
+        "avito_id": 8585474365,
+        "before_bid_rub": 8.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Норильск",
+        "direction": "ml",
+        "avito_id": 8585366079,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Симферополь",
+        "direction": "programming",
+        "avito_id": 8585272772,
+        "before_bid_rub": 8.6,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Миасс",
+        "direction": "programming",
+        "avito_id": 8585240858,
+        "before_bid_rub": 12.2,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Ангарск",
+        "direction": "programming",
+        "avito_id": 8584842932,
+        "before_bid_rub": 13.3,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Ангарск",
+        "direction": "ml",
+        "avito_id": 8581613299,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Уссурийск",
+        "direction": "programming",
+        "avito_id": 8580946243,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Каменск-Уральский",
+        "direction": "ml",
+        "avito_id": 8580920670,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Южно-Сахалинск",
+        "direction": "programming",
+        "avito_id": 8579764399,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Дзержинск",
+        "direction": "ml",
+        "avito_id": 8578895263,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Новочеркасск",
+        "direction": "ml",
+        "avito_id": 8578865948,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Волгодонск",
+        "direction": "ml",
+        "avito_id": 8578640528,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Прокопьевск",
+        "direction": "programming",
+        "avito_id": 8578469455,
+        "before_bid_rub": 13.3,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Волгоград",
+        "direction": "tutoring",
+        "avito_id": 8577474886,
+        "before_bid_rub": 125.0,
+        "bid_rub": 120,
+        "daily_limit_rub": 360
+      },
+      {
+        "city": "Липецк",
+        "direction": "tutoring",
+        "avito_id": 8576794181,
+        "before_bid_rub": 95.0,
+        "bid_rub": 90,
+        "daily_limit_rub": 270
+      },
+      {
+        "city": "Хасавюрт",
+        "direction": "ml",
+        "avito_id": 8567787283,
+        "before_bid_rub": 6.5,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Пятигорск",
+        "direction": "ml",
+        "avito_id": 8567553287,
+        "before_bid_rub": 6.5,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Новочеркасск",
+        "direction": "programming",
+        "avito_id": 8566192621,
+        "before_bid_rub": 8.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Шахты",
+        "direction": "ml",
+        "avito_id": 8563542162,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Энгельс",
+        "direction": "ml",
+        "avito_id": 8562846391,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Майкоп",
+        "direction": "ml",
+        "avito_id": 8555336715,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Керчь",
+        "direction": "ml",
+        "avito_id": 8555065242,
+        "before_bid_rub": 4.0,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Таганрог",
+        "direction": "ml",
+        "avito_id": 8554992341,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Находка",
+        "direction": "programming",
+        "avito_id": 8554829422,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Орск",
+        "direction": "ml",
+        "avito_id": 8554086288,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Кемерово",
+        "direction": "tutoring",
+        "avito_id": 8549067615,
+        "before_bid_rub": 95.0,
+        "bid_rub": 90,
+        "daily_limit_rub": 270
+      },
+      {
+        "city": "Нижний Тагил",
+        "direction": "tutoring",
+        "avito_id": 8548892145,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Орёл",
+        "direction": "tutoring",
+        "avito_id": 8546932797,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Иваново",
+        "direction": "tutoring",
+        "avito_id": 8546027167,
+        "before_bid_rub": 60.0,
+        "bid_rub": 55,
+        "daily_limit_rub": 165
+      },
+      {
+        "city": "Сочи",
+        "direction": "tutoring",
+        "avito_id": 8545913530,
+        "before_bid_rub": 80.0,
+        "bid_rub": 75,
+        "daily_limit_rub": 225
+      },
+      {
+        "city": "Симферополь",
+        "direction": "tutoring",
+        "avito_id": 8545857338,
+        "before_bid_rub": 60.0,
+        "bid_rub": 55,
+        "daily_limit_rub": 165
+      },
+      {
+        "city": "Каспийск",
+        "direction": "ml",
+        "avito_id": 8541479320,
+        "before_bid_rub": 6.5,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Обнинск",
+        "direction": "ml",
+        "avito_id": 8537640574,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Северодвинск",
+        "direction": "ml",
+        "avito_id": 8537412899,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Златоуст",
+        "direction": "ml",
+        "avito_id": 8537255120,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Комсомольск-на-Амуре",
+        "direction": "ml",
+        "avito_id": 8536983434,
+        "before_bid_rub": 6.5,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Армавир",
+        "direction": "programming",
+        "avito_id": 8534962745,
+        "before_bid_rub": 8.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Таганрог",
+        "direction": "programming",
+        "avito_id": 8534348689,
+        "before_bid_rub": 8.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Сыктывкар",
+        "direction": "ml",
+        "avito_id": 8533985046,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Хасавюрт",
+        "direction": "programming",
+        "avito_id": 8533349603,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Салават",
+        "direction": "ml",
+        "avito_id": 8532859000,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Кызыл",
+        "direction": "ml",
+        "avito_id": 8527559945,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Благовещенск",
+        "direction": "programming",
+        "avito_id": 8527229675,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Улан-Удэ",
+        "direction": "tutoring",
+        "avito_id": 8523418223,
+        "before_bid_rub": 95.0,
+        "bid_rub": 90,
+        "daily_limit_rub": 270
+      },
+      {
+        "city": "Владикавказ",
+        "direction": "tutoring",
+        "avito_id": 8522679605,
+        "before_bid_rub": 60.0,
+        "bid_rub": 55,
+        "daily_limit_rub": 165
+      },
+      {
+        "city": "Курган",
+        "direction": "tutoring",
+        "avito_id": 8522411708,
+        "before_bid_rub": 60.0,
+        "bid_rub": 55,
+        "daily_limit_rub": 165
+      },
+      {
+        "city": "Нижневартовск",
+        "direction": "tutoring",
+        "avito_id": 8522377320,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Мытищи",
+        "direction": "tutoring",
+        "avito_id": 8522255150,
+        "before_bid_rub": 71.0,
+        "bid_rub": 66,
+        "daily_limit_rub": 198
+      },
+      {
+        "city": "Каменск-Уральский",
+        "direction": "programming",
+        "avito_id": 8519663756,
+        "before_bid_rub": 12.2,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Рыбинск",
+        "direction": "ml",
+        "avito_id": 8519545570,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Альметьевск",
+        "direction": "ml",
+        "avito_id": 8516630500,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Бийск",
+        "direction": "programming",
+        "avito_id": 8516051750,
+        "before_bid_rub": 13.3,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Уссурийск",
+        "direction": "ml",
+        "avito_id": 8509392336,
+        "before_bid_rub": 6.5,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Старый Оскол",
+        "direction": "ml",
+        "avito_id": 8508896402,
+        "before_bid_rub": 4.0,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Норильск",
+        "direction": "programming",
+        "avito_id": 8506534349,
+        "before_bid_rub": 13.3,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Тула",
+        "direction": "tutoring",
+        "avito_id": 8505627938,
+        "before_bid_rub": 95.0,
+        "bid_rub": 90,
+        "daily_limit_rub": 270
+      },
+      {
+        "city": "Дербент",
+        "direction": "ml",
+        "avito_id": 8504732028,
+        "before_bid_rub": 6.5,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Петрозаводск",
+        "direction": "ml",
+        "avito_id": 8503903109,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Саратов",
+        "direction": "tutoring",
+        "avito_id": 8491675631,
+        "before_bid_rub": 115.0,
+        "bid_rub": 110,
+        "daily_limit_rub": 330
+      },
+      {
+        "city": "Воронеж",
+        "direction": "tutoring",
+        "avito_id": 8491637725,
+        "before_bid_rub": 100.0,
+        "bid_rub": 95,
+        "daily_limit_rub": 285
+      },
+      {
+        "city": "Армавир",
+        "direction": "ml",
+        "avito_id": 8487687763,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Братск",
+        "direction": "programming",
+        "avito_id": 8487013085,
+        "before_bid_rub": 13.3,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Старый Оскол",
+        "direction": "programming",
+        "avito_id": 8486706209,
+        "before_bid_rub": 7.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Псков",
+        "direction": "ml",
+        "avito_id": 8486592687,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Керчь",
+        "direction": "programming",
+        "avito_id": 8486460299,
+        "before_bid_rub": 3.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Южно-Сахалинск",
+        "direction": "ml",
+        "avito_id": 8485956996,
+        "before_bid_rub": 6.5,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Бийск",
+        "direction": "ml",
+        "avito_id": 8484746127,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Петропавловск-Камчатский",
+        "direction": "ml",
+        "avito_id": 8478740248,
+        "before_bid_rub": 6.5,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Нефтекамск",
+        "direction": "ml",
+        "avito_id": 8477995133,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Абакан",
+        "direction": "ml",
+        "avito_id": 8474326096,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Брянск",
+        "direction": "tutoring",
+        "avito_id": 8472696867,
+        "before_bid_rub": 60.0,
+        "bid_rub": 55,
+        "daily_limit_rub": 165
+      },
+      {
+        "city": "Чебоксары",
+        "direction": "tutoring",
+        "avito_id": 8471828907,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Чита",
+        "direction": "tutoring",
+        "avito_id": 8469710963,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Копейск",
+        "direction": "ml",
+        "avito_id": 8468735151,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Абакан",
+        "direction": "programming",
+        "avito_id": 8464419801,
+        "before_bid_rub": 13.3,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Великий Новгород",
+        "direction": "ml",
+        "avito_id": 8464011343,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Тюмень",
+        "direction": "tutoring",
+        "avito_id": 8463208523,
+        "before_bid_rub": 115.0,
+        "bid_rub": 110,
+        "daily_limit_rub": 330
+      },
+      {
+        "city": "Калуга",
+        "direction": "tutoring",
+        "avito_id": 8454431178,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Рязань",
+        "direction": "tutoring",
+        "avito_id": 8454411889,
+        "before_bid_rub": 95.0,
+        "bid_rub": 90,
+        "daily_limit_rub": 270
+      },
+      {
+        "city": "Киров",
+        "direction": "tutoring",
+        "avito_id": 8452024639,
+        "before_bid_rub": 80.0,
+        "bid_rub": 75,
+        "daily_limit_rub": 225
+      },
+      {
+        "city": "Томск",
+        "direction": "tutoring",
+        "avito_id": 8446499417,
+        "before_bid_rub": 95.0,
+        "bid_rub": 90,
+        "daily_limit_rub": 270
+      },
+      {
+        "city": "Ставрополь",
+        "direction": "tutoring",
+        "avito_id": 8446031739,
+        "before_bid_rub": 85.0,
+        "bid_rub": 80,
+        "daily_limit_rub": 240
+      },
+      {
+        "city": "Златоуст",
+        "direction": "programming",
+        "avito_id": 8444740394,
+        "before_bid_rub": 12.2,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Подольск",
+        "direction": "tutoring",
+        "avito_id": 8442229014,
+        "before_bid_rub": 71.0,
+        "bid_rub": 66,
+        "daily_limit_rub": 198
+      },
+      {
+        "city": "Вологда",
+        "direction": "tutoring",
+        "avito_id": 8441971421,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Самара",
+        "direction": "tutoring",
+        "avito_id": 8437094817,
+        "before_bid_rub": 120.0,
+        "bid_rub": 115,
+        "daily_limit_rub": 345
+      },
+      {
+        "city": "Балаково",
+        "direction": "ml",
+        "avito_id": 8436635726,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Благовещенск",
+        "direction": "ml",
+        "avito_id": 8434352328,
+        "before_bid_rub": 6.5,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Калининград",
+        "direction": "tutoring",
+        "avito_id": 8433827775,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Волжский",
+        "direction": "tutoring",
+        "avito_id": 8433435960,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Якутск",
+        "direction": "tutoring",
+        "avito_id": 8430669158,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Белгород",
+        "direction": "tutoring",
+        "avito_id": 8430622077,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Саранск",
+        "direction": "tutoring",
+        "avito_id": 8430417565,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Комсомольск-на-Амуре",
+        "direction": "programming",
+        "avito_id": 8428017115,
+        "before_bid_rub": 13.1,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Тольятти",
+        "direction": "tutoring",
+        "avito_id": 8423019101,
+        "before_bid_rub": 90.0,
+        "bid_rub": 85,
+        "daily_limit_rub": 255
+      },
+      {
+        "city": "Братск",
+        "direction": "ml",
+        "avito_id": 8411779126,
+        "before_bid_rub": 8.7,
+        "bid_rub": 15,
+        "daily_limit_rub": 50
+      },
+      {
+        "city": "Новокузнецк",
+        "direction": "tutoring",
+        "avito_id": 8402250822,
+        "before_bid_rub": 95.0,
+        "bid_rub": 90,
+        "daily_limit_rub": 270
+      },
+      {
+        "city": "Владимир",
+        "direction": "tutoring",
+        "avito_id": 8396406986,
+        "before_bid_rub": 60.0,
+        "bid_rub": 55,
+        "daily_limit_rub": 165
+      },
+      {
+        "city": "Владивосток",
+        "direction": "tutoring",
+        "avito_id": 8395816602,
+        "before_bid_rub": 115.0,
+        "bid_rub": 110,
+        "daily_limit_rub": 330
+      },
+      {
+        "city": "Ижевск",
+        "direction": "tutoring",
+        "avito_id": 8394289705,
+        "before_bid_rub": 115.0,
+        "bid_rub": 110,
+        "daily_limit_rub": 330
+      },
+      {
+        "city": "Ярославль",
+        "direction": "tutoring",
+        "avito_id": 8394092526,
+        "before_bid_rub": 115.0,
+        "bid_rub": 110,
+        "daily_limit_rub": 330
+      },
+      {
+        "city": "Смоленск",
+        "direction": "tutoring",
+        "avito_id": 8392761856,
+        "before_bid_rub": 60.0,
+        "bid_rub": 55,
+        "daily_limit_rub": 165
+      },
+      {
+        "city": "Мурманск",
+        "direction": "tutoring",
+        "avito_id": 8392613139,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Курск",
+        "direction": "tutoring",
+        "avito_id": 8392163644,
+        "before_bid_rub": 80.0,
+        "bid_rub": 75,
+        "daily_limit_rub": 225
+      },
+      {
+        "city": "Грозный",
+        "direction": "tutoring",
+        "avito_id": 8392113328,
+        "before_bid_rub": 85.0,
+        "bid_rub": 80,
+        "daily_limit_rub": 240
+      },
+      {
+        "city": "Сургут",
+        "direction": "tutoring",
+        "avito_id": 8380812752,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Оренбург",
+        "direction": "tutoring",
+        "avito_id": 8379972437,
+        "before_bid_rub": 95.0,
+        "bid_rub": 90,
+        "daily_limit_rub": 270
+      },
+      {
+        "city": "Стерлитамак",
+        "direction": "tutoring",
+        "avito_id": 8379631824,
+        "before_bid_rub": 60.0,
+        "bid_rub": 55,
+        "daily_limit_rub": 165
+      },
+      {
+        "city": "Череповец",
+        "direction": "tutoring",
+        "avito_id": 8379212184,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Пенза",
+        "direction": "tutoring",
+        "avito_id": 8379045508,
+        "before_bid_rub": 70.0,
+        "bid_rub": 65,
+        "daily_limit_rub": 195
+      },
+      {
+        "city": "Барнаул",
+        "direction": "tutoring",
+        "avito_id": 8367415107,
+        "before_bid_rub": 90.0,
+        "bid_rub": 85,
+        "daily_limit_rub": 255
+      },
+      {
+        "city": "Краснодар",
+        "direction": "tutoring",
+        "avito_id": 8294792978,
+        "before_bid_rub": 125.0,
+        "bid_rub": 120,
+        "daily_limit_rub": 360
+      },
+      {
+        "city": "Казань",
+        "direction": "tutoring",
+        "avito_id": 8294587560,
+        "before_bid_rub": 135.0,
+        "bid_rub": 130,
+        "daily_limit_rub": 390
+      },
+      {
+        "city": "Екатеринбург",
+        "direction": "tutoring",
+        "avito_id": 8294423893,
+        "before_bid_rub": 100.0,
+        "bid_rub": 95,
+        "daily_limit_rub": 285
+      },
+      {
+        "city": "Ульяновск",
+        "direction": "tutoring",
+        "avito_id": 8274229851,
+        "before_bid_rub": 115.0,
+        "bid_rub": 110,
+        "daily_limit_rub": 330
+      },
+      {
+        "city": "Иркутск",
+        "direction": "tutoring",
+        "avito_id": 8268727585,
+        "before_bid_rub": 115.0,
+        "bid_rub": 110,
+        "daily_limit_rub": 330
+      },
+      {
+        "city": "Челябинск",
+        "direction": "tutoring",
+        "avito_id": 8262283953,
+        "before_bid_rub": 110.0,
+        "bid_rub": 105,
+        "daily_limit_rub": 315
+      },
+      {
+        "city": "Санкт-Петербург",
+        "direction": "tutoring",
+        "avito_id": 7590759606,
+        "before_bid_rub": 110.0,
+        "bid_rub": 105,
+        "daily_limit_rub": 315
+      }
+    ],
+    "one_time": true,
+    "tutoring_contact_window": [
+      "2026-11-19",
+      "2026-12-02"
+    ],
+    "tutoring_contact_cities": [
+      "Архангельск",
+      "Балашиха",
+      "Кострома",
+      "Красноярск",
+      "Магнитогорск",
+      "Махачкала",
+      "Москва",
+      "Набережные Челны",
+      "Нижний Новгород",
+      "Новосибирск",
+      "Омск",
+      "Пермь",
+      "Ростов-на-Дону",
+      "Севастополь",
+      "Тверь",
+      "Уфа",
+      "Хабаровск"
+    ],
+    "verified_promotion_at_moscow": "2026-12-03T19:47:16+03:00"
   }
 }
