@@ -3940,5 +3940,215 @@
     "date_begin": "2026-12-02T20:44:51+03:00",
     "promo": null,
     "avito_id": 8516708332
+  },
+  {
+    "id": "ml-20261203-r135",
+    "direction": "ml",
+    "city": "Назрань",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r136",
+    "direction": "ml",
+    "city": "Нефтеюганск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r137",
+    "direction": "ml",
+    "city": "Ковров",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r138",
+    "direction": "ml",
+    "city": "Кисловодск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r139",
+    "direction": "ml",
+    "city": "Батайск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r140",
+    "direction": "ml",
+    "city": "Ессентуки",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r141",
+    "direction": "ml",
+    "city": "Рубцовск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r142",
+    "direction": "ml",
+    "city": "Новочебоксарск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r146",
+    "direction": "ml",
+    "city": "Октябрьский",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r147",
+    "direction": "ml",
+    "city": "Мурино",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r148",
+    "direction": "ml",
+    "city": "Новомосковск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r149",
+    "direction": "ml",
+    "city": "Михайловск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r150",
+    "direction": "ml",
+    "city": "Ханты-Мансийск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r151",
+    "direction": "ml",
+    "city": "Невинномысск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261203-r152",
+    "direction": "ml",
+    "city": "Черкесск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r130",
+    "direction": "programming",
+    "city": "Обнинск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r131",
+    "direction": "programming",
+    "city": "Березники",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r133",
+    "direction": "programming",
+    "city": "Кызыл",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r134",
+    "direction": "programming",
+    "city": "Дербент",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r135",
+    "direction": "programming",
+    "city": "Назрань",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r136",
+    "direction": "programming",
+    "city": "Нефтеюганск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r137",
+    "direction": "programming",
+    "city": "Ковров",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r138",
+    "direction": "programming",
+    "city": "Кисловодск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r139",
+    "direction": "programming",
+    "city": "Батайск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r140",
+    "direction": "programming",
+    "city": "Ессентуки",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r141",
+    "direction": "programming",
+    "city": "Рубцовск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r142",
+    "direction": "programming",
+    "city": "Новочебоксарск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r146",
+    "direction": "programming",
+    "city": "Октябрьский",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r147",
+    "direction": "programming",
+    "city": "Мурино",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261203-r148",
+    "direction": "programming",
+    "city": "Новомосковск",
+    "date_begin": "2026-12-03T19:25:07+03:00",
+    "promo": null
   }
 ]
