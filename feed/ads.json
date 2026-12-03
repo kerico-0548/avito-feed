@@ -4186,209 +4186,239 @@
     "direction": "ml",
     "city": "Назрань",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8567771647
   },
   {
     "id": "ml-20261203-r136",
     "direction": "ml",
     "city": "Нефтеюганск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8617047002
   },
   {
     "id": "ml-20261203-r137",
     "direction": "ml",
     "city": "Ковров",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8515846674
   },
   {
     "id": "ml-20261203-r138",
     "direction": "ml",
     "city": "Кисловодск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8424485415
   },
   {
     "id": "ml-20261203-r139",
     "direction": "ml",
     "city": "Батайск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8541595975
   },
   {
     "id": "ml-20261203-r140",
     "direction": "ml",
     "city": "Ессентуки",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8653360206
   },
   {
     "id": "ml-20261203-r141",
     "direction": "ml",
     "city": "Рубцовск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8519236001
   },
   {
     "id": "ml-20261203-r142",
     "direction": "ml",
     "city": "Новочебоксарск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8541225442
   },
   {
     "id": "ml-20261203-r146",
     "direction": "ml",
     "city": "Октябрьский",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8533138923
   },
   {
     "id": "ml-20261203-r147",
     "direction": "ml",
     "city": "Мурино",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8424612529
   },
   {
     "id": "ml-20261203-r148",
     "direction": "ml",
     "city": "Новомосковск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8466009713
   },
   {
     "id": "ml-20261203-r149",
     "direction": "ml",
     "city": "Михайловск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8640367108
   },
   {
     "id": "ml-20261203-r150",
     "direction": "ml",
     "city": "Ханты-Мансийск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8494516690
   },
   {
     "id": "ml-20261203-r151",
     "direction": "ml",
     "city": "Невинномысск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8478271087
   },
   {
     "id": "ml-20261203-r152",
     "direction": "ml",
     "city": "Черкесск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8673725010
   },
   {
     "id": "programming-20261203-r130",
     "direction": "programming",
     "city": "Обнинск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8537256520
   },
   {
     "id": "programming-20261203-r131",
     "direction": "programming",
     "city": "Березники",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8595729757
   },
   {
     "id": "programming-20261203-r133",
     "direction": "programming",
     "city": "Кызыл",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8579697067
   },
   {
     "id": "programming-20261203-r134",
     "direction": "programming",
     "city": "Дербент",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8428225720
   },
   {
     "id": "programming-20261203-r135",
     "direction": "programming",
     "city": "Назрань",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8671317486
   },
   {
     "id": "programming-20261203-r136",
     "direction": "programming",
     "city": "Нефтеюганск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8428513389
   },
   {
     "id": "programming-20261203-r137",
     "direction": "programming",
     "city": "Ковров",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8579037534
   },
   {
     "id": "programming-20261203-r138",
     "direction": "programming",
     "city": "Кисловодск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8515882301
   },
   {
     "id": "programming-20261203-r139",
     "direction": "programming",
     "city": "Батайск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8586009416
   },
   {
     "id": "programming-20261203-r140",
     "direction": "programming",
     "city": "Ессентуки",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8586171037
   },
   {
     "id": "programming-20261203-r141",
     "direction": "programming",
     "city": "Рубцовск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8541783950
   },
   {
     "id": "programming-20261203-r142",
     "direction": "programming",
     "city": "Новочебоксарск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8587152114
   },
   {
     "id": "programming-20261203-r146",
     "direction": "programming",
     "city": "Октябрьский",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8443915640
   },
   {
     "id": "programming-20261203-r147",
     "direction": "programming",
     "city": "Мурино",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8424390210
   },
   {
     "id": "programming-20261203-r148",
     "direction": "programming",
     "city": "Новомосковск",
     "date_begin": "2026-12-03T19:25:07+03:00",
-    "promo": null
+    "promo": null,
+    "avito_id": 8581133898
   }
 ]

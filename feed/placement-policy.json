@@ -4528,11 +4528,12 @@
       "city": "Назрань",
       "population": 128000,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8567771647,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 6.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r136",
@@ -4540,11 +4541,12 @@
       "city": "Нефтеюганск",
       "population": 128000,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8617047002,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r137",
@@ -4552,11 +4554,12 @@
       "city": "Ковров",
       "population": 127800,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8515846674,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r138",
@@ -4564,11 +4567,12 @@
       "city": "Кисловодск",
       "population": 125900,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8424485415,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 6.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r139",
@@ -4576,11 +4580,12 @@
       "city": "Батайск",
       "population": 125400,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8541595975,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r140",
@@ -4588,11 +4593,12 @@
       "city": "Ессентуки",
       "population": 124000,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8653360206,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 6.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r141",
@@ -4600,11 +4606,12 @@
       "city": "Рубцовск",
       "population": 121700,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8519236001,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r142",
@@ -4612,11 +4619,12 @@
       "city": "Новочебоксарск",
       "population": 120400,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8541225442,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r146",
@@ -4624,11 +4632,12 @@
       "city": "Октябрьский",
       "population": 116500,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8533138923,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r147",
@@ -4636,11 +4645,12 @@
       "city": "Мурино",
       "population": 116300,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8424612529,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 20.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r148",
@@ -4648,11 +4658,12 @@
       "city": "Новомосковск",
       "population": 115900,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8466009713,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r149",
@@ -4660,11 +4671,12 @@
       "city": "Михайловск",
       "population": 113700,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8640367108,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 6.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r150",
@@ -4672,11 +4684,12 @@
       "city": "Ханты-Мансийск",
       "population": 113700,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8494516690,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r151",
@@ -4684,11 +4697,12 @@
       "city": "Невинномысск",
       "population": 113100,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8478271087,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 6.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "ml-20261203-r152",
@@ -4696,11 +4710,12 @@
       "city": "Черкесск",
       "population": 113000,
       "direction": "ml",
-      "avito_id": null,
+      "avito_id": 8673725010,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 6.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r130",
@@ -4708,11 +4723,12 @@
       "city": "Обнинск",
       "population": 133000,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8537256520,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r131",
@@ -4720,11 +4736,12 @@
       "city": "Березники",
       "population": 132800,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8595729757,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r133",
@@ -4732,11 +4749,12 @@
       "city": "Кызыл",
       "population": 132000,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8579697067,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r134",
@@ -4744,11 +4762,12 @@
       "city": "Дербент",
       "population": 128100,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8428225720,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r135",
@@ -4756,11 +4775,12 @@
       "city": "Назрань",
       "population": 128000,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8671317486,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r136",
@@ -4768,11 +4788,12 @@
       "city": "Нефтеюганск",
       "population": 128000,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8428513389,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 12.2,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r137",
@@ -4780,11 +4801,12 @@
       "city": "Ковров",
       "population": 127800,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8579037534,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r138",
@@ -4792,11 +4814,12 @@
       "city": "Кисловодск",
       "population": 125900,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8515882301,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r139",
@@ -4804,11 +4827,12 @@
       "city": "Батайск",
       "population": 125400,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8586009416,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r140",
@@ -4816,11 +4840,12 @@
       "city": "Ессентуки",
       "population": 124000,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8586171037,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r141",
@@ -4828,11 +4853,12 @@
       "city": "Рубцовск",
       "population": 121700,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8541783950,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 13.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r142",
@@ -4840,11 +4866,12 @@
       "city": "Новочебоксарск",
       "population": 120400,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8587152114,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r146",
@@ -4852,11 +4879,12 @@
       "city": "Октябрьский",
       "population": 116500,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8443915640,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r147",
@@ -4864,11 +4892,12 @@
       "city": "Мурино",
       "population": 116300,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8424390210,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 19.6,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261203-r148",
@@ -4876,11 +4905,12 @@
       "city": "Новомосковск",
       "population": 115900,
       "direction": "programming",
-      "avito_id": null,
+      "avito_id": 8581133898,
       "kind": "new",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     }
   ],
   "pending_publication_time_moscow": null,
@@ -4921,7 +4951,7 @@
   "verified_at_moscow": "2026-12-02T20:44:33+03:00",
   "manual_pricing_count": 172,
   "base_minimum_exceptions_count": 4,
-  "active_count": 318,
+  "active_count": 342,
   "unwanted_active_count": 0,
   "additional_tutoring_date": "2026-11-11T18:00:00+03:00",
   "additional_tutoring_count": 10,
@@ -17631,7 +17661,7 @@
     }
   },
   "expansion30_20261203": {
-    "state": "ready_to_upload",
+    "state": "verified_complete",
     "population_source": "https://www.mojgorod.ru/cities/pop2025_3.html",
     "base_limit_rub": 25,
     "additions": [
@@ -17906,7 +17936,193 @@
         "kind": "new"
       }
     ],
-    "prepared_at": "2026-12-03T19:25:07+03:00"
+    "prepared_at": "2026-12-03T19:25:07+03:00",
+    "upload_id": 645660088,
+    "verified_at_moscow": "2026-12-03T19:46:13+03:00",
+    "active_in_batch": 30,
+    "verified_minimum_count": 30,
+    "status_by_id": {
+      "ml-20261203-r135": {
+        "avito_id": 8567771647,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 6.5
+      },
+      "ml-20261203-r136": {
+        "avito_id": 8617047002,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 13.1
+      },
+      "ml-20261203-r137": {
+        "avito_id": 8515846674,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 8.7
+      },
+      "ml-20261203-r138": {
+        "avito_id": 8424485415,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 6.5
+      },
+      "ml-20261203-r139": {
+        "avito_id": 8541595975,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 8.7
+      },
+      "ml-20261203-r140": {
+        "avito_id": 8653360206,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 6.5
+      },
+      "ml-20261203-r141": {
+        "avito_id": 8519236001,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 8.7
+      },
+      "ml-20261203-r142": {
+        "avito_id": 8541225442,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 13.1
+      },
+      "ml-20261203-r146": {
+        "avito_id": 8533138923,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 13.1
+      },
+      "ml-20261203-r147": {
+        "avito_id": 8424612529,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 20.3
+      },
+      "ml-20261203-r148": {
+        "avito_id": 8466009713,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 8.7
+      },
+      "ml-20261203-r149": {
+        "avito_id": 8640367108,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 6.5
+      },
+      "ml-20261203-r150": {
+        "avito_id": 8494516690,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 13.1
+      },
+      "ml-20261203-r151": {
+        "avito_id": 8478271087,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 6.5
+      },
+      "ml-20261203-r152": {
+        "avito_id": 8673725010,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 6.5
+      },
+      "programming-20261203-r130": {
+        "avito_id": 8537256520,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 15.5
+      },
+      "programming-20261203-r131": {
+        "avito_id": 8595729757,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 15.5
+      },
+      "programming-20261203-r133": {
+        "avito_id": 8579697067,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 13.3
+      },
+      "programming-20261203-r134": {
+        "avito_id": 8428225720,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 8.7
+      },
+      "programming-20261203-r135": {
+        "avito_id": 8671317486,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 8.7
+      },
+      "programming-20261203-r136": {
+        "avito_id": 8428513389,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 12.2
+      },
+      "programming-20261203-r137": {
+        "avito_id": 8579037534,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 15.5
+      },
+      "programming-20261203-r138": {
+        "avito_id": 8515882301,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 8.7
+      },
+      "programming-20261203-r139": {
+        "avito_id": 8586009416,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 8.1
+      },
+      "programming-20261203-r140": {
+        "avito_id": 8586171037,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 8.7
+      },
+      "programming-20261203-r141": {
+        "avito_id": 8541783950,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 13.3
+      },
+      "programming-20261203-r142": {
+        "avito_id": 8587152114,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 15.5
+      },
+      "programming-20261203-r146": {
+        "avito_id": 8443915640,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 15.5
+      },
+      "programming-20261203-r147": {
+        "avito_id": 8424390210,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 19.6
+      },
+      "programming-20261203-r148": {
+        "avito_id": 8581133898,
+        "active": true,
+        "report_state": "success_published",
+        "base_minimum_rub": 15.5
+      }
+    }
   },
   "retune_20261203": {
     "state": "promotions_verified",
