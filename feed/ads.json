@@ -589,8 +589,10 @@
     "city": "Москва",
     "avito_id": 8262748487,
     "date_begin": "2026-11-12T17:35:00+03:00",
-    "note": "Москва: восстановить по запросу владельца 12.11.2026, базовая цена без продвижения",
-    "promo": null
+    "note": "Снятие с публикации по запросу владельца 07.12.2026",
+    "promo": null,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ai-course-novosibirsk-m8262619718",

@@ -1202,7 +1202,10 @@
       "pricing": "base_minimum_without_daily_limit",
       "bid_rub": 21.8,
       "daily_limit_rub": null,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "pending_unpublication"
     },
     {
       "rank": 11,
@@ -19171,5 +19174,11 @@
       "Хабаровск"
     ],
     "verified_promotion_at_moscow": "2026-12-03T19:47:16+03:00"
+  },
+  "unpublish_ai_course_20261207": {
+    "avito_id": 8262748487,
+    "autoload_id": "ai-course-moskva-m8262748487",
+    "state": "pending_unpublication",
+    "requested_at_moscow": "2026-12-07T13:52:29+03:00"
   }
 }
