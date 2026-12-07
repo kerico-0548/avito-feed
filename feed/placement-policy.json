@@ -1205,7 +1205,8 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "rank": 11,
@@ -4951,10 +4952,10 @@
     "updated_on": "2026-11-13",
     "pricing": "base_minimum_without_daily_limit"
   },
-  "verified_at_moscow": "2026-12-02T20:44:33+03:00",
+  "verified_at_moscow": "2026-12-07T14:10:14+03:00",
   "manual_pricing_count": 172,
   "base_minimum_exceptions_count": 4,
-  "active_count": 342,
+  "active_count": 330,
   "unwanted_active_count": 0,
   "additional_tutoring_date": "2026-11-11T18:00:00+03:00",
   "additional_tutoring_count": 10,
@@ -19178,8 +19179,10 @@
   "unpublish_ai_course_20261207": {
     "avito_id": 8262748487,
     "autoload_id": "ai-course-moskva-m8262748487",
-    "state": "pending_unpublication",
-    "requested_at_moscow": "2026-12-07T13:52:29+03:00"
+    "state": "verified_unpublished",
+    "requested_at_moscow": "2026-12-07T13:52:29+03:00",
+    "actual_avito_status": "old",
+    "verified_at": "2026-12-07T14:10:14+03:00"
   },
   "retune_20261207": {
     "one_time": true,
