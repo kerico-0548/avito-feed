@@ -24,9 +24,9 @@
       "direction": "ml",
       "existing": true,
       "avito_id": 8294130483,
-      "bid_rub": 21.8,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "ml-moskva-m8294130483"
@@ -38,9 +38,9 @@
       "direction": "ml",
       "existing": true,
       "avito_id": 7878433256,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "ml-sankt-peterburg-m7878433256"
@@ -52,9 +52,9 @@
       "direction": "ml",
       "existing": true,
       "avito_id": 8284126947,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "ml-novosibirsk-m8284126947"
@@ -66,9 +66,9 @@
       "direction": "ml",
       "existing": true,
       "avito_id": 8294704382,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "ml-ekaterinburg-m8294704382"
@@ -80,9 +80,9 @@
       "direction": "ml",
       "existing": true,
       "avito_id": 8349164915,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "ml-kazan-m8349164915"
@@ -94,9 +94,9 @@
       "direction": "ml",
       "existing": true,
       "avito_id": 8294566494,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "ml-krasnoyarsk-m8294566494"
@@ -108,9 +108,9 @@
       "direction": "ml",
       "existing": true,
       "avito_id": 7878466953,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "ml-nizhniy-novgorod-m7878466953"
@@ -122,9 +122,9 @@
       "direction": "ml",
       "existing": true,
       "avito_id": 8374096868,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "ml-chelyabinsk-m8374096868"
@@ -136,9 +136,9 @@
       "direction": "ml",
       "existing": true,
       "avito_id": 8326359140,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "ml-ufa-m8326359140"
@@ -150,9 +150,9 @@
       "direction": "ml",
       "existing": true,
       "avito_id": 8407722845,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "ml-krasnodar-m8407722845"
@@ -164,9 +164,9 @@
       "direction": "programming",
       "existing": true,
       "avito_id": 8491135082,
-      "bid_rub": 21.8,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "programming-moskva-1"
@@ -178,9 +178,9 @@
       "direction": "programming",
       "existing": true,
       "avito_id": 8463607590,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "programming-spb-1"
@@ -192,9 +192,9 @@
       "direction": "programming",
       "existing": true,
       "avito_id": 8499284252,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "programming-novosibirsk-1"
@@ -206,9 +206,9 @@
       "direction": "programming",
       "existing": true,
       "avito_id": 8577206412,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "programming-ekaterinburg-1"
@@ -220,9 +220,9 @@
       "direction": "programming",
       "existing": true,
       "avito_id": 8437154025,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "was_active": false,
       "restored": true,
       "autoload_id": "programming-moscow-1",
@@ -235,9 +235,9 @@
       "direction": "programming",
       "existing": true,
       "avito_id": 8445810420,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "programming-krasnoyarsk-1"
@@ -249,9 +249,9 @@
       "direction": "programming",
       "existing": true,
       "avito_id": 8370714313,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "programming-nn-1"
@@ -263,9 +263,9 @@
       "direction": "programming",
       "existing": true,
       "avito_id": 8490846700,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "programming-chelyabinsk-1"
@@ -277,9 +277,9 @@
       "direction": "programming",
       "existing": true,
       "avito_id": 8469905198,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "programming-ufa-1"
@@ -291,9 +291,9 @@
       "direction": "programming",
       "existing": true,
       "avito_id": 8544163151,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "was_active": true,
       "restored": false,
       "autoload_id": "programming-krasnodar-1"
@@ -1219,9 +1219,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1235,9 +1235,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1251,9 +1251,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1267,9 +1267,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1283,9 +1283,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1299,9 +1299,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1315,9 +1315,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1331,9 +1331,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1347,9 +1347,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1363,9 +1363,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1379,9 +1379,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1395,9 +1395,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1411,9 +1411,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1427,9 +1427,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1443,9 +1443,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1459,9 +1459,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1475,9 +1475,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1491,9 +1491,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1507,9 +1507,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1523,9 +1523,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1539,9 +1539,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1555,9 +1555,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1571,9 +1571,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1587,9 +1587,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1603,9 +1603,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1619,9 +1619,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1635,9 +1635,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1651,9 +1651,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1667,9 +1667,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1683,9 +1683,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1699,9 +1699,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1715,9 +1715,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1731,9 +1731,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1747,9 +1747,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1763,9 +1763,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1779,9 +1779,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": true,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1795,9 +1795,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1811,9 +1811,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1827,9 +1827,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -1843,9 +1843,9 @@
       "desired_limit": 60,
       "was_active": false,
       "restored": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "scheduled_at": "2026-11-13T00:40:29+03:00"
     },
     {
@@ -2107,9 +2107,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2123,9 +2123,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2139,9 +2139,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2155,9 +2155,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2171,9 +2171,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2187,9 +2187,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2203,9 +2203,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2219,9 +2219,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2235,9 +2235,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2251,9 +2251,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2267,9 +2267,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2283,9 +2283,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2299,9 +2299,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2315,9 +2315,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2331,9 +2331,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2347,9 +2347,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2363,9 +2363,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2379,9 +2379,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2395,9 +2395,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2411,9 +2411,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 21.8,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2427,9 +2427,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2443,9 +2443,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2459,9 +2459,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2475,9 +2475,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2491,9 +2491,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2507,9 +2507,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2523,9 +2523,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2539,9 +2539,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2555,9 +2555,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2571,9 +2571,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2587,9 +2587,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2603,9 +2603,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2619,9 +2619,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2635,9 +2635,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2651,9 +2651,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2667,9 +2667,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2683,9 +2683,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2699,9 +2699,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2715,9 +2715,9 @@
       "restored": false,
       "was_active": false,
       "existing": false,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "publication_hold": false,
       "scheduled_at": "2026-11-21T02:08:45+03:00"
     },
@@ -2728,9 +2728,9 @@
       "rank": 51,
       "population": 372800,
       "avito_id": 8535762307,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top60-20261122-r52",
@@ -2739,9 +2739,9 @@
       "rank": 52,
       "population": 372100,
       "avito_id": 8464740536,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top60-20261122-r53",
@@ -2750,9 +2750,9 @@
       "rank": 53,
       "population": 356700,
       "avito_id": 8527262717,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top60-20261122-r54",
@@ -2761,9 +2761,9 @@
       "rank": 54,
       "population": 341600,
       "avito_id": 8432885579,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top60-20261122-r55",
@@ -2772,9 +2772,9 @@
       "rank": 55,
       "population": 337100,
       "avito_id": 8412303262,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top60-20261122-r56",
@@ -2783,9 +2783,9 @@
       "rank": 56,
       "population": 335000,
       "avito_id": 8549561025,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top60-20261122-r57",
@@ -2794,9 +2794,9 @@
       "rank": 57,
       "population": 328200,
       "avito_id": 8639586833,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top60-20261122-r58",
@@ -2805,9 +2805,9 @@
       "rank": 58,
       "population": 325000,
       "avito_id": 8501730599,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top60-20261122-r59",
@@ -2816,9 +2816,9 @@
       "rank": 59,
       "population": 321800,
       "avito_id": 8555641365,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top60-20261122-r60",
@@ -2843,9 +2843,9 @@
       "rank": 51,
       "population": 372800,
       "avito_id": 8563307781,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top60-20261122-r52",
@@ -2854,9 +2854,9 @@
       "rank": 52,
       "population": 372100,
       "avito_id": 8412648718,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top60-20261122-r53",
@@ -2865,9 +2865,9 @@
       "rank": 53,
       "population": 356700,
       "avito_id": 8585424539,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top60-20261122-r54",
@@ -2876,9 +2876,9 @@
       "rank": 54,
       "population": 341600,
       "avito_id": 8462656503,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top60-20261122-r55",
@@ -2887,9 +2887,9 @@
       "rank": 55,
       "population": 337100,
       "avito_id": 8509664695,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top60-20261122-r56",
@@ -2898,9 +2898,9 @@
       "rank": 56,
       "population": 335000,
       "avito_id": 8585272772,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -2912,9 +2912,9 @@
       "rank": 57,
       "population": 328200,
       "avito_id": 8554574224,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top60-20261122-r58",
@@ -2923,9 +2923,9 @@
       "rank": 58,
       "population": 325000,
       "avito_id": 8396813195,
-      "bid_rub": 21.6,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -2937,9 +2937,9 @@
       "rank": 59,
       "population": 321800,
       "avito_id": 8474749668,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top60-20261122-r60",
@@ -2948,9 +2948,9 @@
       "rank": 60,
       "population": 313400,
       "avito_id": 8578069970,
-      "bid_rub": 21.8,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207"
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r61",
@@ -2959,9 +2959,9 @@
       "rank": 61,
       "population": 313000,
       "avito_id": 8638967453,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r62",
@@ -2970,9 +2970,9 @@
       "rank": 62,
       "population": 311500,
       "avito_id": 8473857679,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r63",
@@ -2981,9 +2981,9 @@
       "rank": 63,
       "population": 310500,
       "avito_id": 8465772585,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r64",
@@ -2992,9 +2992,9 @@
       "rank": 64,
       "population": 309300,
       "avito_id": 8411635946,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r65",
@@ -3003,9 +3003,9 @@
       "rank": 65,
       "population": 300800,
       "avito_id": 8427960649,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r66",
@@ -3014,9 +3014,9 @@
       "rank": 66,
       "population": 298200,
       "avito_id": 8486317048,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r67",
@@ -3025,9 +3025,9 @@
       "rank": 67,
       "population": 294900,
       "avito_id": 8585660859,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r68",
@@ -3036,9 +3036,9 @@
       "rank": 68,
       "population": 293300,
       "avito_id": 8534413134,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r69",
@@ -3047,9 +3047,9 @@
       "rank": 69,
       "population": 293100,
       "avito_id": 8641576696,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r70",
@@ -3058,9 +3058,9 @@
       "rank": 70,
       "population": 289500,
       "avito_id": 8464092415,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r71",
@@ -3069,9 +3069,9 @@
       "rank": 71,
       "population": 285200,
       "avito_id": 8578871636,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r72",
@@ -3080,9 +3080,9 @@
       "rank": 72,
       "population": 280500,
       "avito_id": 8585229531,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r73",
@@ -3105,9 +3105,9 @@
       "rank": 74,
       "population": 265000,
       "avito_id": 8527215605,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r75",
@@ -3116,9 +3116,9 @@
       "rank": 75,
       "population": 264300,
       "avito_id": 8639426431,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r76",
@@ -3127,9 +3127,9 @@
       "rank": 76,
       "population": 262000,
       "avito_id": 8504053365,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r77",
@@ -3152,9 +3152,9 @@
       "rank": 78,
       "population": 254900,
       "avito_id": 8462499016,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r79",
@@ -3163,9 +3163,9 @@
       "rank": 79,
       "population": 245600,
       "avito_id": 8608186504,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-top80-20261123-r80",
@@ -3174,9 +3174,9 @@
       "rank": 80,
       "population": 240800,
       "avito_id": 8434661255,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r61",
@@ -3185,9 +3185,9 @@
       "rank": 61,
       "population": 313000,
       "avito_id": 8464801292,
-      "bid_rub": 19.0,
-      "daily_limit_rub": 57,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -3199,9 +3199,9 @@
       "rank": 62,
       "population": 311500,
       "avito_id": 8392697190,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r63",
@@ -3210,9 +3210,9 @@
       "rank": 63,
       "population": 310500,
       "avito_id": 8505668212,
-      "bid_rub": 21.6,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -3224,9 +3224,9 @@
       "rank": 64,
       "population": 309300,
       "avito_id": 8639393344,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r65",
@@ -3249,9 +3249,9 @@
       "rank": 66,
       "population": 298200,
       "avito_id": 8465215974,
-      "bid_rub": 20.4,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -3263,9 +3263,9 @@
       "rank": 67,
       "population": 294900,
       "avito_id": 8578502084,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r68",
@@ -3274,9 +3274,9 @@
       "rank": 68,
       "population": 293300,
       "avito_id": 8578381578,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r69",
@@ -3285,9 +3285,9 @@
       "rank": 69,
       "population": 293100,
       "avito_id": 8554530448,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r70",
@@ -3296,9 +3296,9 @@
       "rank": 70,
       "population": 289500,
       "avito_id": 8527415269,
-      "bid_rub": 21.6,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -3310,9 +3310,9 @@
       "rank": 71,
       "population": 285200,
       "avito_id": 8486703853,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r72",
@@ -3321,9 +3321,9 @@
       "rank": 72,
       "population": 280500,
       "avito_id": 8581293753,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r73",
@@ -3343,9 +3343,9 @@
       "rank": 74,
       "population": 265000,
       "avito_id": 8640820718,
-      "bid_rub": 21.6,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -3357,9 +3357,9 @@
       "rank": 75,
       "population": 264300,
       "avito_id": 8505814133,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r76",
@@ -3368,9 +3368,9 @@
       "rank": 76,
       "population": 262000,
       "avito_id": 8501725563,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r77",
@@ -3379,9 +3379,9 @@
       "rank": 77,
       "population": 259400,
       "avito_id": 8639524149,
-      "bid_rub": 21.8,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207"
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r78",
@@ -3390,9 +3390,9 @@
       "rank": 78,
       "population": 254900,
       "avito_id": 8555306954,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r79",
@@ -3401,9 +3401,9 @@
       "rank": 79,
       "population": 245600,
       "avito_id": 8487460577,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "programming-top80-20261123-r80",
@@ -3412,9 +3412,9 @@
       "rank": 80,
       "population": 240800,
       "avito_id": 8487540898,
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207"
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214"
     },
     {
       "autoload_id": "ml-20261126-r81",
@@ -3423,9 +3423,9 @@
       "rank": 81,
       "population": 240100,
       "avito_id": 8554992341,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 22,
+      "daily_limit_rub": 66
     },
     {
       "autoload_id": "ml-20261126-r82",
@@ -3434,9 +3434,9 @@
       "rank": 82,
       "population": 239900,
       "avito_id": 8434352328,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 21,
+      "daily_limit_rub": 63
     },
     {
       "autoload_id": "ml-20261126-r84",
@@ -3445,9 +3445,9 @@
       "rank": 84,
       "population": 234600,
       "avito_id": 8503903109,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 19,
+      "daily_limit_rub": 57
     },
     {
       "autoload_id": "ml-20261126-r85",
@@ -3456,9 +3456,9 @@
       "rank": 85,
       "population": 233700,
       "avito_id": 8536983434,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 21,
+      "daily_limit_rub": 63
     },
     {
       "autoload_id": "ml-20261126-r87",
@@ -3467,9 +3467,9 @@
       "rank": 87,
       "population": 224300,
       "avito_id": 8464011343,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 19,
+      "daily_limit_rub": 57
     },
     {
       "autoload_id": "ml-20261126-r88",
@@ -3478,9 +3478,9 @@
       "rank": 88,
       "population": 224100,
       "avito_id": 8562846391,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 20,
+      "daily_limit_rub": 60
     },
     {
       "autoload_id": "ml-20261126-r89",
@@ -3489,9 +3489,9 @@
       "rank": 89,
       "population": 219400,
       "avito_id": 8411779126,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 19,
+      "daily_limit_rub": 57
     },
     {
       "autoload_id": "ml-20261126-r90",
@@ -3500,9 +3500,9 @@
       "rank": 90,
       "population": 219100,
       "avito_id": 8563542162,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 22,
+      "daily_limit_rub": 66
     },
     {
       "autoload_id": "ml-20261126-r91",
@@ -3511,9 +3511,9 @@
       "rank": 91,
       "population": 219100,
       "avito_id": 8533985046,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 19,
+      "daily_limit_rub": 57
     },
     {
       "autoload_id": "ml-20261126-r92",
@@ -3522,9 +3522,9 @@
       "rank": 92,
       "population": 217000,
       "avito_id": 8581613299,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 19,
+      "daily_limit_rub": 57
     },
     {
       "autoload_id": "ml-20261126-r93",
@@ -3533,9 +3533,9 @@
       "rank": 93,
       "population": 215900,
       "avito_id": 8508896402,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 19,
+      "daily_limit_rub": 57
     },
     {
       "autoload_id": "ml-20261126-r94",
@@ -3544,9 +3544,9 @@
       "rank": 94,
       "population": 213400,
       "avito_id": 8578895263,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 20,
+      "daily_limit_rub": 60
     },
     {
       "autoload_id": "ml-20261126-r97",
@@ -3555,9 +3555,9 @@
       "rank": 97,
       "population": 185500,
       "avito_id": 8486592687,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 19,
+      "daily_limit_rub": 57
     },
     {
       "autoload_id": "ml-20261126-r98",
@@ -3566,9 +3566,9 @@
       "rank": 98,
       "population": 185400,
       "avito_id": 8554086288,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 20,
+      "daily_limit_rub": 60
     },
     {
       "autoload_id": "ml-20261126-r99",
@@ -3577,9 +3577,9 @@
       "rank": 99,
       "population": 185400,
       "avito_id": 8487687763,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 22,
+      "daily_limit_rub": 66
     },
     {
       "autoload_id": "ml-20261126-r100",
@@ -3588,9 +3588,9 @@
       "rank": 100,
       "population": 184300,
       "avito_id": 8474326096,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 19,
+      "daily_limit_rub": 57
     },
     {
       "autoload_id": "ml-20261126-r101",
@@ -3599,9 +3599,9 @@
       "rank": 101,
       "population": 182000,
       "avito_id": 8485956996,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 21,
+      "daily_limit_rub": 63
     },
     {
       "autoload_id": "ml-20261126-r102",
@@ -3610,9 +3610,9 @@
       "rank": 102,
       "population": 180700,
       "avito_id": 8436635726,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 20,
+      "daily_limit_rub": 60
     },
     {
       "autoload_id": "ml-20261126-r103",
@@ -3621,9 +3621,9 @@
       "rank": 103,
       "population": 179200,
       "avito_id": 8484746127,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 19,
+      "daily_limit_rub": 57
     },
     {
       "autoload_id": "ml-20261126-r104",
@@ -3632,9 +3632,9 @@
       "rank": 104,
       "population": 178800,
       "avito_id": 8509392336,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 21,
+      "daily_limit_rub": 63
     },
     {
       "autoload_id": "programming-20261126-r81",
@@ -3643,9 +3643,9 @@
       "rank": 81,
       "population": 240100,
       "avito_id": 8534348689,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 21,
+      "daily_limit_rub": 63
     },
     {
       "autoload_id": "programming-20261126-r82",
@@ -3654,9 +3654,9 @@
       "rank": 82,
       "population": 239900,
       "avito_id": 8527229675,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 20,
+      "daily_limit_rub": 60
     },
     {
       "autoload_id": "programming-20261126-r83",
@@ -3665,9 +3665,9 @@
       "rank": 83,
       "population": 238500,
       "avito_id": 8501669665,
-      "pricing": "retune_20261207",
-      "bid_rub": 21.8,
-      "daily_limit_rub": null
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 25,
+      "daily_limit_rub": 75
     },
     {
       "autoload_id": "programming-20261126-r84",
@@ -3676,9 +3676,9 @@
       "rank": 84,
       "population": 234600,
       "avito_id": 8436469631,
-      "pricing": "retune_20261207",
-      "bid_rub": 20.4,
-      "daily_limit_rub": null,
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -3690,9 +3690,9 @@
       "rank": 85,
       "population": 233700,
       "avito_id": 8428017115,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 20,
+      "daily_limit_rub": 60
     },
     {
       "autoload_id": "programming-20261126-r86",
@@ -3712,9 +3712,9 @@
       "rank": 87,
       "population": 224300,
       "avito_id": 8621742327,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 20,
+      "daily_limit_rub": 60
     },
     {
       "autoload_id": "programming-20261126-r88",
@@ -3723,9 +3723,9 @@
       "rank": 88,
       "population": 224100,
       "avito_id": 8554798575,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 23,
+      "daily_limit_rub": 69
     },
     {
       "autoload_id": "programming-20261126-r89",
@@ -3734,9 +3734,9 @@
       "rank": 89,
       "population": 219400,
       "avito_id": 8487013085,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 20,
+      "daily_limit_rub": 60
     },
     {
       "autoload_id": "programming-20261126-r90",
@@ -3745,9 +3745,9 @@
       "rank": 90,
       "population": 219100,
       "avito_id": 8585474365,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 21,
+      "daily_limit_rub": 63
     },
     {
       "autoload_id": "programming-20261126-r91",
@@ -3756,9 +3756,9 @@
       "rank": 91,
       "population": 219100,
       "avito_id": 8537635351,
-      "pricing": "retune_20261207",
-      "bid_rub": 20.4,
-      "daily_limit_rub": null,
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -3770,9 +3770,9 @@
       "rank": 92,
       "population": 217000,
       "avito_id": 8584842932,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 20,
+      "daily_limit_rub": 60
     },
     {
       "autoload_id": "programming-20261126-r93",
@@ -3781,9 +3781,9 @@
       "rank": 93,
       "population": 215900,
       "avito_id": 8486706209,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 21,
+      "daily_limit_rub": 63
     },
     {
       "autoload_id": "programming-20261126-r94",
@@ -3792,9 +3792,9 @@
       "rank": 94,
       "population": 213400,
       "avito_id": 8487519047,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 23,
+      "daily_limit_rub": 69
     },
     {
       "autoload_id": "programming-20261126-r95",
@@ -3803,9 +3803,9 @@
       "rank": 95,
       "population": 197000,
       "avito_id": 8436237565,
-      "pricing": "retune_20261207",
-      "bid_rub": 21.8,
-      "daily_limit_rub": null
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 25,
+      "daily_limit_rub": 75
     },
     {
       "autoload_id": "programming-20261126-r96",
@@ -3825,9 +3825,9 @@
       "rank": 97,
       "population": 185500,
       "avito_id": 8487090059,
-      "pricing": "retune_20261207",
-      "bid_rub": 20.4,
-      "daily_limit_rub": null,
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
       "publication_state": "rejected_replaced",
       "exclude_from_feed": true,
       "publication_disabled": true
@@ -3839,9 +3839,9 @@
       "rank": 98,
       "population": 185400,
       "avito_id": 8504231768,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 23,
+      "daily_limit_rub": 69
     },
     {
       "autoload_id": "programming-20261126-r99",
@@ -3850,9 +3850,9 @@
       "rank": 99,
       "population": 185400,
       "avito_id": 8534962745,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 21,
+      "daily_limit_rub": 63
     },
     {
       "autoload_id": "programming-20261126-r100",
@@ -3861,9 +3861,9 @@
       "rank": 100,
       "population": 184300,
       "avito_id": 8464419801,
-      "pricing": "retune_20261207",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54
+      "pricing": "ml_programming_step_20261214",
+      "bid_rub": 20,
+      "daily_limit_rub": 60
     },
     {
       "autoload_id": "ml-20261202-r105",
@@ -3873,9 +3873,9 @@
       "rank": 105,
       "population": 175800,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -3886,9 +3886,9 @@
       "rank": 106,
       "population": 170400,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -3899,9 +3899,9 @@
       "rank": 107,
       "population": 169600,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -3912,9 +3912,9 @@
       "rank": 108,
       "population": 164300,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -3925,9 +3925,9 @@
       "rank": 109,
       "population": 162900,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -3938,9 +3938,9 @@
       "rank": 110,
       "population": 162500,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -3951,9 +3951,9 @@
       "rank": 111,
       "population": 161100,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -3964,9 +3964,9 @@
       "rank": 112,
       "population": 161100,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -3977,9 +3977,9 @@
       "rank": 113,
       "population": 160300,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -3990,9 +3990,9 @@
       "rank": 114,
       "population": 159600,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4003,9 +4003,9 @@
       "rank": 116,
       "population": 157200,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4016,9 +4016,9 @@
       "rank": 117,
       "population": 155400,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4029,9 +4029,9 @@
       "rank": 118,
       "population": 151100,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4042,9 +4042,9 @@
       "rank": 119,
       "population": 146700,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4055,9 +4055,9 @@
       "rank": 120,
       "population": 145000,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4068,9 +4068,9 @@
       "rank": 101,
       "population": 182000,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4081,9 +4081,9 @@
       "rank": 102,
       "population": 180700,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4094,9 +4094,9 @@
       "rank": 103,
       "population": 179200,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4107,9 +4107,9 @@
       "rank": 104,
       "population": 178800,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4121,9 +4121,9 @@
       "population": 175800,
       "kind": "new",
       "replaces_rejected": "programming-top60-20261122-r56",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4135,9 +4135,9 @@
       "population": 170400,
       "kind": "new",
       "replaces_rejected": "programming-top60-20261122-r58",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4149,9 +4149,9 @@
       "population": 169600,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r61",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4163,9 +4163,9 @@
       "population": 164300,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r63",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4177,9 +4177,9 @@
       "population": 162900,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r65",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4191,9 +4191,9 @@
       "population": 162500,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r66",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4205,9 +4205,9 @@
       "population": 161100,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r70",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4219,9 +4219,9 @@
       "population": 161100,
       "kind": "new",
       "replaces_rejected": "programming-top80-20261123-r74",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4233,9 +4233,9 @@
       "population": 160300,
       "kind": "new",
       "replaces_rejected": "programming-20261126-r84",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4247,9 +4247,9 @@
       "population": 159600,
       "kind": "new",
       "replaces_rejected": "programming-20261126-r91",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4261,9 +4261,9 @@
       "population": 157200,
       "kind": "new",
       "replaces_rejected": "programming-20261126-r97",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4274,9 +4274,9 @@
       "direction": "ml",
       "avito_id": 8468735151,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4287,9 +4287,9 @@
       "direction": "ml",
       "avito_id": 8567553287,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4300,9 +4300,9 @@
       "direction": "ml",
       "avito_id": 8555336715,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4313,9 +4313,9 @@
       "direction": "ml",
       "avito_id": 8477995133,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4326,9 +4326,9 @@
       "direction": "ml",
       "avito_id": 8652995055,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4339,9 +4339,9 @@
       "direction": "ml",
       "avito_id": 8541479320,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4352,9 +4352,9 @@
       "direction": "ml",
       "avito_id": 8537640574,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4365,9 +4365,9 @@
       "direction": "ml",
       "avito_id": 8672876780,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4378,9 +4378,9 @@
       "direction": "ml",
       "avito_id": 8527559945,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4391,9 +4391,9 @@
       "direction": "ml",
       "avito_id": 8504732028,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4417,9 +4417,9 @@
       "direction": "programming",
       "avito_id": 8486460299,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4430,9 +4430,9 @@
       "direction": "programming",
       "avito_id": 8585240858,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4443,9 +4443,9 @@
       "direction": "programming",
       "avito_id": 8533218888,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4508,9 +4508,9 @@
       "direction": "programming",
       "avito_id": 8554829422,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4534,9 +4534,9 @@
       "direction": "ml",
       "avito_id": 8567771647,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4547,9 +4547,9 @@
       "direction": "ml",
       "avito_id": 8617047002,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4560,9 +4560,9 @@
       "direction": "ml",
       "avito_id": 8515846674,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4573,9 +4573,9 @@
       "direction": "ml",
       "avito_id": 8424485415,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4586,9 +4586,9 @@
       "direction": "ml",
       "avito_id": 8541595975,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4599,9 +4599,9 @@
       "direction": "ml",
       "avito_id": 8653360206,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4612,9 +4612,9 @@
       "direction": "ml",
       "avito_id": 8519236001,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4625,9 +4625,9 @@
       "direction": "ml",
       "avito_id": 8541225442,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4638,9 +4638,9 @@
       "direction": "ml",
       "avito_id": 8533138923,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4651,9 +4651,9 @@
       "direction": "ml",
       "avito_id": 8424612529,
       "kind": "new",
-      "bid_rub": 20.3,
-      "daily_limit_rub": null,
-      "pricing": "retune_20261207",
+      "bid_rub": 25,
+      "daily_limit_rub": 75,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4664,9 +4664,9 @@
       "direction": "ml",
       "avito_id": 8466009713,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 19,
+      "daily_limit_rub": 57,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4677,9 +4677,9 @@
       "direction": "ml",
       "avito_id": 8640367108,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4690,9 +4690,9 @@
       "direction": "ml",
       "avito_id": 8494516690,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4703,9 +4703,9 @@
       "direction": "ml",
       "avito_id": 8478271087,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4716,9 +4716,9 @@
       "direction": "ml",
       "avito_id": 8673725010,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4755,9 +4755,9 @@
       "direction": "programming",
       "avito_id": 8579697067,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 20,
+      "daily_limit_rub": 60,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4781,9 +4781,9 @@
       "direction": "programming",
       "avito_id": 8671317486,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 22,
+      "daily_limit_rub": 66,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4807,9 +4807,9 @@
       "direction": "programming",
       "avito_id": 8579037534,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 23,
+      "daily_limit_rub": 69,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4833,9 +4833,9 @@
       "direction": "programming",
       "avito_id": 8586009416,
       "kind": "new",
-      "bid_rub": 18.0,
-      "daily_limit_rub": 54,
-      "pricing": "retune_20261207",
+      "bid_rub": 21,
+      "daily_limit_rub": 63,
+      "pricing": "ml_programming_step_20261214",
       "publication_state": "active"
     },
     {
@@ -4918,7 +4918,7 @@
     }
   ],
   "pending_publication_time_moscow": null,
-  "verified_active_pricing_count": 176,
+  "verified_active_pricing_count": 330,
   "state": "awaiting_new_publications_20261126",
   "direction_override_rub": {
     "ml": {
@@ -4952,9 +4952,9 @@
     "updated_on": "2026-11-13",
     "pricing": "base_minimum_without_daily_limit"
   },
-  "verified_at_moscow": "2026-12-07T14:10:14+03:00",
-  "manual_pricing_count": 172,
-  "base_minimum_exceptions_count": 4,
+  "verified_at_moscow": "2026-12-14T01:25:57+03:00",
+  "manual_pricing_count": 329,
+  "base_minimum_exceptions_count": 1,
   "active_count": 330,
   "unwanted_active_count": 0,
   "additional_tutoring_date": "2026-11-11T18:00:00+03:00",
@@ -25678,6 +25678,3094 @@
           "bid": 105,
           "daily_limit": 315
         }
+      }
+    ]
+  },
+  "ml_programming_step_20261214": {
+    "one_time": true,
+    "verified_at_moscow": "2026-12-14T01:25:57+03:00",
+    "maximum_new_bid_rub": 25,
+    "rule": "Next higher Avito manual bid, capped at 25 RUB. Keep higher base minima unchanged. Daily limit 3x.",
+    "active_count": 330,
+    "targeted": 256,
+    "changed": 255,
+    "outcomes": {
+      "step": 237,
+      "capped": 18,
+      "at_or_above_cap": 1
+    },
+    "items": [
+      {
+        "avito_id": 7878433256,
+        "autoload_id": "ml-sankt-peterburg-m7878433256",
+        "city": "Санкт-Петербург",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2800,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 7878466953,
+        "autoload_id": "ml-nizhniy-novgorod-m7878466953",
+        "city": "Нижний Новгород",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8284126947,
+        "autoload_id": "ml-novosibirsk-m8284126947",
+        "city": "Новосибирск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8294130483,
+        "autoload_id": "ml-moskva-m8294130483",
+        "city": "Москва",
+        "direction": "ml",
+        "previous_bid_penny": 2180,
+        "previous_limit_penny": null,
+        "next_step_penny": 3100,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8294566494,
+        "autoload_id": "ml-krasnoyarsk-m8294566494",
+        "city": "Красноярск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8294581876,
+        "autoload_id": "ml-rostov-na-donu-m8294581876",
+        "city": "Ростов-на-Дону",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8294704382,
+        "autoload_id": "ml-ekaterinburg-m8294704382",
+        "city": "Екатеринбург",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8302238426,
+        "autoload_id": "ml-saratov-m8302238426",
+        "city": "Саратов",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8326359140,
+        "autoload_id": "ml-ufa-m8326359140",
+        "city": "Уфа",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8326627823,
+        "autoload_id": "ml-perm-m8326627823",
+        "city": "Пермь",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8341110771,
+        "autoload_id": "ml-samara-m8341110771",
+        "city": "Самара",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8346775529,
+        "autoload_id": "ml-voronezh-m8346775529",
+        "city": "Воронеж",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8347672541,
+        "autoload_id": "programming-togliatti-1",
+        "city": "Тольятти",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8347949702,
+        "autoload_id": "programming-makhachkala-1",
+        "city": "Махачкала",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8349164915,
+        "autoload_id": "ml-kazan-m8349164915",
+        "city": "Казань",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8360224447,
+        "autoload_id": "programming-samara-1",
+        "city": "Самара",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8364019340,
+        "autoload_id": "ml-izhevsk-1",
+        "city": "Ижевск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8364822011,
+        "autoload_id": "programming-irkutsk-1",
+        "city": "Иркутск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8370714313,
+        "autoload_id": "programming-nn-1",
+        "city": "Нижний Новгород",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8372444666,
+        "autoload_id": "ml-vladivostok-1",
+        "city": "Владивосток",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8374096868,
+        "autoload_id": "ml-chelyabinsk-m8374096868",
+        "city": "Челябинск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8392697190,
+        "autoload_id": "programming-top80-20261123-r62",
+        "city": "Вологда",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8392745341,
+        "autoload_id": "programming-top50-20261121-r42",
+        "city": "Астрахань",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8396297731,
+        "autoload_id": "programming-top30-20261113-r30",
+        "city": "Томск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8396813195,
+        "autoload_id": "programming-top60-20261122-r58",
+        "city": "Калуга",
+        "direction": "programming",
+        "previous_bid_penny": 2160,
+        "previous_limit_penny": null,
+        "next_step_penny": 3100,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8398370668,
+        "autoload_id": "ml-makhachkala-2",
+        "city": "Махачкала",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8398623834,
+        "autoload_id": "programming-izhevsk-1",
+        "city": "Ижевск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8400315853,
+        "autoload_id": "programming-omsk-1",
+        "city": "Омск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8400577249,
+        "autoload_id": "ml-irkutsk-1",
+        "city": "Иркутск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8400778531,
+        "autoload_id": "programming-tyumen-1",
+        "city": "Тюмень",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8406948441,
+        "autoload_id": "ml-volgograd-m8406948441",
+        "city": "Волгоград",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8407722845,
+        "autoload_id": "ml-krasnodar-m8407722845",
+        "city": "Краснодар",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8410429867,
+        "autoload_id": "programming-perm-1",
+        "city": "Пермь",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8411124009,
+        "autoload_id": "programming-top50-20261121-r49",
+        "city": "Магнитогорск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8411635946,
+        "autoload_id": "ml-top80-20261123-r64",
+        "city": "Саранск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8411779126,
+        "autoload_id": "ml-20261126-r89",
+        "city": "Братск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8411988659,
+        "autoload_id": "ml-top50-20261121-r33",
+        "city": "Оренбург",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8412303262,
+        "autoload_id": "ml-top60-20261122-r55",
+        "city": "Чита",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8412573152,
+        "autoload_id": "programming-top50-20261121-r38",
+        "city": "Калининград",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8412648718,
+        "autoload_id": "programming-top60-20261122-r52",
+        "city": "Брянск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8414045550,
+        "autoload_id": "programming-ulyanovsk-1",
+        "city": "Ульяновск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8414574481,
+        "autoload_id": "programming-vladivostok-1",
+        "city": "Владивосток",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8414768062,
+        "autoload_id": "ml-chelny-1",
+        "city": "Набережные Челны",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8420218945,
+        "autoload_id": "ml-tomsk-1",
+        "city": "Томск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8420658077,
+        "autoload_id": "ml-ulyanovsk-1",
+        "city": "Ульяновск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8424485415,
+        "autoload_id": "ml-20261203-r138",
+        "city": "Кисловодск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8424612529,
+        "autoload_id": "ml-20261203-r147",
+        "city": "Мурино",
+        "direction": "ml",
+        "previous_bid_penny": 2030,
+        "previous_limit_penny": null,
+        "next_step_penny": 2800,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8427960649,
+        "autoload_id": "ml-top80-20261123-r65",
+        "city": "Курган",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8428017115,
+        "autoload_id": "programming-20261126-r85",
+        "city": "Комсомольск-на-Амуре",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8432885579,
+        "autoload_id": "ml-top60-20261122-r54",
+        "city": "Владимир",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8433003707,
+        "autoload_id": "ml-top50-20261121-r37",
+        "city": "Чебоксары",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8434017047,
+        "autoload_id": "programming-top50-20261121-r50",
+        "city": "Грозный",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8434352328,
+        "autoload_id": "ml-20261126-r82",
+        "city": "Благовещенск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8434661255,
+        "autoload_id": "ml-top80-20261123-r80",
+        "city": "Нижнекамск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8436237565,
+        "autoload_id": "programming-20261126-r95",
+        "city": "Красногорск",
+        "direction": "programming",
+        "previous_bid_penny": 2180,
+        "previous_limit_penny": null,
+        "next_step_penny": 3400,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8436469631,
+        "autoload_id": "programming-20261126-r84",
+        "city": "Петрозаводск",
+        "direction": "programming",
+        "previous_bid_penny": 2040,
+        "previous_limit_penny": null,
+        "next_step_penny": 3000,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8436635726,
+        "autoload_id": "ml-20261126-r102",
+        "city": "Балаково",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8437154025,
+        "autoload_id": "programming-moscow-1",
+        "city": "Казань",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8444740394,
+        "autoload_id": "programming-20261202-r116",
+        "city": "Златоуст",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8444991415,
+        "autoload_id": "programming-khabarovsk-1",
+        "city": "Хабаровск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8445048283,
+        "autoload_id": "programming-barnaul-1",
+        "city": "Барнаул",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8445810420,
+        "autoload_id": "programming-krasnoyarsk-1",
+        "city": "Красноярск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8445851291,
+        "autoload_id": "ml-top50-20261121-r43",
+        "city": "Тула",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8446168436,
+        "autoload_id": "ml-top50-20261121-r34",
+        "city": "Новокузнецк",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8446384961,
+        "autoload_id": "programming-top50-20261121-r32",
+        "city": "Кемерово",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8454344352,
+        "autoload_id": "programming-top50-20261121-r47",
+        "city": "Сургут",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8454354818,
+        "autoload_id": "programming-top50-20261121-r37",
+        "city": "Чебоксары",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8462499016,
+        "autoload_id": "ml-top80-20261123-r78",
+        "city": "Тамбов",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8462656503,
+        "autoload_id": "programming-top60-20261122-r54",
+        "city": "Владимир",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8463216455,
+        "autoload_id": "ml-yaroslavl-1",
+        "city": "Ярославль",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8463416277,
+        "autoload_id": "ml-togliatti-1",
+        "city": "Тольятти",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8463607590,
+        "autoload_id": "programming-spb-1",
+        "city": "Санкт-Петербург",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8464011343,
+        "autoload_id": "ml-20261126-r87",
+        "city": "Великий Новгород",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8464092415,
+        "autoload_id": "ml-top80-20261123-r70",
+        "city": "Орёл",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8464169294,
+        "autoload_id": "programming-top50-20261121-r39",
+        "city": "Пенза",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8464419801,
+        "autoload_id": "programming-20261126-r100",
+        "city": "Абакан",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8464740536,
+        "autoload_id": "ml-top60-20261122-r52",
+        "city": "Брянск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8464801292,
+        "autoload_id": "programming-top80-20261123-r61",
+        "city": "Волжский",
+        "direction": "programming",
+        "previous_bid_penny": 1900,
+        "previous_limit_penny": 5700,
+        "next_step_penny": 2800,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8465215974,
+        "autoload_id": "programming-top80-20261123-r66",
+        "city": "Череповец",
+        "direction": "programming",
+        "previous_bid_penny": 2040,
+        "previous_limit_penny": null,
+        "next_step_penny": 3000,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8465772585,
+        "autoload_id": "ml-top80-20261123-r63",
+        "city": "Смоленск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8466009713,
+        "autoload_id": "ml-20261203-r148",
+        "city": "Новомосковск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8468735151,
+        "autoload_id": "ml-20261202b-r121",
+        "city": "Копейск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8469905198,
+        "autoload_id": "programming-ufa-1",
+        "city": "Уфа",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8472440087,
+        "autoload_id": "programming-top50-20261121-r34",
+        "city": "Новокузнецк",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8472914353,
+        "autoload_id": "programming-rostov-1",
+        "city": "Ростов-на-Дону",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8473857679,
+        "autoload_id": "ml-top80-20261123-r62",
+        "city": "Вологда",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8474326096,
+        "autoload_id": "ml-20261126-r100",
+        "city": "Абакан",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8474399075,
+        "autoload_id": "programming-top50-20261121-r36",
+        "city": "Севастополь",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8474545551,
+        "autoload_id": "programming-top50-20261121-r33",
+        "city": "Оренбург",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8474681301,
+        "autoload_id": "programming-top50-20261121-r35",
+        "city": "Рязань",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8474749668,
+        "autoload_id": "programming-top60-20261122-r59",
+        "city": "Белгород",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8477995133,
+        "autoload_id": "ml-20261202b-r127",
+        "city": "Нефтекамск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8478271087,
+        "autoload_id": "ml-20261203-r151",
+        "city": "Невинномысск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8478740248,
+        "autoload_id": "ml-20261202-r110",
+        "city": "Петропавловск-Камчатский",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8479391558,
+        "autoload_id": "ml-omsk-m8479391558",
+        "city": "Омск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8484089044,
+        "autoload_id": "programming-top50-20261121-r48",
+        "city": "Тверь",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8484643192,
+        "autoload_id": "programming-top80-20261123-r65",
+        "city": "Курган",
+        "direction": "programming",
+        "previous_bid_penny": 2550,
+        "previous_limit_penny": null,
+        "next_step_penny": 3600,
+        "bid_penny": 2550,
+        "daily_limit_penny": null,
+        "result": "at_or_above_cap"
+      },
+      {
+        "avito_id": 8484746127,
+        "autoload_id": "ml-20261126-r103",
+        "city": "Бийск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8485956996,
+        "autoload_id": "ml-20261126-r101",
+        "city": "Южно-Сахалинск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8486317048,
+        "autoload_id": "ml-top80-20261123-r66",
+        "city": "Череповец",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8486460299,
+        "autoload_id": "programming-20261202b-r118",
+        "city": "Керчь",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8486592687,
+        "autoload_id": "ml-20261126-r97",
+        "city": "Псков",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8486703853,
+        "autoload_id": "programming-top80-20261123-r71",
+        "city": "Йошкар-Ола",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8486706209,
+        "autoload_id": "programming-20261126-r93",
+        "city": "Старый Оскол",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8487013085,
+        "autoload_id": "programming-20261126-r89",
+        "city": "Братск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8487090059,
+        "autoload_id": "programming-20261126-r97",
+        "city": "Псков",
+        "direction": "programming",
+        "previous_bid_penny": 2040,
+        "previous_limit_penny": null,
+        "next_step_penny": 3000,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8487272483,
+        "autoload_id": "ml-top50-20261121-r45",
+        "city": "Улан-Удэ",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8487460577,
+        "autoload_id": "programming-top80-20261123-r79",
+        "city": "Нальчик",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8487519047,
+        "autoload_id": "programming-20261126-r94",
+        "city": "Дзержинск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8487540898,
+        "autoload_id": "programming-top80-20261123-r80",
+        "city": "Нижнекамск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8487687763,
+        "autoload_id": "ml-20261126-r99",
+        "city": "Армавир",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8490650384,
+        "autoload_id": "programming-volgograd-1",
+        "city": "Волгоград",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8490846700,
+        "autoload_id": "programming-chelyabinsk-1",
+        "city": "Челябинск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8491135082,
+        "autoload_id": "programming-moskva-1",
+        "city": "Москва",
+        "direction": "programming",
+        "previous_bid_penny": 2180,
+        "previous_limit_penny": null,
+        "next_step_penny": 3100,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8494516690,
+        "autoload_id": "ml-20261203-r150",
+        "city": "Ханты-Мансийск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8495212973,
+        "autoload_id": "ml-top50-20261121-r41",
+        "city": "Киров",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8499284252,
+        "autoload_id": "programming-novosibirsk-1",
+        "city": "Новосибирск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8501423268,
+        "autoload_id": "ml-top50-20261121-r46",
+        "city": "Курск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8501669665,
+        "autoload_id": "programming-20261126-r83",
+        "city": "Люберцы",
+        "direction": "programming",
+        "previous_bid_penny": 2180,
+        "previous_limit_penny": null,
+        "next_step_penny": 3400,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8501725563,
+        "autoload_id": "programming-top80-20261123-r76",
+        "city": "Новороссийск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8501730599,
+        "autoload_id": "ml-top60-20261122-r58",
+        "city": "Калуга",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8503903109,
+        "autoload_id": "ml-20261126-r84",
+        "city": "Петрозаводск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8504053365,
+        "autoload_id": "ml-top80-20261123-r76",
+        "city": "Новороссийск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8504231768,
+        "autoload_id": "programming-20261126-r98",
+        "city": "Орск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8504732028,
+        "autoload_id": "ml-20261202b-r134",
+        "city": "Дербент",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8505043330,
+        "autoload_id": "ml-top50-20261121-r40",
+        "city": "Липецк",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8505233700,
+        "autoload_id": "ml-top50-20261121-r39",
+        "city": "Пенза",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8505668212,
+        "autoload_id": "programming-top80-20261123-r63",
+        "city": "Смоленск",
+        "direction": "programming",
+        "previous_bid_penny": 2160,
+        "previous_limit_penny": null,
+        "next_step_penny": 3100,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8505814133,
+        "autoload_id": "programming-top80-20261123-r75",
+        "city": "Мурманск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8506534349,
+        "autoload_id": "programming-20261202-r105",
+        "city": "Норильск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8508896402,
+        "autoload_id": "ml-20261126-r93",
+        "city": "Старый Оскол",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8508984250,
+        "autoload_id": "programming-top50-20261121-r31",
+        "city": "Балашиха",
+        "direction": "programming",
+        "previous_bid_penny": 2180,
+        "previous_limit_penny": null,
+        "next_step_penny": 3400,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8509053618,
+        "autoload_id": "programming-top50-20261121-r41",
+        "city": "Киров",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8509332643,
+        "autoload_id": "ml-top50-20261121-r49",
+        "city": "Магнитогорск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8509392336,
+        "autoload_id": "ml-20261126-r104",
+        "city": "Уссурийск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8509664695,
+        "autoload_id": "programming-top60-20261122-r55",
+        "city": "Чита",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8509671796,
+        "autoload_id": "ml-top50-20261121-r38",
+        "city": "Калининград",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8515846674,
+        "autoload_id": "ml-20261203-r137",
+        "city": "Ковров",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8516051750,
+        "autoload_id": "programming-20261202-r103",
+        "city": "Бийск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8516630500,
+        "autoload_id": "ml-20261202-r108",
+        "city": "Альметьевск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8517680962,
+        "autoload_id": "ml-barnaul-1",
+        "city": "Барнаул",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8519236001,
+        "autoload_id": "ml-20261203-r141",
+        "city": "Рубцовск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8519545570,
+        "autoload_id": "ml-20261202-r107",
+        "city": "Рыбинск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8519663756,
+        "autoload_id": "programming-20261202-r113",
+        "city": "Каменск-Уральский",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8520836378,
+        "autoload_id": "programming-saratov-1",
+        "city": "Саратов",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8521749165,
+        "autoload_id": "ml-stavropol-1",
+        "city": "Ставрополь",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8527215605,
+        "autoload_id": "ml-top80-20261123-r74",
+        "city": "Кострома",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8527229675,
+        "autoload_id": "programming-20261126-r82",
+        "city": "Благовещенск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8527262717,
+        "autoload_id": "ml-top60-20261122-r53",
+        "city": "Иваново",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8527415269,
+        "autoload_id": "programming-top80-20261123-r70",
+        "city": "Орёл",
+        "direction": "programming",
+        "previous_bid_penny": 2160,
+        "previous_limit_penny": null,
+        "next_step_penny": 3100,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8527559945,
+        "autoload_id": "ml-20261202b-r133",
+        "city": "Кызыл",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8531145874,
+        "autoload_id": "programming-top30-20261113-r28",
+        "city": "Ставрополь",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8532859000,
+        "autoload_id": "ml-20261202-r120",
+        "city": "Салават",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8533138923,
+        "autoload_id": "ml-20261203-r146",
+        "city": "Октябрьский",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8533218888,
+        "autoload_id": "programming-20261202b-r120",
+        "city": "Салават",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8533349603,
+        "autoload_id": "programming-20261202-r111",
+        "city": "Хасавюрт",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8533966621,
+        "autoload_id": "programming-top50-20261121-r43",
+        "city": "Тула",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8533985046,
+        "autoload_id": "ml-20261126-r91",
+        "city": "Сыктывкар",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8534348689,
+        "autoload_id": "programming-20261126-r81",
+        "city": "Таганрог",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8534413134,
+        "autoload_id": "ml-top80-20261123-r68",
+        "city": "Владикавказ",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8534962745,
+        "autoload_id": "programming-20261126-r99",
+        "city": "Армавир",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8535360972,
+        "autoload_id": "programming-top50-20261121-r44",
+        "city": "Сочи",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8535762307,
+        "autoload_id": "ml-top60-20261122-r51",
+        "city": "Якутск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8536983434,
+        "autoload_id": "ml-20261126-r85",
+        "city": "Комсомольск-на-Амуре",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8537255120,
+        "autoload_id": "ml-20261202-r116",
+        "city": "Златоуст",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8537412899,
+        "autoload_id": "ml-20261202-r117",
+        "city": "Северодвинск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8537635351,
+        "autoload_id": "programming-20261126-r91",
+        "city": "Сыктывкар",
+        "direction": "programming",
+        "previous_bid_penny": 2040,
+        "previous_limit_penny": null,
+        "next_step_penny": 3000,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8537640574,
+        "autoload_id": "ml-20261202b-r130",
+        "city": "Обнинск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8541225442,
+        "autoload_id": "ml-20261203-r142",
+        "city": "Новочебоксарск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8541479320,
+        "autoload_id": "ml-20261202b-r129",
+        "city": "Каспийск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8541595975,
+        "autoload_id": "ml-20261203-r139",
+        "city": "Батайск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8543861363,
+        "autoload_id": "ml-help-tyumen-1",
+        "city": "Тюмень",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8544163151,
+        "autoload_id": "programming-krasnodar-1",
+        "city": "Краснодар",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8546068129,
+        "autoload_id": "programming-top50-20261121-r45",
+        "city": "Улан-Удэ",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8546753087,
+        "autoload_id": "programming-top30-20261113-r27",
+        "city": "Ярославль",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8547516294,
+        "autoload_id": "ml-top50-20261121-r48",
+        "city": "Тверь",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8549405432,
+        "autoload_id": "programming-top50-20261121-r40",
+        "city": "Липецк",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8549561025,
+        "autoload_id": "ml-top60-20261122-r56",
+        "city": "Симферополь",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8554086288,
+        "autoload_id": "ml-20261126-r98",
+        "city": "Орск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8554530448,
+        "autoload_id": "programming-top80-20261123-r69",
+        "city": "Нижневартовск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8554574224,
+        "autoload_id": "programming-top60-20261122-r57",
+        "city": "Нижний Тагил",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8554798575,
+        "autoload_id": "programming-20261126-r88",
+        "city": "Энгельс",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8554829422,
+        "autoload_id": "programming-20261202b-r128",
+        "city": "Находка",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8554992341,
+        "autoload_id": "ml-20261126-r81",
+        "city": "Таганрог",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8555065242,
+        "autoload_id": "ml-20261202-r118",
+        "city": "Керчь",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8555306954,
+        "autoload_id": "programming-top80-20261123-r78",
+        "city": "Тамбов",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8555336715,
+        "autoload_id": "ml-20261202b-r125",
+        "city": "Майкоп",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8555641365,
+        "autoload_id": "ml-top60-20261122-r59",
+        "city": "Белгород",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8562846391,
+        "autoload_id": "ml-20261126-r88",
+        "city": "Энгельс",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8563307781,
+        "autoload_id": "programming-top60-20261122-r51",
+        "city": "Якутск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8563542162,
+        "autoload_id": "ml-20261126-r90",
+        "city": "Шахты",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8565878345,
+        "autoload_id": "programming-20261202-r102",
+        "city": "Балаково",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8566192621,
+        "autoload_id": "programming-20261202-r112",
+        "city": "Новочеркасск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8567553287,
+        "autoload_id": "ml-20261202b-r123",
+        "city": "Пятигорск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8567771647,
+        "autoload_id": "ml-20261203-r135",
+        "city": "Назрань",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8567787283,
+        "autoload_id": "ml-20261202-r111",
+        "city": "Хасавюрт",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8575687981,
+        "autoload_id": "programming-voronezh-1",
+        "city": "Воронеж",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8577206412,
+        "autoload_id": "programming-ekaterinburg-1",
+        "city": "Екатеринбург",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8577481922,
+        "autoload_id": "ml-khabarovsk-1",
+        "city": "Хабаровск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8578069970,
+        "autoload_id": "programming-top60-20261122-r60",
+        "city": "Подольск",
+        "direction": "programming",
+        "previous_bid_penny": 2180,
+        "previous_limit_penny": null,
+        "next_step_penny": 3400,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8578381578,
+        "autoload_id": "programming-top80-20261123-r68",
+        "city": "Владикавказ",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8578469455,
+        "autoload_id": "programming-20261202-r106",
+        "city": "Прокопьевск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8578502084,
+        "autoload_id": "programming-top80-20261123-r67",
+        "city": "Архангельск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8578640528,
+        "autoload_id": "ml-20261202-r109",
+        "city": "Волгодонск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8578865948,
+        "autoload_id": "ml-20261202-r112",
+        "city": "Новочеркасск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8578871636,
+        "autoload_id": "ml-top80-20261123-r71",
+        "city": "Йошкар-Ола",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8578895263,
+        "autoload_id": "ml-20261126-r94",
+        "city": "Дзержинск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8578958098,
+        "autoload_id": "programming-20261202-r108",
+        "city": "Альметьевск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8579037534,
+        "autoload_id": "programming-20261203-r137",
+        "city": "Ковров",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8579697067,
+        "autoload_id": "programming-20261203-r133",
+        "city": "Кызыл",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8579764399,
+        "autoload_id": "programming-20261202-r101",
+        "city": "Южно-Сахалинск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8580920670,
+        "autoload_id": "ml-20261202-r113",
+        "city": "Каменск-Уральский",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8580946243,
+        "autoload_id": "programming-20261202-r104",
+        "city": "Уссурийск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8581293753,
+        "autoload_id": "programming-top80-20261123-r72",
+        "city": "Стерлитамак",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8581613299,
+        "autoload_id": "ml-20261126-r92",
+        "city": "Ангарск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8584842932,
+        "autoload_id": "programming-20261126-r92",
+        "city": "Ангарск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8585229531,
+        "autoload_id": "ml-top80-20261123-r72",
+        "city": "Стерлитамак",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8585240858,
+        "autoload_id": "programming-20261202b-r119",
+        "city": "Миасс",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8585272772,
+        "autoload_id": "programming-top60-20261122-r56",
+        "city": "Симферополь",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8585366079,
+        "autoload_id": "ml-20261202-r105",
+        "city": "Норильск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8585424539,
+        "autoload_id": "programming-top60-20261122-r53",
+        "city": "Иваново",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8585474365,
+        "autoload_id": "programming-20261126-r90",
+        "city": "Шахты",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8585660859,
+        "autoload_id": "ml-top80-20261123-r67",
+        "city": "Архангельск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8585733392,
+        "autoload_id": "programming-20261202-r110",
+        "city": "Петропавловск-Камчатский",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8585741992,
+        "autoload_id": "programming-20261202-r109",
+        "city": "Волгодонск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8586009416,
+        "autoload_id": "programming-20261203-r139",
+        "city": "Батайск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8595312787,
+        "autoload_id": "programming-20261202-r107",
+        "city": "Рыбинск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8607067331,
+        "autoload_id": "programming-top30-20261113-r29",
+        "city": "Набережные Челны",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8608186504,
+        "autoload_id": "ml-top80-20261123-r79",
+        "city": "Нальчик",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8608220287,
+        "autoload_id": "programming-top50-20261121-r46",
+        "city": "Курск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8608287101,
+        "autoload_id": "ml-top50-20261121-r35",
+        "city": "Рязань",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8608363015,
+        "autoload_id": "ml-top50-20261121-r32",
+        "city": "Кемерово",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8617047002,
+        "autoload_id": "ml-20261203-r136",
+        "city": "Нефтеюганск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8621742327,
+        "autoload_id": "programming-20261126-r87",
+        "city": "Великий Новгород",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8638967453,
+        "autoload_id": "ml-top80-20261123-r61",
+        "city": "Волжский",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8639052442,
+        "autoload_id": "ml-top50-20261121-r44",
+        "city": "Сочи",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8639147182,
+        "autoload_id": "ml-top50-20261121-r42",
+        "city": "Астрахань",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8639393344,
+        "autoload_id": "programming-top80-20261123-r64",
+        "city": "Саранск",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8639426431,
+        "autoload_id": "ml-top80-20261123-r75",
+        "city": "Мурманск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8639517241,
+        "autoload_id": "ml-top50-20261121-r50",
+        "city": "Грозный",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8639524149,
+        "autoload_id": "programming-top80-20261123-r77",
+        "city": "Химки",
+        "direction": "programming",
+        "previous_bid_penny": 2180,
+        "previous_limit_penny": null,
+        "next_step_penny": 3400,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8639586833,
+        "autoload_id": "ml-top60-20261122-r57",
+        "city": "Нижний Тагил",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8639745897,
+        "autoload_id": "ml-top50-20261121-r47",
+        "city": "Сургут",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8640117537,
+        "autoload_id": "ml-20261202-r106",
+        "city": "Прокопьевск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8640367108,
+        "autoload_id": "ml-20261203-r149",
+        "city": "Михайловск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8640820718,
+        "autoload_id": "programming-top80-20261123-r74",
+        "city": "Кострома",
+        "direction": "programming",
+        "previous_bid_penny": 2160,
+        "previous_limit_penny": null,
+        "next_step_penny": 3100,
+        "bid_penny": 2500,
+        "daily_limit_penny": 7500,
+        "result": "capped"
+      },
+      {
+        "avito_id": 8641487006,
+        "autoload_id": "ml-top50-20261121-r36",
+        "city": "Севастополь",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 1900,
+        "bid_penny": 1900,
+        "daily_limit_penny": 5700,
+        "result": "step"
+      },
+      {
+        "avito_id": 8641576696,
+        "autoload_id": "ml-top80-20261123-r69",
+        "city": "Нижневартовск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8652995055,
+        "autoload_id": "ml-20261202b-r128",
+        "city": "Находка",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8653360206,
+        "autoload_id": "ml-20261203-r140",
+        "city": "Ессентуки",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
+      },
+      {
+        "avito_id": 8670885708,
+        "autoload_id": "ml-20261202-r114",
+        "city": "Сызрань",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8671317486,
+        "autoload_id": "programming-20261203-r135",
+        "city": "Назрань",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2200,
+        "bid_penny": 2200,
+        "daily_limit_penny": 6600,
+        "result": "step"
+      },
+      {
+        "avito_id": 8672876780,
+        "autoload_id": "ml-20261202b-r131",
+        "city": "Березники",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8673095761,
+        "autoload_id": "programming-20261202-r114",
+        "city": "Сызрань",
+        "direction": "programming",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2300,
+        "bid_penny": 2300,
+        "daily_limit_penny": 6900,
+        "result": "step"
+      },
+      {
+        "avito_id": 8673305974,
+        "autoload_id": "ml-20261202-r119",
+        "city": "Миасс",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2000,
+        "bid_penny": 2000,
+        "daily_limit_penny": 6000,
+        "result": "step"
+      },
+      {
+        "avito_id": 8673725010,
+        "autoload_id": "ml-20261203-r152",
+        "city": "Черкесск",
+        "direction": "ml",
+        "previous_bid_penny": 1800,
+        "previous_limit_penny": 5400,
+        "next_step_penny": 2100,
+        "bid_penny": 2100,
+        "daily_limit_penny": 6300,
+        "result": "step"
       }
     ]
   }
