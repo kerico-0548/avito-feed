@@ -2901,9 +2901,7 @@
       "bid_rub": 19,
       "daily_limit_rub": 57,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-top60-20261122-r57",
@@ -2926,9 +2924,7 @@
       "bid_rub": 25,
       "daily_limit_rub": 75,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-top60-20261122-r59",
@@ -3188,9 +3184,7 @@
       "bid_rub": 25,
       "daily_limit_rub": 75,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-top80-20261123-r62",
@@ -3213,9 +3207,7 @@
       "bid_rub": 25,
       "daily_limit_rub": 75,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-top80-20261123-r64",
@@ -3238,9 +3230,7 @@
       "bid_rub": 25.5,
       "daily_limit_rub": null,
       "pricing": "retune_20261207",
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-top80-20261123-r66",
@@ -3252,9 +3242,7 @@
       "bid_rub": 25,
       "daily_limit_rub": 75,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-top80-20261123-r67",
@@ -3299,9 +3287,7 @@
       "bid_rub": 25,
       "daily_limit_rub": 75,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-top80-20261123-r71",
@@ -3346,9 +3332,7 @@
       "bid_rub": 25,
       "daily_limit_rub": 75,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-top80-20261123-r75",
@@ -3679,9 +3663,7 @@
       "pricing": "ml_programming_step_20261214",
       "bid_rub": 25,
       "daily_limit_rub": 75,
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261126-r85",
@@ -3759,9 +3741,7 @@
       "pricing": "ml_programming_step_20261214",
       "bid_rub": 25,
       "daily_limit_rub": 75,
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261126-r92",
@@ -3828,9 +3808,7 @@
       "pricing": "ml_programming_step_20261214",
       "bid_rub": 25,
       "daily_limit_rub": 75,
-      "publication_state": "rejected_replaced",
-      "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_state": "active"
     },
     {
       "autoload_id": "programming-20261126-r98",
@@ -28768,5 +28746,25 @@
         "result": "step"
       }
     ]
+  },
+  "messaging_only_and_student_prices_20261214": {
+    "contact_method": "В сообщениях",
+    "student_minimum_rub": 700,
+    "student_explanation_lesson_rub": 1500,
+    "active_at_check": 330,
+    "checked_at_moscow": "2026-12-14T19:35:40+03:00",
+    "already_active_relinked_by_avito_id": {
+      "programming-top60-20261122-r58": 8396813195,
+      "programming-20261126-r84": 8436469631,
+      "programming-top80-20261123-r61": 8464801292,
+      "programming-top80-20261123-r66": 8465215974,
+      "programming-top80-20261123-r65": 8484643192,
+      "programming-20261126-r97": 8487090059,
+      "programming-top80-20261123-r63": 8505668212,
+      "programming-top80-20261123-r70": 8527415269,
+      "programming-20261126-r91": 8537635351,
+      "programming-top60-20261122-r56": 8585272772,
+      "programming-top80-20261123-r74": 8640820718
+    }
   }
 }

@@ -112,7 +112,7 @@ def main():
                   "Title": title,
                   "Price": str(price),
                   "Address": ad["city"],
-                  "ContactMethod": "По телефону и в сообщениях"}
+                  "ContactMethod": "В сообщениях"}
         if "avito_id" in ad:
             fields["AvitoId"] = ad["avito_id"]
         if "date_begin" in ad:
