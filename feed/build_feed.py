@@ -59,6 +59,24 @@ def read_price_md(path):
             int(re.sub(r"\s", "", price.group(1))) if price else None)
 
 
+def place_key(value):
+    name = str(value).casefold().replace("ё", "е").strip()
+    name = re.sub(r"^(?:город\s+|г\.\s*|респ\.\s*|республика\s+)", "", name)
+    name = re.sub(r"\s+(?:республика|респ\.?)$", "", name)
+    return re.sub(r"[\s.‐‑–—-]+", "", name)
+
+
+def excluded_location(ad, policy):
+    """Проверять и регион нового города, и прежние записи без поля region."""
+    parts = {place_key(s) for s in ad["city"].split(",")}
+    parts.update(place_key(ad.get(k, "")) for k in ("region", "region_code"))
+    for rule in policy.get("excluded_regions", []):
+        names = [rule["region"], *rule["aliases"], *rule["cities"]]
+        if any(place_key(name) in parts for name in names):
+            return True
+    return False
+
+
 def main():
     directions = json.loads((ROOT / "feed/directions.json").read_text(encoding="utf-8"))
     ads = json.loads((ROOT / "feed/ads.json").read_text(encoding="utf-8"))
@@ -68,7 +86,7 @@ def main():
     policy = json.loads(policy_path.read_text(encoding="utf-8")) if policy_path.exists() else {}
     excluded_pairs = {(x["direction"], x["city"]) for x in policy.get("permanent_exclusions", [])}
     for ad in ads:
-        if ad.get("exclude_from_feed"):
+        if ad.get("exclude_from_feed") or excluded_location(ad, policy):
             continue
         aid, d = ad["id"], ad["direction"]
         # Retain history while preventing publication even under a new ID.

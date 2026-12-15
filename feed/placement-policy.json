@@ -579,7 +579,8 @@
       "autoload_id": "tutoring-makhachkala-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "city": "Барнаул",
@@ -1055,7 +1056,8 @@
       "base_minimum_rub": 15.2,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r51",
@@ -1375,7 +1377,8 @@
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "rank": 21,
@@ -1698,7 +1701,8 @@
       "scheduled_at": "2026-11-13T00:40:29+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "rank": 21,
@@ -1981,7 +1985,8 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r69",
@@ -2417,7 +2422,8 @@
       "scheduled_at": "2026-11-21T02:08:45+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "programming-top50-20261121-r31",
@@ -2740,7 +2746,8 @@
       "scheduled_at": "2026-11-21T02:08:45+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "ml-top60-20261122-r51",
@@ -3058,7 +3065,8 @@
       "pricing": "ml_programming_step_20261214",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "ml-top80-20261123-r69",
@@ -3188,7 +3196,8 @@
       "pricing": "ml_programming_step_20261214",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "ml-top80-20261123-r80",
@@ -3294,7 +3303,8 @@
       "pricing": "ml_programming_step_20261214",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "programming-top80-20261123-r69",
@@ -3420,7 +3430,8 @@
       "pricing": "ml_programming_step_20261214",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "pending_unpublication"
+      "publication_state": "unpublished",
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "programming-top80-20261123-r80",
@@ -3965,9 +3976,10 @@
       "bid_rub": 21,
       "daily_limit_rub": 63,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "pending_unpublication",
+      "publication_state": "unpublished",
       "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_disabled": true,
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "ml-20261202-r112",
@@ -4221,9 +4233,10 @@
       "bid_rub": 22,
       "daily_limit_rub": 66,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "pending_unpublication",
+      "publication_state": "unpublished",
       "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_disabled": true,
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "programming-20261202-r112",
@@ -4357,9 +4370,10 @@
       "bid_rub": 21,
       "daily_limit_rub": 63,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "pending_unpublication",
+      "publication_state": "unpublished",
       "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_disabled": true,
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "ml-20261202b-r130",
@@ -4411,9 +4425,10 @@
       "bid_rub": 21,
       "daily_limit_rub": 63,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "pending_unpublication",
+      "publication_state": "unpublished",
       "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_disabled": true,
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "programming-20261202b-r117",
@@ -4545,7 +4560,8 @@
       "pricing": "base_minimum_verified",
       "publication_state": "inactive",
       "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_disabled": true,
+      "actual_avito_status": "rejected"
     },
     {
       "autoload_id": "ml-20261203-r135",
@@ -4558,9 +4574,10 @@
       "bid_rub": 21,
       "daily_limit_rub": 63,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "pending_unpublication",
+      "publication_state": "unpublished",
       "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_disabled": true,
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "ml-20261203-r136",
@@ -4742,9 +4759,10 @@
       "bid_rub": 21,
       "daily_limit_rub": 63,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "pending_unpublication",
+      "publication_state": "unpublished",
       "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_disabled": true,
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "programming-20261203-r130",
@@ -4796,9 +4814,10 @@
       "bid_rub": 8.7,
       "daily_limit_rub": null,
       "pricing": "base_minimum_verified",
-      "publication_state": "pending_unpublication",
+      "publication_state": "unpublished",
       "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_disabled": true,
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "programming-20261203-r135",
@@ -4811,9 +4830,10 @@
       "bid_rub": 22,
       "daily_limit_rub": 66,
       "pricing": "ml_programming_step_20261214",
-      "publication_state": "pending_unpublication",
+      "publication_state": "unpublished",
       "exclude_from_feed": true,
-      "publication_disabled": true
+      "publication_disabled": true,
+      "actual_avito_status": "old"
     },
     {
       "autoload_id": "programming-20261203-r136",
@@ -4947,7 +4967,7 @@
     }
   ],
   "pending_publication_time_moscow": null,
-  "verified_active_pricing_count": 330,
+  "verified_active_pricing_count": 326,
   "state": "awaiting_new_publications_20261126",
   "direction_override_rub": {
     "ml": {
@@ -4981,10 +5001,10 @@
     "updated_on": "2026-11-13",
     "pricing": "base_minimum_without_daily_limit"
   },
-  "verified_at_moscow": "2026-12-14T01:25:57+03:00",
-  "manual_pricing_count": 329,
-  "base_minimum_exceptions_count": 1,
-  "active_count": 330,
+  "verified_at_moscow": "2026-12-15T10:58:49+03:00",
+  "manual_pricing_count": 311,
+  "base_minimum_exceptions_count": 15,
+  "active_count": 326,
   "unwanted_active_count": 0,
   "additional_tutoring_date": "2026-11-11T18:00:00+03:00",
   "additional_tutoring_count": 10,
@@ -28819,7 +28839,7 @@
     }
   },
   "unpublish_north_caucasus_20261215": {
-    "state": "pending_unpublication",
+    "state": "verified_unpublished",
     "requested_at_moscow": "2026-12-15T10:57:36+03:00",
     "cities": [
       "Махачкала",
@@ -28841,162 +28861,306 @@
         "avito_id": 8398370668,
         "city": "Махачкала",
         "direction": "ml",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-makhachkala-1",
         "avito_id": 7590820642,
         "city": "Махачкала",
         "direction": "tutoring",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "ai-lessons-makhachkala-1",
         "avito_id": 8276118506,
         "city": "Махачкала",
         "direction": "ai-lessons",
-        "was_active": false
+        "was_active": false,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "ai-course-grozny-1",
         "avito_id": 8262520925,
         "city": "Грозный",
         "direction": "ai-course",
-        "was_active": false
+        "was_active": false,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "ai-course-mahachkala-m8134779395",
         "avito_id": 8134779395,
         "city": "Махачкала",
         "direction": "ai-course",
-        "was_active": false
+        "was_active": false,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "programming-makhachkala-1",
         "avito_id": 8347949702,
         "city": "Махачкала",
         "direction": "programming",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top50-20261111-r50",
         "avito_id": 8392113328,
         "city": "Грозный",
         "direction": "tutoring",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r68",
         "avito_id": 8522679605,
         "city": "Владикавказ",
         "direction": "tutoring",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "ml-top50-20261121-r50",
         "avito_id": 8639517241,
         "city": "Грозный",
         "direction": "ml",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "programming-top50-20261121-r50",
         "avito_id": 8434017047,
         "city": "Грозный",
         "direction": "programming",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "ml-top80-20261123-r68",
         "avito_id": 8534413134,
         "city": "Владикавказ",
         "direction": "ml",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "ml-top80-20261123-r79",
         "avito_id": 8608186504,
         "city": "Нальчик",
         "direction": "ml",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "programming-top80-20261123-r68",
         "avito_id": 8578381578,
         "city": "Владикавказ",
         "direction": "programming",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "programming-top80-20261123-r79",
         "avito_id": 8487460577,
         "city": "Нальчик",
         "direction": "programming",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "ml-20261202-r111",
         "avito_id": 8567787283,
         "city": "Хасавюрт",
         "direction": "ml",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "programming-20261202-r111",
         "avito_id": 8533349603,
         "city": "Хасавюрт",
         "direction": "programming",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "ml-20261202b-r129",
         "avito_id": 8541479320,
         "city": "Каспийск",
         "direction": "ml",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "ml-20261202b-r134",
         "avito_id": 8504732028,
         "city": "Дербент",
         "direction": "ml",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "programming-20261202b-r129",
         "avito_id": 8516708332,
         "city": "Каспийск",
         "direction": "programming",
-        "was_active": false
+        "was_active": false,
+        "actual_avito_status": "rejected"
       },
       {
         "autoload_id": "ml-20261203-r135",
         "avito_id": 8567771647,
         "city": "Назрань",
         "direction": "ml",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "ml-20261203-r152",
         "avito_id": 8673725010,
         "city": "Черкесск",
         "direction": "ml",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "programming-20261203-r134",
         "avito_id": 8428225720,
         "city": "Дербент",
         "direction": "programming",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "programming-20261203-r135",
         "avito_id": 8671317486,
         "city": "Назрань",
         "direction": "programming",
-        "was_active": true
+        "was_active": true,
+        "actual_avito_status": "old"
       }
-    ]
-  }
+    ],
+    "verified_at_moscow": "2026-12-15T10:58:49+03:00",
+    "upload_id": 652494291,
+    "active_after": 326,
+    "retained_stavropol": 9
+  },
+  "excluded_regions": [
+    {
+      "region": "Республика Дагестан",
+      "aliases": [
+        "Дагестан",
+        "РД",
+        "RU-DA",
+        "05"
+      ],
+      "cities": [
+        "Буйнакск",
+        "Дагестанские Огни",
+        "Дербент",
+        "Избербаш",
+        "Каспийск",
+        "Кизилюрт",
+        "Кизляр",
+        "Махачкала",
+        "Хасавюрт",
+        "Южно-Сухокумск"
+      ]
+    },
+    {
+      "region": "Чеченская Республика",
+      "aliases": [
+        "Чечня",
+        "Чеченская Респ.",
+        "ЧР",
+        "RU-CE",
+        "20",
+        "95"
+      ],
+      "cities": [
+        "Аргун",
+        "Ачхой-Мартан",
+        "Грозный",
+        "Гудермес",
+        "Курчалой",
+        "Наурская",
+        "Ойсхара",
+        "Серноводское",
+        "Урус-Мартан",
+        "Шали",
+        "Шелковская"
+      ]
+    },
+    {
+      "region": "Республика Ингушетия",
+      "aliases": [
+        "Ингушетия",
+        "РИ",
+        "RU-IN",
+        "06"
+      ],
+      "cities": [
+        "Карабулак",
+        "Магас",
+        "Малгобек",
+        "Назрань",
+        "Сунжа"
+      ]
+    },
+    {
+      "region": "Республика Северная Осетия — Алания",
+      "aliases": [
+        "Северная Осетия",
+        "Республика Северная Осетия",
+        "Северная Осетия — Алания",
+        "РСО-Алания",
+        "РСО",
+        "RU-SE",
+        "15"
+      ],
+      "cities": [
+        "Алагир",
+        "Ардон",
+        "Беслан",
+        "Владикавказ",
+        "Дигора",
+        "Моздок"
+      ]
+    },
+    {
+      "region": "Кабардино-Балкарская Республика",
+      "aliases": [
+        "Кабардино-Балкария",
+        "КБР",
+        "RU-KB",
+        "07"
+      ],
+      "cities": [
+        "Баксан",
+        "Майский",
+        "Нальчик",
+        "Нарткала",
+        "Прохладный",
+        "Терек",
+        "Тырныауз",
+        "Чегем"
+      ]
+    },
+    {
+      "region": "Карачаево-Черкесская Республика",
+      "aliases": [
+        "Карачаево-Черкесия",
+        "КЧР",
+        "RU-KC",
+        "09"
+      ],
+      "cities": [
+        "Карачаевск",
+        "Теберда",
+        "Усть-Джегута",
+        "Черкесск"
+      ]
+    }
+  ]
 }
