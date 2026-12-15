@@ -21,7 +21,9 @@
     "promo": {
       "bid": 21,
       "daily_limit": 63
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-barnaul-1",
@@ -62,7 +64,9 @@
     "promo": {
       "bid": 70,
       "daily_limit": 210
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "tutoring-ufa-1",
@@ -213,7 +217,9 @@
     "city": "Махачкала",
     "avito_id": 8276118506,
     "date_begin": "2030-01-01",
-    "note": "скрыто по запросу владельца 11.11.2026; история сохранена"
+    "note": "скрыто по запросу владельца 11.11.2026; история сохранена",
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ai-lessons-moscow-1",
@@ -262,7 +268,9 @@
     "city": "Грозный",
     "avito_id": 8262520925,
     "date_begin": "2030-01-01",
-    "note": "скрыто по запросу владельца 11.11.2026; история сохранена"
+    "note": "скрыто по запросу владельца 11.11.2026; история сохранена",
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ai-course-krasnoyarsk-1",
@@ -633,7 +641,9 @@
     "city": "Махачкала",
     "avito_id": 8134779395,
     "date_begin": "2030-01-01",
-    "note": "скрыто по запросу владельца 11.11.2026; история сохранена"
+    "note": "скрыто по запросу владельца 11.11.2026; история сохранена",
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ai-course-sankt-peterburg-m8102845133",
@@ -1041,7 +1051,9 @@
     "promo": {
       "bid": 21,
       "daily_limit": 63
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-chelny-1",
@@ -1229,7 +1241,9 @@
     "promo": {
       "bid": 22,
       "daily_limit": 66
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-barnaul-1",
@@ -1396,7 +1410,9 @@
     "promo": {
       "bid": 70,
       "daily_limit": 210
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "tutoring-top40-20251101-r29",
@@ -1660,7 +1676,9 @@
     "promo": {
       "bid": 70,
       "daily_limit": 210
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "tutoring-top60-20261112-r51",
@@ -1804,7 +1822,9 @@
       "bid": 22,
       "daily_limit": 66
     },
-    "avito_id": 8531145874
+    "avito_id": 8531145874,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top30-20261113-r29",
@@ -1924,7 +1944,9 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽",
-    "avito_id": 8522679605
+    "avito_id": 8522679605,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "tutoring-top75-20261113-r69",
@@ -2249,7 +2271,9 @@
       "daily_limit": 63
     },
     "note": "Дополнительное размещение по запросу владельца 21.11.2026: 10 ₽ либо базовая минимальная цена Авито",
-    "avito_id": 8639517241
+    "avito_id": 8639517241,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top50-20261121-r31",
@@ -2489,7 +2513,9 @@
       "daily_limit": 66
     },
     "note": "Дополнительное размещение по запросу владельца 21.11.2026: 10 ₽ либо базовая минимальная цена Авито",
-    "avito_id": 8434017047
+    "avito_id": 8434017047,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-top60-20261122-r51",
@@ -2821,7 +2847,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8534413134
+    "avito_id": 8534413134,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-top80-20261123-r69",
@@ -2940,7 +2968,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8608186504
+    "avito_id": 8608186504,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-top80-20261123-r80",
@@ -3084,7 +3114,9 @@
       "bid": 22,
       "daily_limit": 66
     },
-    "avito_id": 8578381578
+    "avito_id": 8578381578,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top80-20261123-r69",
@@ -3225,7 +3257,9 @@
       "bid": 22,
       "daily_limit": 66
     },
-    "avito_id": 8487460577
+    "avito_id": 8487460577,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-top80-20261123-r80",
@@ -3781,7 +3815,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8567787283
+    "avito_id": 8567787283,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-20261202-r112",
@@ -3990,7 +4026,9 @@
       "bid": 22,
       "daily_limit": 66
     },
-    "avito_id": 8533349603
+    "avito_id": 8533349603,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261202-r112",
@@ -4056,7 +4094,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8567553287
+    "avito_id": 8567553287,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-20261202b-r125",
@@ -4100,7 +4140,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8541479320
+    "avito_id": 8541479320,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-20261202b-r130",
@@ -4144,7 +4186,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8504732028
+    "avito_id": 8504732028,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261202b-r117",
@@ -4201,7 +4245,9 @@
     "city": "Пятигорск",
     "date_begin": "2026-12-02T20:44:51+03:00",
     "promo": null,
-    "avito_id": 8506379779
+    "avito_id": 8506379779,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261202b-r125",
@@ -4236,7 +4282,9 @@
     "city": "Каспийск",
     "date_begin": "2026-12-02T20:44:51+03:00",
     "promo": null,
-    "avito_id": 8516708332
+    "avito_id": 8516708332,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-20261203-r135",
@@ -4247,7 +4295,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8567771647
+    "avito_id": 8567771647,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-20261203-r136",
@@ -4280,7 +4330,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8424485415
+    "avito_id": 8424485415,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-20261203-r139",
@@ -4302,7 +4354,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8653360206
+    "avito_id": 8653360206,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-20261203-r141",
@@ -4368,7 +4422,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8640367108
+    "avito_id": 8640367108,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-20261203-r150",
@@ -4390,7 +4446,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8478271087
+    "avito_id": 8478271087,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "ml-20261203-r152",
@@ -4401,7 +4459,9 @@
       "bid": 21,
       "daily_limit": 63
     },
-    "avito_id": 8673725010
+    "avito_id": 8673725010,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261203-r130",
@@ -4436,7 +4496,9 @@
     "city": "Дербент",
     "date_begin": "2026-12-03T19:25:07+03:00",
     "promo": null,
-    "avito_id": 8428225720
+    "avito_id": 8428225720,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261203-r135",
@@ -4447,7 +4509,9 @@
       "bid": 22,
       "daily_limit": 66
     },
-    "avito_id": 8671317486
+    "avito_id": 8671317486,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261203-r136",
@@ -4474,7 +4538,9 @@
     "city": "Кисловодск",
     "date_begin": "2026-12-03T19:25:07+03:00",
     "promo": null,
-    "avito_id": 8515882301
+    "avito_id": 8515882301,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261203-r139",
@@ -4493,7 +4559,9 @@
     "city": "Ессентуки",
     "date_begin": "2026-12-03T19:25:07+03:00",
     "promo": null,
-    "avito_id": 8586171037
+    "avito_id": 8586171037,
+    "exclude_from_feed": true,
+    "publication_disabled": true
   },
   {
     "id": "programming-20261203-r141",
