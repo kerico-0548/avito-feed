@@ -129,7 +129,7 @@ def main():
         fields = {"Id": aid, **ad.get("category_fields", cfg["fields"]),
                   "Title": title,
                   "Price": str(price),
-                  "Address": ad["city"],
+                  "Address": ad.get("address", ad["city"]),
                   "ContactMethod": "В сообщениях"}
         if "avito_id" in ad:
             fields["AvitoId"] = ad["avito_id"]

@@ -54,7 +54,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-makhachkala-1",
@@ -77,7 +80,10 @@
       "bid": 130,
       "daily_limit": 390
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (120 → 130 ₽), лимит 390 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (120 → 130 ₽), лимит 390 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-novosibirsk-1",
@@ -88,7 +94,10 @@
       "bid": 140,
       "daily_limit": 420
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-kazan-1",
@@ -99,7 +108,10 @@
       "bid": 130,
       "daily_limit": 390
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (120 → 130 ₽), лимит 390 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (120 → 130 ₽), лимит 390 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-ekaterinburg-1",
@@ -110,7 +122,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-spb-1",
@@ -121,7 +136,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-moscow-1",
@@ -132,7 +150,10 @@
       "bid": 120,
       "daily_limit": 360
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-nn-1",
@@ -143,7 +164,10 @@
       "bid": 130,
       "daily_limit": 390
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-krasnoyarsk-1",
@@ -154,7 +178,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-samara-1",
@@ -165,7 +192,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-omsk-1",
@@ -176,7 +206,10 @@
       "bid": 130,
       "daily_limit": 390
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-voronezh-1",
@@ -187,7 +220,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-perm-1",
@@ -198,7 +234,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-volgograd-1",
@@ -209,7 +248,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "ai-lessons-makhachkala-1",
@@ -523,7 +565,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "ml-ekaterinburg-m8294704382",
@@ -633,7 +678,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (100 → 110 ₽), лимит 330 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "ai-course-mahachkala-m8134779395",
@@ -692,7 +740,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-tyumen-1",
@@ -703,7 +754,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-togliatti-1",
@@ -714,7 +768,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "ai-course-ufa-1",
@@ -1325,7 +1382,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r22",
@@ -1337,7 +1397,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r23",
@@ -1349,7 +1412,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r24",
@@ -1361,7 +1427,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r25",
@@ -1373,7 +1442,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r26",
@@ -1385,7 +1457,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r27",
@@ -1397,7 +1472,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (80 → 90 ₽), лимит 270 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r28",
@@ -1408,7 +1486,10 @@
     "promo": {
       "bid": 70,
       "daily_limit": 210
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r29",
@@ -1420,7 +1501,10 @@
       "bid": 110,
       "daily_limit": 330
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r30",
@@ -1432,7 +1516,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r31",
@@ -1444,7 +1531,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r32",
@@ -1456,7 +1546,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r33",
@@ -1468,7 +1561,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r34",
@@ -1480,7 +1576,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r35",
@@ -1492,7 +1591,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r36",
@@ -1504,7 +1606,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r37",
@@ -1516,7 +1621,10 @@
       "bid": 70,
       "daily_limit": 210
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r38",
@@ -1528,7 +1636,10 @@
       "bid": 70,
       "daily_limit": 210
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r39",
@@ -1540,7 +1651,10 @@
       "bid": 70,
       "daily_limit": 210
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top40-20251101-r40",
@@ -1552,7 +1666,10 @@
       "bid": 90,
       "daily_limit": 270
     },
-    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽"
+    "note": "; последнее уточнение 13.11.2026: продвижение +10 ₽ (60 → 70 ₽), лимит 210 ₽",
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top50-20261111-r41",
@@ -1564,7 +1681,10 @@
     "promo": {
       "bid": 70,
       "daily_limit": 210
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top50-20261111-r42",
@@ -1576,7 +1696,10 @@
     "promo": {
       "bid": 70,
       "daily_limit": 210
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top50-20261111-r43",
@@ -1588,7 +1711,10 @@
     "promo": {
       "bid": 90,
       "daily_limit": 270
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top50-20261111-r44",
@@ -1600,7 +1726,10 @@
     "promo": {
       "bid": 70,
       "daily_limit": 210
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top50-20261111-r45",
@@ -1612,7 +1741,10 @@
     "promo": {
       "bid": 90,
       "daily_limit": 270
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top50-20261111-r46",
@@ -1624,7 +1756,10 @@
     "promo": {
       "bid": 70,
       "daily_limit": 210
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top50-20261111-r47",
@@ -1636,7 +1771,10 @@
     "promo": {
       "bid": 70,
       "daily_limit": 210
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top50-20261111-r48",
@@ -1648,7 +1786,10 @@
     "promo": {
       "bid": 90,
       "daily_limit": 270
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top50-20261111-r49",
@@ -1660,7 +1801,10 @@
     "promo": {
       "bid": 70,
       "daily_limit": 210
-    }
+    },
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top50-20261111-r50",
@@ -1686,7 +1830,10 @@
       "daily_limit": 210
     },
     "note": "Новые объявления 12.11.2026: отдельное исключение 30 ₽/90 ₽ по подтверждению владельца; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8430669158
+    "avito_id": 8430669158,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top60-20261112-r52",
@@ -1698,7 +1845,10 @@
       "daily_limit": 210
     },
     "note": "Новые объявления 12.11.2026: отдельное исключение 30 ₽/90 ₽ по подтверждению владельца; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8472696867
+    "avito_id": 8472696867,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top60-20261112-r53",
@@ -1710,7 +1860,10 @@
       "daily_limit": 210
     },
     "note": "Новые объявления 12.11.2026: отдельное исключение 30 ₽/90 ₽ по подтверждению владельца; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8546027167
+    "avito_id": 8546027167,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top60-20261112-r54",
@@ -1722,7 +1875,10 @@
       "daily_limit": 210
     },
     "note": "Новые объявления 12.11.2026: отдельное исключение 30 ₽/90 ₽ по подтверждению владельца; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8396406986
+    "avito_id": 8396406986,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top60-20261112-r55",
@@ -1734,7 +1890,10 @@
       "daily_limit": 210
     },
     "note": "Новые объявления 12.11.2026: отдельное исключение 30 ₽/90 ₽ по подтверждению владельца; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8469710963
+    "avito_id": 8469710963,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top60-20261112-r56",
@@ -1746,7 +1905,10 @@
       "daily_limit": 210
     },
     "note": "Новые объявления 12.11.2026: отдельное исключение 30 ₽/90 ₽ по подтверждению владельца; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8545857338
+    "avito_id": 8545857338,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top60-20261112-r57",
@@ -1758,7 +1920,10 @@
       "daily_limit": 210
     },
     "note": "Новые объявления 12.11.2026: отдельное исключение 30 ₽/90 ₽ по подтверждению владельца; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8548892145
+    "avito_id": 8548892145,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top60-20261112-r58",
@@ -1770,7 +1935,10 @@
       "daily_limit": 210
     },
     "note": "Новые объявления 12.11.2026: отдельное исключение 30 ₽/90 ₽ по подтверждению владельца; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8454431178
+    "avito_id": 8454431178,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top60-20261112-r59",
@@ -1782,7 +1950,10 @@
       "daily_limit": 210
     },
     "note": "Новые объявления 12.11.2026: отдельное исключение 30 ₽/90 ₽ по подтверждению владельца; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8430622077
+    "avito_id": 8430622077,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top60-20261112-r60",
@@ -1794,7 +1965,10 @@
       "daily_limit": 210
     },
     "note": "Подольск: исключение 36 ₽ / 108 ₽ согласовано владельцем 12.11.2026 после отказа Авито принять 30 ₽.; последнее уточнение 13.11.2026: продвижение +10 ₽ (36 → 46 ₽), лимит 138 ₽",
-    "avito_id": 8442229014
+    "avito_id": 8442229014,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "programming-top30-20261113-r27",
@@ -1854,7 +2028,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8433435960
+    "avito_id": 8433435960,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r62",
@@ -1866,7 +2043,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8441971421
+    "avito_id": 8441971421,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r63",
@@ -1878,7 +2058,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8392761856
+    "avito_id": 8392761856,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r64",
@@ -1890,7 +2073,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8430417565
+    "avito_id": 8430417565,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r65",
@@ -1902,7 +2088,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8522411708
+    "avito_id": 8522411708,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r66",
@@ -1914,7 +2103,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8379212184
+    "avito_id": 8379212184,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r67",
@@ -1926,7 +2118,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8522627425
+    "avito_id": 8522627425,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r68",
@@ -1952,7 +2147,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8522377320
+    "avito_id": 8522377320,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r70",
@@ -1964,7 +2162,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8546932797
+    "avito_id": 8546932797,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r71",
@@ -1990,7 +2191,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8379631824
+    "avito_id": 8379631824,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r73",
@@ -2002,7 +2206,10 @@
       "daily_limit": 210
     },
     "note": "Мытищи: 36 ₽ / 108 ₽ отдельно согласованы владельцем 13.11.2026 после отклонения 30 ₽ Авито; последнее уточнение 13.11.2026: продвижение +10 ₽ (36 → 46 ₽), лимит 138 ₽",
-    "avito_id": 8522255150
+    "avito_id": 8522255150,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r74",
@@ -2014,7 +2221,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8495540545
+    "avito_id": 8495540545,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "tutoring-top75-20261113-r75",
@@ -2026,7 +2236,10 @@
       "daily_limit": 210
     },
     "note": "Новые 15 городов 13.11.2026: 30 ₽ / 90 ₽; последнее уточнение 13.11.2026: продвижение +10 ₽ (30 → 40 ₽), лимит 120 ₽",
-    "avito_id": 8392613139
+    "avito_id": 8392613139,
+    "exclude_from_feed": true,
+    "publication_disabled": true,
+    "temporary_pause": "temporary_tutoring_pause_and_expansion_20261218"
   },
   {
     "id": "ml-top50-20261121-r31",
@@ -4580,5 +4793,408 @@
     "date_begin": "2026-12-03T19:25:07+03:00",
     "promo": null,
     "avito_id": 8581133898
+  },
+  {
+    "id": "ml-20261218-r154",
+    "direction": "ml",
+    "city": "Новый Уренгой",
+    "region": "Ямало-Ненецкий автономный округ",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r155",
+    "direction": "ml",
+    "city": "Первоуральск",
+    "region": "Свердловская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r158",
+    "direction": "ml",
+    "city": "Артём",
+    "region": "Приморский край",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r159",
+    "direction": "ml",
+    "city": "Димитровград",
+    "region": "Ульяновская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r160",
+    "direction": "ml",
+    "city": "Евпатория",
+    "region": "Республика Крым",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r161",
+    "direction": "ml",
+    "city": "Северск",
+    "region": "Томская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r163",
+    "direction": "ml",
+    "city": "Ноябрьск",
+    "region": "Ямало-Ненецкий автономный округ",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r164",
+    "direction": "ml",
+    "city": "Камышин",
+    "region": "Волгоградская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r165",
+    "direction": "ml",
+    "city": "Элиста",
+    "region": "Республика Калмыкия",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r166",
+    "direction": "ml",
+    "city": "Муром",
+    "region": "Владимирская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r167",
+    "direction": "ml",
+    "city": "Арзамас",
+    "region": "Нижегородская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r169",
+    "direction": "ml",
+    "city": "Бердск",
+    "region": "Новосибирская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r170",
+    "direction": "ml",
+    "city": "Новошахтинск",
+    "region": "Ростовская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r171",
+    "direction": "ml",
+    "city": "Тобольск",
+    "region": "Тюменская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r172",
+    "direction": "ml",
+    "city": "Ачинск",
+    "region": "Красноярский край",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r173",
+    "direction": "ml",
+    "city": "Зеленодольск",
+    "region": "Республика Татарстан",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r175",
+    "direction": "ml",
+    "city": "Новокуйбышевск",
+    "region": "Самарская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r177",
+    "direction": "ml",
+    "city": "Воткинск",
+    "region": "Удмуртская Республика",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r178",
+    "direction": "ml",
+    "city": "Железногорск",
+    "region": "Курская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null,
+    "address": "Курская область, Железногорск"
+  },
+  {
+    "id": "ml-20261218-r179",
+    "direction": "ml",
+    "city": "Междуреченск",
+    "region": "Кемеровская область — Кузбасс",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r180",
+    "direction": "ml",
+    "city": "Елец",
+    "region": "Липецкая область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r181",
+    "direction": "ml",
+    "city": "Саров",
+    "region": "Нижегородская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r182",
+    "direction": "ml",
+    "city": "Серов",
+    "region": "Свердловская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r183",
+    "direction": "ml",
+    "city": "Гатчина",
+    "region": "Ленинградская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "ml-20261218-r184",
+    "direction": "ml",
+    "city": "Магадан",
+    "region": "Магаданская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r149",
+    "direction": "programming",
+    "city": "Михайловск",
+    "region": "Ставропольский край",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null,
+    "address": "Ставропольский край, Михайловск"
+  },
+  {
+    "id": "programming-20261218-r150",
+    "direction": "programming",
+    "city": "Ханты-Мансийск",
+    "region": "Ханты-Мансийский автономный округ — Югра",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r151",
+    "direction": "programming",
+    "city": "Невинномысск",
+    "region": "Ставропольский край",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r154",
+    "direction": "programming",
+    "city": "Новый Уренгой",
+    "region": "Ямало-Ненецкий автономный округ",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r155",
+    "direction": "programming",
+    "city": "Первоуральск",
+    "region": "Свердловская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r158",
+    "direction": "programming",
+    "city": "Артём",
+    "region": "Приморский край",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r159",
+    "direction": "programming",
+    "city": "Димитровград",
+    "region": "Ульяновская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r160",
+    "direction": "programming",
+    "city": "Евпатория",
+    "region": "Республика Крым",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r161",
+    "direction": "programming",
+    "city": "Северск",
+    "region": "Томская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r163",
+    "direction": "programming",
+    "city": "Ноябрьск",
+    "region": "Ямало-Ненецкий автономный округ",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r164",
+    "direction": "programming",
+    "city": "Камышин",
+    "region": "Волгоградская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r165",
+    "direction": "programming",
+    "city": "Элиста",
+    "region": "Республика Калмыкия",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r166",
+    "direction": "programming",
+    "city": "Муром",
+    "region": "Владимирская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r167",
+    "direction": "programming",
+    "city": "Арзамас",
+    "region": "Нижегородская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r169",
+    "direction": "programming",
+    "city": "Бердск",
+    "region": "Новосибирская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r170",
+    "direction": "programming",
+    "city": "Новошахтинск",
+    "region": "Ростовская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r171",
+    "direction": "programming",
+    "city": "Тобольск",
+    "region": "Тюменская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r172",
+    "direction": "programming",
+    "city": "Ачинск",
+    "region": "Красноярский край",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r173",
+    "direction": "programming",
+    "city": "Зеленодольск",
+    "region": "Республика Татарстан",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r175",
+    "direction": "programming",
+    "city": "Новокуйбышевск",
+    "region": "Самарская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r177",
+    "direction": "programming",
+    "city": "Воткинск",
+    "region": "Удмуртская Республика",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r178",
+    "direction": "programming",
+    "city": "Железногорск",
+    "region": "Курская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null,
+    "address": "Курская область, Железногорск"
+  },
+  {
+    "id": "programming-20261218-r179",
+    "direction": "programming",
+    "city": "Междуреченск",
+    "region": "Кемеровская область — Кузбасс",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r180",
+    "direction": "programming",
+    "city": "Елец",
+    "region": "Липецкая область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
+  },
+  {
+    "id": "programming-20261218-r181",
+    "direction": "programming",
+    "city": "Саров",
+    "region": "Нижегородская область",
+    "date_begin": "2026-12-18T17:56:32+03:00",
+    "promo": null
   }
 ]

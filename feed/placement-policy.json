@@ -310,7 +310,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-moscow-1"
+      "autoload_id": "tutoring-moscow-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Санкт-Петербург",
@@ -324,7 +327,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-spb-1"
+      "autoload_id": "tutoring-spb-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Новосибирск",
@@ -338,7 +344,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-novosibirsk-1"
+      "autoload_id": "tutoring-novosibirsk-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Екатеринбург",
@@ -352,7 +361,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-ekaterinburg-1"
+      "autoload_id": "tutoring-ekaterinburg-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Казань",
@@ -366,7 +378,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-kazan-1"
+      "autoload_id": "tutoring-kazan-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Красноярск",
@@ -380,7 +395,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-krasnoyarsk-1"
+      "autoload_id": "tutoring-krasnoyarsk-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Нижний Новгород",
@@ -394,7 +412,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-nn-1"
+      "autoload_id": "tutoring-nn-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Челябинск",
@@ -408,7 +429,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-chelyabinsk-m8262283953"
+      "autoload_id": "tutoring-chelyabinsk-m8262283953",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Уфа",
@@ -422,7 +446,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-ufa-1"
+      "autoload_id": "tutoring-ufa-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Краснодар",
@@ -436,7 +463,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-krasnodar-m8294792978"
+      "autoload_id": "tutoring-krasnodar-m8294792978",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Самара",
@@ -450,7 +480,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-samara-1"
+      "autoload_id": "tutoring-samara-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Ростов-на-Дону",
@@ -464,7 +497,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-rostov-1"
+      "autoload_id": "tutoring-rostov-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Омск",
@@ -478,7 +514,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-omsk-1"
+      "autoload_id": "tutoring-omsk-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Воронеж",
@@ -492,7 +531,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-voronezh-1"
+      "autoload_id": "tutoring-voronezh-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Пермь",
@@ -506,7 +548,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-perm-1"
+      "autoload_id": "tutoring-perm-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Волгоград",
@@ -520,7 +565,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-volgograd-1"
+      "autoload_id": "tutoring-volgograd-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Саратов",
@@ -534,7 +582,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-saratov-1"
+      "autoload_id": "tutoring-saratov-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Тюмень",
@@ -548,7 +599,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-tyumen-1"
+      "autoload_id": "tutoring-tyumen-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Тольятти",
@@ -562,7 +616,10 @@
       "pricing": "retune_20261207",
       "was_active": true,
       "restored": false,
-      "autoload_id": "tutoring-togliatti-1"
+      "autoload_id": "tutoring-togliatti-1",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Махачкала",
@@ -595,7 +652,10 @@
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r21",
-      "scheduled_at": "2026-11-11T17:00:00+03:00"
+      "scheduled_at": "2026-11-11T17:00:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Ижевск",
@@ -610,7 +670,10 @@
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r22",
-      "scheduled_at": "2026-11-11T17:00:00+03:00"
+      "scheduled_at": "2026-11-11T17:00:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Хабаровск",
@@ -625,7 +688,10 @@
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r23",
-      "scheduled_at": "2026-11-11T17:00:00+03:00"
+      "scheduled_at": "2026-11-11T17:00:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Ульяновск",
@@ -640,7 +706,10 @@
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r24",
-      "scheduled_at": "2026-11-11T17:00:00+03:00"
+      "scheduled_at": "2026-11-11T17:00:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Иркутск",
@@ -655,7 +724,10 @@
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r25",
-      "scheduled_at": "2026-11-11T17:00:00+03:00"
+      "scheduled_at": "2026-11-11T17:00:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Владивосток",
@@ -670,7 +742,10 @@
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r26",
-      "scheduled_at": "2026-11-11T17:00:00+03:00"
+      "scheduled_at": "2026-11-11T17:00:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Ярославль",
@@ -685,7 +760,10 @@
       "was_active": false,
       "restored": true,
       "autoload_id": "tutoring-top40-20251101-r27",
-      "scheduled_at": "2026-11-11T17:00:00+03:00"
+      "scheduled_at": "2026-11-11T17:00:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Ставрополь",
@@ -701,7 +779,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r28",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 15.2
+      "base_minimum_rub": 15.2,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Набережные Челны",
@@ -717,7 +798,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r29",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 26.8
+      "base_minimum_rub": 26.8,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Томск",
@@ -733,7 +817,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r30",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 25.5
+      "base_minimum_rub": 25.5,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Балашиха",
@@ -749,7 +836,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r31",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 35.7
+      "base_minimum_rub": 35.7,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Кемерово",
@@ -765,7 +855,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r32",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 25.5
+      "base_minimum_rub": 25.5,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Оренбург",
@@ -781,7 +874,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r33",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 26.8
+      "base_minimum_rub": 26.8,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Новокузнецк",
@@ -797,7 +893,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r34",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 25.5
+      "base_minimum_rub": 25.5,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Рязань",
@@ -813,7 +912,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r35",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 21.6
+      "base_minimum_rub": 21.6,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Севастополь",
@@ -829,7 +931,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r36",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 8.6
+      "base_minimum_rub": 8.6,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Чебоксары",
@@ -845,7 +950,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r37",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 26.8
+      "base_minimum_rub": 26.8,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Калининград",
@@ -861,7 +969,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r38",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 20.4
+      "base_minimum_rub": 20.4,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Пенза",
@@ -877,7 +988,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r39",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 26.8
+      "base_minimum_rub": 26.8,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Липецк",
@@ -893,7 +1007,10 @@
       "restored": false,
       "autoload_id": "tutoring-top40-20251101-r40",
       "scheduled_at": "2026-11-11T17:00:00+03:00",
-      "base_minimum_rub": 21.6
+      "base_minimum_rub": 21.6,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Киров",
@@ -909,7 +1026,10 @@
       "pricing": "retune_20261207",
       "autoload_id": "tutoring-top50-20261111-r41",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
-      "base_minimum_rub": 26.8
+      "base_minimum_rub": 26.8,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Астрахань",
@@ -925,7 +1045,10 @@
       "pricing": "retune_20261207",
       "autoload_id": "tutoring-top50-20261111-r42",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
-      "base_minimum_rub": 18.7
+      "base_minimum_rub": 18.7,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Тула",
@@ -941,7 +1064,10 @@
       "pricing": "retune_20261207",
       "autoload_id": "tutoring-top50-20261111-r43",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
-      "base_minimum_rub": 21.6
+      "base_minimum_rub": 21.6,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Сочи",
@@ -957,7 +1083,10 @@
       "pricing": "retune_20261207",
       "autoload_id": "tutoring-top50-20261111-r44",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
-      "base_minimum_rub": 18.7
+      "base_minimum_rub": 18.7,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Улан-Удэ",
@@ -973,7 +1102,10 @@
       "pricing": "retune_20261207",
       "autoload_id": "tutoring-top50-20261111-r45",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
-      "base_minimum_rub": 20.4
+      "base_minimum_rub": 20.4,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Курск",
@@ -989,7 +1121,10 @@
       "pricing": "retune_20261207",
       "autoload_id": "tutoring-top50-20261111-r46",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
-      "base_minimum_rub": 9.9
+      "base_minimum_rub": 9.9,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Сургут",
@@ -1005,7 +1140,10 @@
       "pricing": "retune_20261207",
       "autoload_id": "tutoring-top50-20261111-r47",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
-      "base_minimum_rub": 25.5
+      "base_minimum_rub": 25.5,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Тверь",
@@ -1021,7 +1159,10 @@
       "pricing": "retune_20261207",
       "autoload_id": "tutoring-top50-20261111-r48",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
-      "base_minimum_rub": 21.6
+      "base_minimum_rub": 21.6,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Магнитогорск",
@@ -1037,7 +1178,10 @@
       "pricing": "retune_20261207",
       "autoload_id": "tutoring-top50-20261111-r49",
       "scheduled_at": "2026-11-11T18:00:00+03:00",
-      "base_minimum_rub": 25.5
+      "base_minimum_rub": 25.5,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "city": "Грозный",
@@ -1071,7 +1215,10 @@
       "pricing": "retune_20261207",
       "bid_rub": 70.0,
       "daily_limit_rub": 210,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r52",
@@ -1085,7 +1232,10 @@
       "pricing": "retune_20261207",
       "bid_rub": 70.0,
       "daily_limit_rub": 210,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r53",
@@ -1099,7 +1249,10 @@
       "pricing": "retune_20261207",
       "bid_rub": 70.0,
       "daily_limit_rub": 210,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r54",
@@ -1113,7 +1266,10 @@
       "pricing": "retune_20261207",
       "bid_rub": 70.0,
       "daily_limit_rub": 210,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r55",
@@ -1127,7 +1283,10 @@
       "pricing": "retune_20261207",
       "bid_rub": 70.0,
       "daily_limit_rub": 210,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r56",
@@ -1141,7 +1300,10 @@
       "pricing": "retune_20261207",
       "bid_rub": 70.0,
       "daily_limit_rub": 210,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r57",
@@ -1155,7 +1317,10 @@
       "pricing": "retune_20261207",
       "bid_rub": 70.0,
       "daily_limit_rub": 210,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r58",
@@ -1169,7 +1334,10 @@
       "pricing": "retune_20261207",
       "bid_rub": 70.0,
       "daily_limit_rub": 210,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r59",
@@ -1183,7 +1351,10 @@
       "pricing": "retune_20261207",
       "bid_rub": 70.0,
       "daily_limit_rub": 210,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r60",
@@ -1197,7 +1368,10 @@
       "pricing": "retune_20261207",
       "bid_rub": 70.0,
       "daily_limit_rub": 210,
-      "scheduled_at": "2026-11-12T17:35:00+03:00"
+      "scheduled_at": "2026-11-12T17:35:00+03:00",
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "ai-course-moskva-m8262748487",
@@ -1877,7 +2051,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r62",
@@ -1892,7 +2069,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r63",
@@ -1907,7 +2087,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r64",
@@ -1922,7 +2105,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r65",
@@ -1937,7 +2123,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r66",
@@ -1952,7 +2141,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r67",
@@ -1967,7 +2159,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r68",
@@ -2001,7 +2196,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r70",
@@ -2016,7 +2214,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r71",
@@ -2050,7 +2251,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r73",
@@ -2065,7 +2269,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r74",
@@ -2080,7 +2287,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r75",
@@ -2095,7 +2305,10 @@
       "daily_limit_rub": 210,
       "pricing": "retune_20261207",
       "scheduled_at": "2026-11-13T00:40:29+03:00",
-      "publication_hold": false
+      "publication_hold": false,
+      "exclude_from_feed": true,
+      "publication_disabled": true,
+      "publication_state": "temporary_pause_requested"
     },
     {
       "autoload_id": "ml-top50-20261121-r31",
@@ -4964,6 +5177,806 @@
       "daily_limit_rub": null,
       "pricing": "base_minimum_verified",
       "publication_state": "active"
+    },
+    {
+      "rank": 154,
+      "city": "Новый Уренгой",
+      "region": "Ямало-Ненецкий автономный округ",
+      "population": 112000,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r154",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 155,
+      "city": "Первоуральск",
+      "region": "Свердловская область",
+      "population": 111000,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r155",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 158,
+      "city": "Артём",
+      "region": "Приморский край",
+      "population": 108300,
+      "reference_minimum_penny": 450,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r158",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 159,
+      "city": "Димитровград",
+      "region": "Ульяновская область",
+      "population": 108100,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r159",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 160,
+      "city": "Евпатория",
+      "region": "Республика Крым",
+      "population": 105500,
+      "reference_minimum_penny": 400,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r160",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 161,
+      "city": "Северск",
+      "region": "Томская область",
+      "population": 105000,
+      "reference_minimum_penny": 600,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r161",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 163,
+      "city": "Ноябрьск",
+      "region": "Ямало-Ненецкий автономный округ",
+      "population": 104600,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r163",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 164,
+      "city": "Камышин",
+      "region": "Волгоградская область",
+      "population": 104200,
+      "reference_minimum_penny": 600,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r164",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 165,
+      "city": "Элиста",
+      "region": "Республика Калмыкия",
+      "population": 104100,
+      "reference_minimum_penny": 600,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r165",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 166,
+      "city": "Муром",
+      "region": "Владимирская область",
+      "population": 104100,
+      "reference_minimum_penny": 600,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r166",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 167,
+      "city": "Арзамас",
+      "region": "Нижегородская область",
+      "population": 103500,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r167",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 169,
+      "city": "Бердск",
+      "region": "Новосибирская область",
+      "population": 102000,
+      "reference_minimum_penny": 600,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r169",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 170,
+      "city": "Новошахтинск",
+      "region": "Ростовская область",
+      "population": 100700,
+      "reference_minimum_penny": 600,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r170",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 171,
+      "city": "Тобольск",
+      "region": "Тюменская область",
+      "population": 99500,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r171",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 172,
+      "city": "Ачинск",
+      "region": "Красноярский край",
+      "population": 99000,
+      "reference_minimum_penny": 600,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r172",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 173,
+      "city": "Зеленодольск",
+      "region": "Республика Татарстан",
+      "population": 98800,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r173",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 175,
+      "city": "Новокуйбышевск",
+      "region": "Самарская область",
+      "population": 95900,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r175",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 177,
+      "city": "Воткинск",
+      "region": "Удмуртская Республика",
+      "population": 95100,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r177",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 178,
+      "city": "Железногорск",
+      "region": "Курская область",
+      "population": 95000,
+      "reference_minimum_penny": 400,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r178",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 179,
+      "city": "Междуреченск",
+      "region": "Кемеровская область — Кузбасс",
+      "population": 94400,
+      "reference_minimum_penny": 600,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r179",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 180,
+      "city": "Елец",
+      "region": "Липецкая область",
+      "population": 93800,
+      "reference_minimum_penny": 600,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r180",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 181,
+      "city": "Саров",
+      "region": "Нижегородская область",
+      "population": 93500,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r181",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 182,
+      "city": "Серов",
+      "region": "Свердловская область",
+      "population": 91600,
+      "reference_minimum_penny": 900,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r182",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 183,
+      "city": "Гатчина",
+      "region": "Ленинградская область",
+      "population": 91500,
+      "reference_minimum_penny": 1400,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r183",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 184,
+      "city": "Магадан",
+      "region": "Магаданская область",
+      "population": 90400,
+      "reference_minimum_penny": 450,
+      "direction": "ml",
+      "autoload_id": "ml-20261218-r184",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 149,
+      "city": "Михайловск",
+      "region": "Ставропольский край",
+      "population": 113700,
+      "reference_minimum_penny": 600,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r149",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 150,
+      "city": "Ханты-Мансийск",
+      "region": "Ханты-Мансийский автономный округ — Югра",
+      "population": 113700,
+      "reference_minimum_penny": 840,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r150",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 151,
+      "city": "Невинномысск",
+      "region": "Ставропольский край",
+      "population": 113100,
+      "reference_minimum_penny": 600,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r151",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 154,
+      "city": "Новый Уренгой",
+      "region": "Ямало-Ненецкий автономный округ",
+      "population": 112000,
+      "reference_minimum_penny": 840,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r154",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 155,
+      "city": "Первоуральск",
+      "region": "Свердловская область",
+      "population": 111000,
+      "reference_minimum_penny": 840,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r155",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 158,
+      "city": "Артём",
+      "region": "Приморский край",
+      "population": 108300,
+      "reference_minimum_penny": 900,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r158",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 159,
+      "city": "Димитровград",
+      "region": "Ульяновская область",
+      "population": 108100,
+      "reference_minimum_penny": 1070,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r159",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 160,
+      "city": "Евпатория",
+      "region": "Республика Крым",
+      "population": 105500,
+      "reference_minimum_penny": 370,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r160",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 161,
+      "city": "Северск",
+      "region": "Томская область",
+      "population": 105000,
+      "reference_minimum_penny": 920,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r161",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 163,
+      "city": "Ноябрьск",
+      "region": "Ямало-Ненецкий автономный округ",
+      "population": 104600,
+      "reference_minimum_penny": 840,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r163",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 164,
+      "city": "Камышин",
+      "region": "Волгоградская область",
+      "population": 104200,
+      "reference_minimum_penny": 560,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r164",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 165,
+      "city": "Элиста",
+      "region": "Республика Калмыкия",
+      "population": 104100,
+      "reference_minimum_penny": 560,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r165",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 166,
+      "city": "Муром",
+      "region": "Владимирская область",
+      "population": 104100,
+      "reference_minimum_penny": 1070,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r166",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 167,
+      "city": "Арзамас",
+      "region": "Нижегородская область",
+      "population": 103500,
+      "reference_minimum_penny": 1070,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r167",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 169,
+      "city": "Бердск",
+      "region": "Новосибирская область",
+      "population": 102000,
+      "reference_minimum_penny": 920,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r169",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 170,
+      "city": "Новошахтинск",
+      "region": "Ростовская область",
+      "population": 100700,
+      "reference_minimum_penny": 560,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r170",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 171,
+      "city": "Тобольск",
+      "region": "Тюменская область",
+      "population": 99500,
+      "reference_minimum_penny": 840,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r171",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 172,
+      "city": "Ачинск",
+      "region": "Красноярский край",
+      "population": 99000,
+      "reference_minimum_penny": 920,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r172",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 173,
+      "city": "Зеленодольск",
+      "region": "Республика Татарстан",
+      "population": 98800,
+      "reference_minimum_penny": 1070,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r173",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 175,
+      "city": "Новокуйбышевск",
+      "region": "Самарская область",
+      "population": 95900,
+      "reference_minimum_penny": 1070,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r175",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 177,
+      "city": "Воткинск",
+      "region": "Удмуртская Республика",
+      "population": 95100,
+      "reference_minimum_penny": 1070,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r177",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 178,
+      "city": "Железногорск",
+      "region": "Курская область",
+      "population": 95000,
+      "reference_minimum_penny": 710,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r178",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 179,
+      "city": "Междуреченск",
+      "region": "Кемеровская область — Кузбасс",
+      "population": 94400,
+      "reference_minimum_penny": 920,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r179",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 180,
+      "city": "Елец",
+      "region": "Липецкая область",
+      "population": 93800,
+      "reference_minimum_penny": 1070,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r180",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
+    },
+    {
+      "rank": 181,
+      "city": "Саров",
+      "region": "Нижегородская область",
+      "population": 93500,
+      "reference_minimum_penny": 1070,
+      "direction": "programming",
+      "autoload_id": "programming-20261218-r181",
+      "avito_id": null,
+      "kind": "new",
+      "scheduled_at": "2026-12-18T17:56:32+03:00",
+      "bid_rub": null,
+      "daily_limit_rub": null,
+      "pricing": "base_minimum_pending_verification",
+      "publication_state": "pending"
     }
   ],
   "pending_publication_time_moscow": null,
@@ -29162,5 +30175,1900 @@
         "Черкесск"
       ]
     }
-  ]
+  ],
+  "temporary_tutoring_pause_and_expansion_20261218": {
+    "state": "ready",
+    "prepared_at_moscow": "2026-12-18T17:56:32+03:00",
+    "before_git": "383316d657d68cdbdc34cc14496063a44c30f9e4",
+    "active_before": 326,
+    "tutoring_paused": [
+      {
+        "autoload_id": "tutoring-rostov-1",
+        "avito_id": 8294673096,
+        "city": "Ростов-на-Дону",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8294673096,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-ufa-1",
+        "avito_id": 8312759442,
+        "city": "Уфа",
+        "previous_promo_rub": {
+          "bid": 130,
+          "daily_limit": 390
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8312759442,
+          "manualPromotion": {
+            "bidPenny": 13000,
+            "limitPenny": 39000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-novosibirsk-1",
+        "avito_id": 8262775097,
+        "city": "Новосибирск",
+        "previous_promo_rub": {
+          "bid": 140,
+          "daily_limit": 420
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8262775097,
+          "manualPromotion": {
+            "bidPenny": 14000,
+            "limitPenny": 42000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-kazan-1",
+        "avito_id": 8294587560,
+        "city": "Казань",
+        "previous_promo_rub": {
+          "bid": 130,
+          "daily_limit": 390
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8294587560,
+          "manualPromotion": {
+            "bidPenny": 13000,
+            "limitPenny": 39000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-ekaterinburg-1",
+        "avito_id": 8294423893,
+        "city": "Екатеринбург",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8294423893,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-spb-1",
+        "avito_id": 7590759606,
+        "city": "Санкт-Петербург",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 7590759606,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-moscow-1",
+        "avito_id": 7878766745,
+        "city": "Москва",
+        "previous_promo_rub": {
+          "bid": 120,
+          "daily_limit": 360
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 7878766745,
+          "manualPromotion": {
+            "bidPenny": 12000,
+            "limitPenny": 36000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-nn-1",
+        "avito_id": 8294315923,
+        "city": "Нижний Новгород",
+        "previous_promo_rub": {
+          "bid": 130,
+          "daily_limit": 390
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8294315923,
+          "manualPromotion": {
+            "bidPenny": 13000,
+            "limitPenny": 39000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-krasnoyarsk-1",
+        "avito_id": 8314005233,
+        "city": "Красноярск",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8314005233,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-samara-1",
+        "avito_id": 8437094817,
+        "city": "Самара",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8437094817,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-omsk-1",
+        "avito_id": 8360059307,
+        "city": "Омск",
+        "previous_promo_rub": {
+          "bid": 130,
+          "daily_limit": 390
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8360059307,
+          "manualPromotion": {
+            "bidPenny": 13000,
+            "limitPenny": 39000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-voronezh-1",
+        "avito_id": 8491637725,
+        "city": "Воронеж",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8491637725,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-perm-1",
+        "avito_id": 8347643108,
+        "city": "Пермь",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8347643108,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-volgograd-1",
+        "avito_id": 8577474886,
+        "city": "Волгоград",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8577474886,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-krasnodar-m8294792978",
+        "avito_id": 8294792978,
+        "city": "Краснодар",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8294792978,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-chelyabinsk-m8262283953",
+        "avito_id": 8262283953,
+        "city": "Челябинск",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8262283953,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-saratov-1",
+        "avito_id": 8491675631,
+        "city": "Саратов",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8491675631,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-tyumen-1",
+        "avito_id": 8463208523,
+        "city": "Тюмень",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8463208523,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-togliatti-1",
+        "avito_id": 8423019101,
+        "city": "Тольятти",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8423019101,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r21",
+        "avito_id": 8367415107,
+        "city": "Барнаул",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8367415107,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r22",
+        "avito_id": 8394289705,
+        "city": "Ижевск",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8394289705,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r23",
+        "avito_id": 8447896660,
+        "city": "Хабаровск",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8447896660,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r24",
+        "avito_id": 8274229851,
+        "city": "Ульяновск",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8274229851,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r25",
+        "avito_id": 8268727585,
+        "city": "Иркутск",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8268727585,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r26",
+        "avito_id": 8395816602,
+        "city": "Владивосток",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8395816602,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r27",
+        "avito_id": 8394092526,
+        "city": "Ярославль",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8394092526,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r28",
+        "avito_id": 8446031739,
+        "city": "Ставрополь",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8446031739,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r29",
+        "avito_id": 8502118962,
+        "city": "Набережные Челны",
+        "previous_promo_rub": {
+          "bid": 110,
+          "daily_limit": 330
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8502118962,
+          "manualPromotion": {
+            "bidPenny": 11000,
+            "limitPenny": 33000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r30",
+        "avito_id": 8446499417,
+        "city": "Томск",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8446499417,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r31",
+        "avito_id": 8392357688,
+        "city": "Балашиха",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8392357688,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r32",
+        "avito_id": 8549067615,
+        "city": "Кемерово",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8549067615,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r33",
+        "avito_id": 8379972437,
+        "city": "Оренбург",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8379972437,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r34",
+        "avito_id": 8402250822,
+        "city": "Новокузнецк",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8402250822,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r35",
+        "avito_id": 8454411889,
+        "city": "Рязань",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8454411889,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r36",
+        "avito_id": 8379977154,
+        "city": "Севастополь",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8379977154,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r37",
+        "avito_id": 8471828907,
+        "city": "Чебоксары",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8471828907,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r38",
+        "avito_id": 8433827775,
+        "city": "Калининград",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8433827775,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r39",
+        "avito_id": 8379045508,
+        "city": "Пенза",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8379045508,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top40-20251101-r40",
+        "avito_id": 8576794181,
+        "city": "Липецк",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8576794181,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top50-20261111-r41",
+        "avito_id": 8452024639,
+        "city": "Киров",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8452024639,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top50-20261111-r42",
+        "avito_id": 8609683573,
+        "city": "Астрахань",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8609683573,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top50-20261111-r43",
+        "avito_id": 8505627938,
+        "city": "Тула",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8505627938,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top50-20261111-r44",
+        "avito_id": 8545913530,
+        "city": "Сочи",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8545913530,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top50-20261111-r45",
+        "avito_id": 8523418223,
+        "city": "Улан-Удэ",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8523418223,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top50-20261111-r46",
+        "avito_id": 8392163644,
+        "city": "Курск",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8392163644,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top50-20261111-r47",
+        "avito_id": 8380812752,
+        "city": "Сургут",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8380812752,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top50-20261111-r48",
+        "avito_id": 8446604094,
+        "city": "Тверь",
+        "previous_promo_rub": {
+          "bid": 90,
+          "daily_limit": 270
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8446604094,
+          "manualPromotion": {
+            "bidPenny": 9000,
+            "limitPenny": 27000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top50-20261111-r49",
+        "avito_id": 8495421587,
+        "city": "Магнитогорск",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8495421587,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top60-20261112-r51",
+        "avito_id": 8430669158,
+        "city": "Якутск",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8430669158,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top60-20261112-r52",
+        "avito_id": 8472696867,
+        "city": "Брянск",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8472696867,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top60-20261112-r53",
+        "avito_id": 8546027167,
+        "city": "Иваново",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8546027167,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top60-20261112-r54",
+        "avito_id": 8396406986,
+        "city": "Владимир",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8396406986,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top60-20261112-r55",
+        "avito_id": 8469710963,
+        "city": "Чита",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8469710963,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top60-20261112-r56",
+        "avito_id": 8545857338,
+        "city": "Симферополь",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8545857338,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top60-20261112-r57",
+        "avito_id": 8548892145,
+        "city": "Нижний Тагил",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8548892145,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top60-20261112-r58",
+        "avito_id": 8454431178,
+        "city": "Калуга",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8454431178,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top60-20261112-r59",
+        "avito_id": 8430622077,
+        "city": "Белгород",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8430622077,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top60-20261112-r60",
+        "avito_id": 8442229014,
+        "city": "Подольск",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8442229014,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r61",
+        "avito_id": 8433435960,
+        "city": "Волжский",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8433435960,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r62",
+        "avito_id": 8441971421,
+        "city": "Вологда",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8441971421,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r63",
+        "avito_id": 8392761856,
+        "city": "Смоленск",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8392761856,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r64",
+        "avito_id": 8430417565,
+        "city": "Саранск",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8430417565,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r65",
+        "avito_id": 8522411708,
+        "city": "Курган",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8522411708,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r66",
+        "avito_id": 8379212184,
+        "city": "Череповец",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8379212184,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r67",
+        "avito_id": 8522627425,
+        "city": "Архангельск",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8522627425,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r69",
+        "avito_id": 8522377320,
+        "city": "Нижневартовск",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8522377320,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r70",
+        "avito_id": 8546932797,
+        "city": "Орёл",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8546932797,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r72",
+        "avito_id": 8379631824,
+        "city": "Стерлитамак",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8379631824,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r73",
+        "avito_id": 8522255150,
+        "city": "Мытищи",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8522255150,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r74",
+        "avito_id": 8495540545,
+        "city": "Кострома",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8495540545,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      },
+      {
+        "autoload_id": "tutoring-top75-20261113-r75",
+        "avito_id": 8392613139,
+        "city": "Мурманск",
+        "previous_promo_rub": {
+          "bid": 70,
+          "daily_limit": 210
+        },
+        "previous_promotion_api": {
+          "actionTypeID": 5,
+          "itemID": 8392613139,
+          "manualPromotion": {
+            "bidPenny": 7000,
+            "limitPenny": 21000
+          }
+        },
+        "previous_state": null
+      }
+    ],
+    "resume_only_on_owner_request": true,
+    "technical_limit_rub": 25,
+    "new_pricing": "base_no_promotion",
+    "population_sources": [
+      "https://www.mojgorod.ru/cities/pop2025_3.html",
+      "https://www.mojgorod.ru/cities/pop2025_4.html"
+    ],
+    "added": [
+      {
+        "rank": 154,
+        "city": "Новый Уренгой",
+        "region": "Ямало-Ненецкий автономный округ",
+        "population": 112000,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r154",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 155,
+        "city": "Первоуральск",
+        "region": "Свердловская область",
+        "population": 111000,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r155",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 158,
+        "city": "Артём",
+        "region": "Приморский край",
+        "population": 108300,
+        "reference_minimum_penny": 450,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r158",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 159,
+        "city": "Димитровград",
+        "region": "Ульяновская область",
+        "population": 108100,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r159",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 160,
+        "city": "Евпатория",
+        "region": "Республика Крым",
+        "population": 105500,
+        "reference_minimum_penny": 400,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r160",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 161,
+        "city": "Северск",
+        "region": "Томская область",
+        "population": 105000,
+        "reference_minimum_penny": 600,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r161",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 163,
+        "city": "Ноябрьск",
+        "region": "Ямало-Ненецкий автономный округ",
+        "population": 104600,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r163",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 164,
+        "city": "Камышин",
+        "region": "Волгоградская область",
+        "population": 104200,
+        "reference_minimum_penny": 600,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r164",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 165,
+        "city": "Элиста",
+        "region": "Республика Калмыкия",
+        "population": 104100,
+        "reference_minimum_penny": 600,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r165",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 166,
+        "city": "Муром",
+        "region": "Владимирская область",
+        "population": 104100,
+        "reference_minimum_penny": 600,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r166",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 167,
+        "city": "Арзамас",
+        "region": "Нижегородская область",
+        "population": 103500,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r167",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 169,
+        "city": "Бердск",
+        "region": "Новосибирская область",
+        "population": 102000,
+        "reference_minimum_penny": 600,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r169",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 170,
+        "city": "Новошахтинск",
+        "region": "Ростовская область",
+        "population": 100700,
+        "reference_minimum_penny": 600,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r170",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 171,
+        "city": "Тобольск",
+        "region": "Тюменская область",
+        "population": 99500,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r171",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 172,
+        "city": "Ачинск",
+        "region": "Красноярский край",
+        "population": 99000,
+        "reference_minimum_penny": 600,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r172",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 173,
+        "city": "Зеленодольск",
+        "region": "Республика Татарстан",
+        "population": 98800,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r173",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 175,
+        "city": "Новокуйбышевск",
+        "region": "Самарская область",
+        "population": 95900,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r175",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 177,
+        "city": "Воткинск",
+        "region": "Удмуртская Республика",
+        "population": 95100,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r177",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 178,
+        "city": "Железногорск",
+        "region": "Курская область",
+        "population": 95000,
+        "reference_minimum_penny": 400,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r178",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 179,
+        "city": "Междуреченск",
+        "region": "Кемеровская область — Кузбасс",
+        "population": 94400,
+        "reference_minimum_penny": 600,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r179",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 180,
+        "city": "Елец",
+        "region": "Липецкая область",
+        "population": 93800,
+        "reference_minimum_penny": 600,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r180",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 181,
+        "city": "Саров",
+        "region": "Нижегородская область",
+        "population": 93500,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r181",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 182,
+        "city": "Серов",
+        "region": "Свердловская область",
+        "population": 91600,
+        "reference_minimum_penny": 900,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r182",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 183,
+        "city": "Гатчина",
+        "region": "Ленинградская область",
+        "population": 91500,
+        "reference_minimum_penny": 1400,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r183",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 184,
+        "city": "Магадан",
+        "region": "Магаданская область",
+        "population": 90400,
+        "reference_minimum_penny": 450,
+        "direction": "ml",
+        "autoload_id": "ml-20261218-r184",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 149,
+        "city": "Михайловск",
+        "region": "Ставропольский край",
+        "population": 113700,
+        "reference_minimum_penny": 600,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r149",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 150,
+        "city": "Ханты-Мансийск",
+        "region": "Ханты-Мансийский автономный округ — Югра",
+        "population": 113700,
+        "reference_minimum_penny": 840,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r150",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 151,
+        "city": "Невинномысск",
+        "region": "Ставропольский край",
+        "population": 113100,
+        "reference_minimum_penny": 600,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r151",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 154,
+        "city": "Новый Уренгой",
+        "region": "Ямало-Ненецкий автономный округ",
+        "population": 112000,
+        "reference_minimum_penny": 840,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r154",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 155,
+        "city": "Первоуральск",
+        "region": "Свердловская область",
+        "population": 111000,
+        "reference_minimum_penny": 840,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r155",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 158,
+        "city": "Артём",
+        "region": "Приморский край",
+        "population": 108300,
+        "reference_minimum_penny": 900,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r158",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 159,
+        "city": "Димитровград",
+        "region": "Ульяновская область",
+        "population": 108100,
+        "reference_minimum_penny": 1070,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r159",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 160,
+        "city": "Евпатория",
+        "region": "Республика Крым",
+        "population": 105500,
+        "reference_minimum_penny": 370,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r160",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 161,
+        "city": "Северск",
+        "region": "Томская область",
+        "population": 105000,
+        "reference_minimum_penny": 920,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r161",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 163,
+        "city": "Ноябрьск",
+        "region": "Ямало-Ненецкий автономный округ",
+        "population": 104600,
+        "reference_minimum_penny": 840,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r163",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 164,
+        "city": "Камышин",
+        "region": "Волгоградская область",
+        "population": 104200,
+        "reference_minimum_penny": 560,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r164",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 165,
+        "city": "Элиста",
+        "region": "Республика Калмыкия",
+        "population": 104100,
+        "reference_minimum_penny": 560,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r165",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 166,
+        "city": "Муром",
+        "region": "Владимирская область",
+        "population": 104100,
+        "reference_minimum_penny": 1070,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r166",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 167,
+        "city": "Арзамас",
+        "region": "Нижегородская область",
+        "population": 103500,
+        "reference_minimum_penny": 1070,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r167",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 169,
+        "city": "Бердск",
+        "region": "Новосибирская область",
+        "population": 102000,
+        "reference_minimum_penny": 920,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r169",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 170,
+        "city": "Новошахтинск",
+        "region": "Ростовская область",
+        "population": 100700,
+        "reference_minimum_penny": 560,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r170",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 171,
+        "city": "Тобольск",
+        "region": "Тюменская область",
+        "population": 99500,
+        "reference_minimum_penny": 840,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r171",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 172,
+        "city": "Ачинск",
+        "region": "Красноярский край",
+        "population": 99000,
+        "reference_minimum_penny": 920,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r172",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 173,
+        "city": "Зеленодольск",
+        "region": "Республика Татарстан",
+        "population": 98800,
+        "reference_minimum_penny": 1070,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r173",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 175,
+        "city": "Новокуйбышевск",
+        "region": "Самарская область",
+        "population": 95900,
+        "reference_minimum_penny": 1070,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r175",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 177,
+        "city": "Воткинск",
+        "region": "Удмуртская Республика",
+        "population": 95100,
+        "reference_minimum_penny": 1070,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r177",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 178,
+        "city": "Железногорск",
+        "region": "Курская область",
+        "population": 95000,
+        "reference_minimum_penny": 710,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r178",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 179,
+        "city": "Междуреченск",
+        "region": "Кемеровская область — Кузбасс",
+        "population": 94400,
+        "reference_minimum_penny": 920,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r179",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 180,
+        "city": "Елец",
+        "region": "Липецкая область",
+        "population": 93800,
+        "reference_minimum_penny": 1070,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r180",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      },
+      {
+        "rank": 181,
+        "city": "Саров",
+        "region": "Нижегородская область",
+        "population": 93500,
+        "reference_minimum_penny": 1070,
+        "direction": "programming",
+        "autoload_id": "programming-20261218-r181",
+        "avito_id": null,
+        "scheduled_at": "2026-12-18T17:56:32+03:00",
+        "state": "submitted"
+      }
+    ]
+  }
 }
