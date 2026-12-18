@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-18",
   "target": {
-    "tutoring": 75,
-    "ml": 80,
-    "programming": 80,
-    "ai-course": 1,
+    "tutoring": 0,
+    "ml": 152,
+    "programming": 153,
+    "ai-course": 0,
     "ai-lessons": 0
   },
   "population_source": [
@@ -313,7 +313,7 @@
       "autoload_id": "tutoring-moscow-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Санкт-Петербург",
@@ -330,7 +330,7 @@
       "autoload_id": "tutoring-spb-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Новосибирск",
@@ -347,7 +347,7 @@
       "autoload_id": "tutoring-novosibirsk-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Екатеринбург",
@@ -364,7 +364,7 @@
       "autoload_id": "tutoring-ekaterinburg-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Казань",
@@ -381,7 +381,7 @@
       "autoload_id": "tutoring-kazan-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Красноярск",
@@ -398,7 +398,7 @@
       "autoload_id": "tutoring-krasnoyarsk-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Нижний Новгород",
@@ -415,7 +415,7 @@
       "autoload_id": "tutoring-nn-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Челябинск",
@@ -432,7 +432,7 @@
       "autoload_id": "tutoring-chelyabinsk-m8262283953",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Уфа",
@@ -449,7 +449,7 @@
       "autoload_id": "tutoring-ufa-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Краснодар",
@@ -466,7 +466,7 @@
       "autoload_id": "tutoring-krasnodar-m8294792978",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Самара",
@@ -483,7 +483,7 @@
       "autoload_id": "tutoring-samara-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Ростов-на-Дону",
@@ -500,7 +500,7 @@
       "autoload_id": "tutoring-rostov-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Омск",
@@ -517,7 +517,7 @@
       "autoload_id": "tutoring-omsk-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Воронеж",
@@ -534,7 +534,7 @@
       "autoload_id": "tutoring-voronezh-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Пермь",
@@ -551,7 +551,7 @@
       "autoload_id": "tutoring-perm-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Волгоград",
@@ -568,7 +568,7 @@
       "autoload_id": "tutoring-volgograd-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Саратов",
@@ -585,7 +585,7 @@
       "autoload_id": "tutoring-saratov-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Тюмень",
@@ -602,7 +602,7 @@
       "autoload_id": "tutoring-tyumen-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Тольятти",
@@ -619,7 +619,7 @@
       "autoload_id": "tutoring-togliatti-1",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Махачкала",
@@ -655,7 +655,7 @@
       "scheduled_at": "2026-11-11T17:00:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Ижевск",
@@ -673,7 +673,7 @@
       "scheduled_at": "2026-11-11T17:00:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Хабаровск",
@@ -691,7 +691,7 @@
       "scheduled_at": "2026-11-11T17:00:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Ульяновск",
@@ -709,7 +709,7 @@
       "scheduled_at": "2026-11-11T17:00:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Иркутск",
@@ -727,7 +727,7 @@
       "scheduled_at": "2026-11-11T17:00:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Владивосток",
@@ -745,7 +745,7 @@
       "scheduled_at": "2026-11-11T17:00:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Ярославль",
@@ -763,7 +763,7 @@
       "scheduled_at": "2026-11-11T17:00:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Ставрополь",
@@ -782,7 +782,7 @@
       "base_minimum_rub": 15.2,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Набережные Челны",
@@ -801,7 +801,7 @@
       "base_minimum_rub": 26.8,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Томск",
@@ -820,7 +820,7 @@
       "base_minimum_rub": 25.5,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Балашиха",
@@ -839,7 +839,7 @@
       "base_minimum_rub": 35.7,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Кемерово",
@@ -858,7 +858,7 @@
       "base_minimum_rub": 25.5,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Оренбург",
@@ -877,7 +877,7 @@
       "base_minimum_rub": 26.8,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Новокузнецк",
@@ -896,7 +896,7 @@
       "base_minimum_rub": 25.5,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Рязань",
@@ -915,7 +915,7 @@
       "base_minimum_rub": 21.6,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Севастополь",
@@ -934,7 +934,7 @@
       "base_minimum_rub": 8.6,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Чебоксары",
@@ -953,7 +953,7 @@
       "base_minimum_rub": 26.8,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Калининград",
@@ -972,7 +972,7 @@
       "base_minimum_rub": 20.4,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Пенза",
@@ -991,7 +991,7 @@
       "base_minimum_rub": 26.8,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Липецк",
@@ -1010,7 +1010,7 @@
       "base_minimum_rub": 21.6,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Киров",
@@ -1029,7 +1029,7 @@
       "base_minimum_rub": 26.8,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Астрахань",
@@ -1048,7 +1048,7 @@
       "base_minimum_rub": 18.7,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Тула",
@@ -1067,7 +1067,7 @@
       "base_minimum_rub": 21.6,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Сочи",
@@ -1086,7 +1086,7 @@
       "base_minimum_rub": 18.7,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Улан-Удэ",
@@ -1105,7 +1105,7 @@
       "base_minimum_rub": 20.4,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Курск",
@@ -1124,7 +1124,7 @@
       "base_minimum_rub": 9.9,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Сургут",
@@ -1143,7 +1143,7 @@
       "base_minimum_rub": 25.5,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Тверь",
@@ -1162,7 +1162,7 @@
       "base_minimum_rub": 21.6,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Магнитогорск",
@@ -1181,7 +1181,7 @@
       "base_minimum_rub": 25.5,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "city": "Грозный",
@@ -1218,7 +1218,7 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r52",
@@ -1235,7 +1235,7 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r53",
@@ -1252,7 +1252,7 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r54",
@@ -1269,7 +1269,7 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r55",
@@ -1286,7 +1286,7 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r56",
@@ -1303,7 +1303,7 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r57",
@@ -1320,7 +1320,7 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r58",
@@ -1337,7 +1337,7 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r59",
@@ -1354,7 +1354,7 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top60-20261112-r60",
@@ -1371,7 +1371,7 @@
       "scheduled_at": "2026-11-12T17:35:00+03:00",
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "ai-course-moskva-m8262748487",
@@ -2054,7 +2054,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r62",
@@ -2072,7 +2072,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r63",
@@ -2090,7 +2090,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r64",
@@ -2108,7 +2108,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r65",
@@ -2126,7 +2126,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r66",
@@ -2144,7 +2144,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r67",
@@ -2162,7 +2162,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r68",
@@ -2199,7 +2199,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r70",
@@ -2217,7 +2217,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r71",
@@ -2254,7 +2254,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r73",
@@ -2272,7 +2272,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r74",
@@ -2290,7 +2290,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "tutoring-top75-20261113-r75",
@@ -2308,7 +2308,7 @@
       "publication_hold": false,
       "exclude_from_feed": true,
       "publication_disabled": true,
-      "publication_state": "temporary_pause_requested"
+      "publication_state": "temporarily_paused"
     },
     {
       "autoload_id": "ml-top50-20261121-r31",
@@ -5186,13 +5186,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r154",
-      "avito_id": null,
+      "avito_id": 8474933470,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 155,
@@ -5202,13 +5202,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r155",
-      "avito_id": null,
+      "avito_id": 8611002882,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 158,
@@ -5218,13 +5218,13 @@
       "reference_minimum_penny": 450,
       "direction": "ml",
       "autoload_id": "ml-20261218-r158",
-      "avito_id": null,
+      "avito_id": 8551217357,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 6.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 159,
@@ -5234,13 +5234,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r159",
-      "avito_id": null,
+      "avito_id": 8510222302,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 160,
@@ -5250,13 +5250,13 @@
       "reference_minimum_penny": 400,
       "direction": "ml",
       "autoload_id": "ml-20261218-r160",
-      "avito_id": null,
+      "avito_id": 8565628561,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 4.0,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 161,
@@ -5266,13 +5266,13 @@
       "reference_minimum_penny": 600,
       "direction": "ml",
       "autoload_id": "ml-20261218-r161",
-      "avito_id": null,
+      "avito_id": 8476066700,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 163,
@@ -5282,13 +5282,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r163",
-      "avito_id": null,
+      "avito_id": 8460302947,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 164,
@@ -5298,13 +5298,13 @@
       "reference_minimum_penny": 600,
       "direction": "ml",
       "autoload_id": "ml-20261218-r164",
-      "avito_id": null,
+      "avito_id": 8548505286,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 165,
@@ -5314,13 +5314,13 @@
       "reference_minimum_penny": 600,
       "direction": "ml",
       "autoload_id": "ml-20261218-r165",
-      "avito_id": null,
+      "avito_id": 8619588717,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 166,
@@ -5330,13 +5330,13 @@
       "reference_minimum_penny": 600,
       "direction": "ml",
       "autoload_id": "ml-20261218-r166",
-      "avito_id": null,
+      "avito_id": 8475294946,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 167,
@@ -5346,13 +5346,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r167",
-      "avito_id": null,
+      "avito_id": 8564896837,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 169,
@@ -5362,13 +5362,13 @@
       "reference_minimum_penny": 600,
       "direction": "ml",
       "autoload_id": "ml-20261218-r169",
-      "avito_id": null,
+      "avito_id": 8538229708,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 170,
@@ -5378,13 +5378,13 @@
       "reference_minimum_penny": 600,
       "direction": "ml",
       "autoload_id": "ml-20261218-r170",
-      "avito_id": null,
+      "avito_id": 8497737337,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 171,
@@ -5394,13 +5394,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r171",
-      "avito_id": null,
+      "avito_id": 8475584364,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 172,
@@ -5410,13 +5410,13 @@
       "reference_minimum_penny": 600,
       "direction": "ml",
       "autoload_id": "ml-20261218-r172",
-      "avito_id": null,
+      "avito_id": 8649207130,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 173,
@@ -5426,13 +5426,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r173",
-      "avito_id": null,
+      "avito_id": 8476337216,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 175,
@@ -5442,13 +5442,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r175",
-      "avito_id": null,
+      "avito_id": 8569269580,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 177,
@@ -5458,13 +5458,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r177",
-      "avito_id": null,
+      "avito_id": 8648979735,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 178,
@@ -5474,13 +5474,13 @@
       "reference_minimum_penny": 400,
       "direction": "ml",
       "autoload_id": "ml-20261218-r178",
-      "avito_id": null,
+      "avito_id": 8648898522,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 4.0,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 179,
@@ -5490,13 +5490,13 @@
       "reference_minimum_penny": 600,
       "direction": "ml",
       "autoload_id": "ml-20261218-r179",
-      "avito_id": null,
+      "avito_id": 8672314454,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 180,
@@ -5506,13 +5506,13 @@
       "reference_minimum_penny": 600,
       "direction": "ml",
       "autoload_id": "ml-20261218-r180",
-      "avito_id": null,
+      "avito_id": 8551033430,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 181,
@@ -5522,13 +5522,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r181",
-      "avito_id": null,
+      "avito_id": 8559285375,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 182,
@@ -5538,13 +5538,13 @@
       "reference_minimum_penny": 900,
       "direction": "ml",
       "autoload_id": "ml-20261218-r182",
-      "avito_id": null,
+      "avito_id": 8551531949,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 183,
@@ -5554,13 +5554,13 @@
       "reference_minimum_penny": 1400,
       "direction": "ml",
       "autoload_id": "ml-20261218-r183",
-      "avito_id": null,
+      "avito_id": 8536140187,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 20.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 184,
@@ -5570,13 +5570,13 @@
       "reference_minimum_penny": 450,
       "direction": "ml",
       "autoload_id": "ml-20261218-r184",
-      "avito_id": null,
+      "avito_id": 8559533915,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 6.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 149,
@@ -5586,13 +5586,13 @@
       "reference_minimum_penny": 600,
       "direction": "programming",
       "autoload_id": "programming-20261218-r149",
-      "avito_id": null,
+      "avito_id": 8537825503,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 150,
@@ -5602,13 +5602,13 @@
       "reference_minimum_penny": 840,
       "direction": "programming",
       "autoload_id": "programming-20261218-r150",
-      "avito_id": null,
+      "avito_id": 8565141421,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 12.2,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 151,
@@ -5618,13 +5618,13 @@
       "reference_minimum_penny": 600,
       "direction": "programming",
       "autoload_id": "programming-20261218-r151",
-      "avito_id": null,
+      "avito_id": 8500571271,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 154,
@@ -5634,13 +5634,13 @@
       "reference_minimum_penny": 840,
       "direction": "programming",
       "autoload_id": "programming-20261218-r154",
-      "avito_id": null,
+      "avito_id": 8618451309,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 12.2,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 155,
@@ -5650,13 +5650,13 @@
       "reference_minimum_penny": 840,
       "direction": "programming",
       "autoload_id": "programming-20261218-r155",
-      "avito_id": null,
+      "avito_id": 8684995325,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 12.2,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 158,
@@ -5666,13 +5666,13 @@
       "reference_minimum_penny": 900,
       "direction": "programming",
       "autoload_id": "programming-20261218-r158",
-      "avito_id": null,
+      "avito_id": 8500094307,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 159,
@@ -5682,13 +5682,13 @@
       "reference_minimum_penny": 1070,
       "direction": "programming",
       "autoload_id": "programming-20261218-r159",
-      "avito_id": null,
+      "avito_id": 8498164533,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 160,
@@ -5698,13 +5698,13 @@
       "reference_minimum_penny": 370,
       "direction": "programming",
       "autoload_id": "programming-20261218-r160",
-      "avito_id": null,
+      "avito_id": 8476104161,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 3.7,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 161,
@@ -5714,13 +5714,13 @@
       "reference_minimum_penny": 920,
       "direction": "programming",
       "autoload_id": "programming-20261218-r161",
-      "avito_id": null,
+      "avito_id": 8573471615,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 163,
@@ -5730,13 +5730,13 @@
       "reference_minimum_penny": 840,
       "direction": "programming",
       "autoload_id": "programming-20261218-r163",
-      "avito_id": null,
+      "avito_id": 8613800994,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 12.2,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 164,
@@ -5746,13 +5746,13 @@
       "reference_minimum_penny": 560,
       "direction": "programming",
       "autoload_id": "programming-20261218-r164",
-      "avito_id": null,
+      "avito_id": 8548186603,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 165,
@@ -5762,13 +5762,13 @@
       "reference_minimum_penny": 560,
       "direction": "programming",
       "autoload_id": "programming-20261218-r165",
-      "avito_id": null,
+      "avito_id": 8497061423,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 166,
@@ -5778,13 +5778,13 @@
       "reference_minimum_penny": 1070,
       "direction": "programming",
       "autoload_id": "programming-20261218-r166",
-      "avito_id": null,
+      "avito_id": 8456652459,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 167,
@@ -5794,13 +5794,13 @@
       "reference_minimum_penny": 1070,
       "direction": "programming",
       "autoload_id": "programming-20261218-r167",
-      "avito_id": null,
+      "avito_id": 8564858415,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 169,
@@ -5810,13 +5810,13 @@
       "reference_minimum_penny": 920,
       "direction": "programming",
       "autoload_id": "programming-20261218-r169",
-      "avito_id": null,
+      "avito_id": 8538682693,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 170,
@@ -5826,13 +5826,13 @@
       "reference_minimum_penny": 560,
       "direction": "programming",
       "autoload_id": "programming-20261218-r170",
-      "avito_id": null,
+      "avito_id": 8498305431,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 8.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 171,
@@ -5842,13 +5842,13 @@
       "reference_minimum_penny": 840,
       "direction": "programming",
       "autoload_id": "programming-20261218-r171",
-      "avito_id": null,
+      "avito_id": 8456164237,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 12.2,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 172,
@@ -5858,13 +5858,13 @@
       "reference_minimum_penny": 920,
       "direction": "programming",
       "autoload_id": "programming-20261218-r172",
-      "avito_id": null,
+      "avito_id": 8510621472,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 173,
@@ -5874,13 +5874,13 @@
       "reference_minimum_penny": 1070,
       "direction": "programming",
       "autoload_id": "programming-20261218-r173",
-      "avito_id": null,
+      "avito_id": 8498548100,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 175,
@@ -5890,13 +5890,13 @@
       "reference_minimum_penny": 1070,
       "direction": "programming",
       "autoload_id": "programming-20261218-r175",
-      "avito_id": null,
+      "avito_id": 8649147526,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 177,
@@ -5906,13 +5906,13 @@
       "reference_minimum_penny": 1070,
       "direction": "programming",
       "autoload_id": "programming-20261218-r177",
-      "avito_id": null,
+      "avito_id": 8518401491,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 178,
@@ -5922,13 +5922,13 @@
       "reference_minimum_penny": 710,
       "direction": "programming",
       "autoload_id": "programming-20261218-r178",
-      "avito_id": null,
+      "avito_id": 8598601733,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 7.1,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 179,
@@ -5938,13 +5938,13 @@
       "reference_minimum_penny": 920,
       "direction": "programming",
       "autoload_id": "programming-20261218-r179",
-      "avito_id": null,
+      "avito_id": 8705533994,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 13.3,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 180,
@@ -5954,13 +5954,13 @@
       "reference_minimum_penny": 1070,
       "direction": "programming",
       "autoload_id": "programming-20261218-r180",
-      "avito_id": null,
+      "avito_id": 8558946438,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     },
     {
       "rank": 181,
@@ -5970,18 +5970,18 @@
       "reference_minimum_penny": 1070,
       "direction": "programming",
       "autoload_id": "programming-20261218-r181",
-      "avito_id": null,
+      "avito_id": 8536687242,
       "kind": "new",
       "scheduled_at": "2026-12-18T17:56:32+03:00",
-      "bid_rub": null,
+      "bid_rub": 15.5,
       "daily_limit_rub": null,
-      "pricing": "base_minimum_pending_verification",
-      "publication_state": "pending"
+      "pricing": "base_minimum_verified",
+      "publication_state": "active"
     }
   ],
   "pending_publication_time_moscow": null,
-  "verified_active_pricing_count": 326,
-  "state": "awaiting_new_publications_20261126",
+  "verified_active_pricing_count": 305,
+  "state": "verified_complete",
   "direction_override_rub": {
     "ml": {
       "bid": 20,
@@ -6014,15 +6014,15 @@
     "updated_on": "2026-11-13",
     "pricing": "base_minimum_without_daily_limit"
   },
-  "verified_at_moscow": "2026-12-15T10:58:49+03:00",
-  "manual_pricing_count": 311,
-  "base_minimum_exceptions_count": 15,
-  "active_count": 326,
+  "verified_at_moscow": "2026-12-18T18:09:26+03:00",
+  "manual_pricing_count": 240,
+  "base_minimum_exceptions_count": 65,
+  "active_count": 305,
   "unwanted_active_count": 0,
   "additional_tutoring_date": "2026-11-11T18:00:00+03:00",
   "additional_tutoring_count": 10,
   "active_count_at_preparation": 60,
-  "desired_active_count": 263,
+  "desired_active_count": 305,
   "tutoring_floor_update": {
     "verified_at_moscow": "2026-11-11T20:33:14+03:00",
     "changed_count": 22,
@@ -30177,7 +30177,7 @@
     }
   ],
   "temporary_tutoring_pause_and_expansion_20261218": {
-    "state": "ready",
+    "state": "verified_complete",
     "prepared_at_moscow": "2026-12-18T17:56:32+03:00",
     "before_git": "383316d657d68cdbdc34cc14496063a44c30f9e4",
     "active_before": 326,
@@ -30198,7 +30198,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-ufa-1",
@@ -30216,7 +30217,8 @@
             "limitPenny": 39000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-novosibirsk-1",
@@ -30234,7 +30236,8 @@
             "limitPenny": 42000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-kazan-1",
@@ -30252,7 +30255,8 @@
             "limitPenny": 39000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-ekaterinburg-1",
@@ -30270,7 +30274,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-spb-1",
@@ -30288,7 +30293,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-moscow-1",
@@ -30306,7 +30312,8 @@
             "limitPenny": 36000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-nn-1",
@@ -30324,7 +30331,8 @@
             "limitPenny": 39000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-krasnoyarsk-1",
@@ -30342,7 +30350,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-samara-1",
@@ -30360,7 +30369,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-omsk-1",
@@ -30378,7 +30388,8 @@
             "limitPenny": 39000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-voronezh-1",
@@ -30396,7 +30407,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-perm-1",
@@ -30414,7 +30426,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-volgograd-1",
@@ -30432,7 +30445,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-krasnodar-m8294792978",
@@ -30450,7 +30464,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-chelyabinsk-m8262283953",
@@ -30468,7 +30483,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-saratov-1",
@@ -30486,7 +30502,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-tyumen-1",
@@ -30504,7 +30521,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-togliatti-1",
@@ -30522,7 +30540,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r21",
@@ -30540,7 +30559,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r22",
@@ -30558,7 +30578,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r23",
@@ -30576,7 +30597,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r24",
@@ -30594,7 +30616,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r25",
@@ -30612,7 +30635,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r26",
@@ -30630,7 +30654,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r27",
@@ -30648,7 +30673,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r28",
@@ -30666,7 +30692,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r29",
@@ -30684,7 +30711,8 @@
             "limitPenny": 33000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r30",
@@ -30702,7 +30730,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r31",
@@ -30720,7 +30749,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r32",
@@ -30738,7 +30768,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r33",
@@ -30756,7 +30787,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r34",
@@ -30774,7 +30806,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r35",
@@ -30792,7 +30825,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r36",
@@ -30810,7 +30844,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r37",
@@ -30828,7 +30863,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r38",
@@ -30846,7 +30882,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r39",
@@ -30864,7 +30901,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top40-20251101-r40",
@@ -30882,7 +30920,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top50-20261111-r41",
@@ -30900,7 +30939,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top50-20261111-r42",
@@ -30918,7 +30958,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top50-20261111-r43",
@@ -30936,7 +30977,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top50-20261111-r44",
@@ -30954,7 +30996,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top50-20261111-r45",
@@ -30972,7 +31015,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top50-20261111-r46",
@@ -30990,7 +31034,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top50-20261111-r47",
@@ -31008,7 +31053,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top50-20261111-r48",
@@ -31026,7 +31072,8 @@
             "limitPenny": 27000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top50-20261111-r49",
@@ -31044,7 +31091,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top60-20261112-r51",
@@ -31062,7 +31110,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top60-20261112-r52",
@@ -31080,7 +31129,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top60-20261112-r53",
@@ -31098,7 +31148,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top60-20261112-r54",
@@ -31116,7 +31167,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top60-20261112-r55",
@@ -31134,7 +31186,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top60-20261112-r56",
@@ -31152,7 +31205,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top60-20261112-r57",
@@ -31170,7 +31224,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top60-20261112-r58",
@@ -31188,7 +31243,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top60-20261112-r59",
@@ -31206,7 +31262,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top60-20261112-r60",
@@ -31224,7 +31281,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r61",
@@ -31242,7 +31300,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r62",
@@ -31260,7 +31319,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r63",
@@ -31278,7 +31338,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r64",
@@ -31296,7 +31357,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r65",
@@ -31314,7 +31376,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r66",
@@ -31332,7 +31395,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r67",
@@ -31350,7 +31414,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r69",
@@ -31368,7 +31433,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r70",
@@ -31386,7 +31452,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r72",
@@ -31404,7 +31471,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r73",
@@ -31422,7 +31490,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r74",
@@ -31440,7 +31509,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       },
       {
         "autoload_id": "tutoring-top75-20261113-r75",
@@ -31458,7 +31528,8 @@
             "limitPenny": 21000
           }
         },
-        "previous_state": null
+        "previous_state": null,
+        "actual_avito_status": "old"
       }
     ],
     "resume_only_on_owner_request": true,
@@ -31477,9 +31548,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r154",
-        "avito_id": null,
+        "avito_id": 8474933470,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 155,
@@ -31489,9 +31563,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r155",
-        "avito_id": null,
+        "avito_id": 8611002882,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 158,
@@ -31501,9 +31578,12 @@
         "reference_minimum_penny": 450,
         "direction": "ml",
         "autoload_id": "ml-20261218-r158",
-        "avito_id": null,
+        "avito_id": 8551217357,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 6.5,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 159,
@@ -31513,9 +31593,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r159",
-        "avito_id": null,
+        "avito_id": 8510222302,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 160,
@@ -31525,9 +31608,12 @@
         "reference_minimum_penny": 400,
         "direction": "ml",
         "autoload_id": "ml-20261218-r160",
-        "avito_id": null,
+        "avito_id": 8565628561,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 4.0,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 161,
@@ -31537,9 +31623,12 @@
         "reference_minimum_penny": 600,
         "direction": "ml",
         "autoload_id": "ml-20261218-r161",
-        "avito_id": null,
+        "avito_id": 8476066700,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 163,
@@ -31549,9 +31638,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r163",
-        "avito_id": null,
+        "avito_id": 8460302947,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 164,
@@ -31561,9 +31653,12 @@
         "reference_minimum_penny": 600,
         "direction": "ml",
         "autoload_id": "ml-20261218-r164",
-        "avito_id": null,
+        "avito_id": 8548505286,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 165,
@@ -31573,9 +31668,12 @@
         "reference_minimum_penny": 600,
         "direction": "ml",
         "autoload_id": "ml-20261218-r165",
-        "avito_id": null,
+        "avito_id": 8619588717,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 166,
@@ -31585,9 +31683,12 @@
         "reference_minimum_penny": 600,
         "direction": "ml",
         "autoload_id": "ml-20261218-r166",
-        "avito_id": null,
+        "avito_id": 8475294946,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 167,
@@ -31597,9 +31698,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r167",
-        "avito_id": null,
+        "avito_id": 8564896837,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 169,
@@ -31609,9 +31713,12 @@
         "reference_minimum_penny": 600,
         "direction": "ml",
         "autoload_id": "ml-20261218-r169",
-        "avito_id": null,
+        "avito_id": 8538229708,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 170,
@@ -31621,9 +31728,12 @@
         "reference_minimum_penny": 600,
         "direction": "ml",
         "autoload_id": "ml-20261218-r170",
-        "avito_id": null,
+        "avito_id": 8497737337,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 171,
@@ -31633,9 +31743,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r171",
-        "avito_id": null,
+        "avito_id": 8475584364,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 172,
@@ -31645,9 +31758,12 @@
         "reference_minimum_penny": 600,
         "direction": "ml",
         "autoload_id": "ml-20261218-r172",
-        "avito_id": null,
+        "avito_id": 8649207130,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 173,
@@ -31657,9 +31773,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r173",
-        "avito_id": null,
+        "avito_id": 8476337216,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 175,
@@ -31669,9 +31788,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r175",
-        "avito_id": null,
+        "avito_id": 8569269580,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 177,
@@ -31681,9 +31803,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r177",
-        "avito_id": null,
+        "avito_id": 8648979735,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 178,
@@ -31693,9 +31818,12 @@
         "reference_minimum_penny": 400,
         "direction": "ml",
         "autoload_id": "ml-20261218-r178",
-        "avito_id": null,
+        "avito_id": 8648898522,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 4.0,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 179,
@@ -31705,9 +31833,12 @@
         "reference_minimum_penny": 600,
         "direction": "ml",
         "autoload_id": "ml-20261218-r179",
-        "avito_id": null,
+        "avito_id": 8672314454,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 180,
@@ -31717,9 +31848,12 @@
         "reference_minimum_penny": 600,
         "direction": "ml",
         "autoload_id": "ml-20261218-r180",
-        "avito_id": null,
+        "avito_id": 8551033430,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 181,
@@ -31729,9 +31863,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r181",
-        "avito_id": null,
+        "avito_id": 8559285375,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 182,
@@ -31741,9 +31878,12 @@
         "reference_minimum_penny": 900,
         "direction": "ml",
         "autoload_id": "ml-20261218-r182",
-        "avito_id": null,
+        "avito_id": 8551531949,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 183,
@@ -31753,9 +31893,12 @@
         "reference_minimum_penny": 1400,
         "direction": "ml",
         "autoload_id": "ml-20261218-r183",
-        "avito_id": null,
+        "avito_id": 8536140187,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 20.3,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 184,
@@ -31765,9 +31908,12 @@
         "reference_minimum_penny": 450,
         "direction": "ml",
         "autoload_id": "ml-20261218-r184",
-        "avito_id": null,
+        "avito_id": 8559533915,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 6.5,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 149,
@@ -31777,9 +31923,12 @@
         "reference_minimum_penny": 600,
         "direction": "programming",
         "autoload_id": "programming-20261218-r149",
-        "avito_id": null,
+        "avito_id": 8537825503,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 150,
@@ -31789,9 +31938,12 @@
         "reference_minimum_penny": 840,
         "direction": "programming",
         "autoload_id": "programming-20261218-r150",
-        "avito_id": null,
+        "avito_id": 8565141421,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 12.2,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 151,
@@ -31801,9 +31953,12 @@
         "reference_minimum_penny": 600,
         "direction": "programming",
         "autoload_id": "programming-20261218-r151",
-        "avito_id": null,
+        "avito_id": 8500571271,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 154,
@@ -31813,9 +31968,12 @@
         "reference_minimum_penny": 840,
         "direction": "programming",
         "autoload_id": "programming-20261218-r154",
-        "avito_id": null,
+        "avito_id": 8618451309,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 12.2,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 155,
@@ -31825,9 +31983,12 @@
         "reference_minimum_penny": 840,
         "direction": "programming",
         "autoload_id": "programming-20261218-r155",
-        "avito_id": null,
+        "avito_id": 8684995325,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 12.2,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 158,
@@ -31837,9 +31998,12 @@
         "reference_minimum_penny": 900,
         "direction": "programming",
         "autoload_id": "programming-20261218-r158",
-        "avito_id": null,
+        "avito_id": 8500094307,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 159,
@@ -31849,9 +32013,12 @@
         "reference_minimum_penny": 1070,
         "direction": "programming",
         "autoload_id": "programming-20261218-r159",
-        "avito_id": null,
+        "avito_id": 8498164533,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 15.5,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 160,
@@ -31861,9 +32028,12 @@
         "reference_minimum_penny": 370,
         "direction": "programming",
         "autoload_id": "programming-20261218-r160",
-        "avito_id": null,
+        "avito_id": 8476104161,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 3.7,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 161,
@@ -31873,9 +32043,12 @@
         "reference_minimum_penny": 920,
         "direction": "programming",
         "autoload_id": "programming-20261218-r161",
-        "avito_id": null,
+        "avito_id": 8573471615,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.3,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 163,
@@ -31885,9 +32058,12 @@
         "reference_minimum_penny": 840,
         "direction": "programming",
         "autoload_id": "programming-20261218-r163",
-        "avito_id": null,
+        "avito_id": 8613800994,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 12.2,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 164,
@@ -31897,9 +32073,12 @@
         "reference_minimum_penny": 560,
         "direction": "programming",
         "autoload_id": "programming-20261218-r164",
-        "avito_id": null,
+        "avito_id": 8548186603,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 165,
@@ -31909,9 +32088,12 @@
         "reference_minimum_penny": 560,
         "direction": "programming",
         "autoload_id": "programming-20261218-r165",
-        "avito_id": null,
+        "avito_id": 8497061423,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 166,
@@ -31921,9 +32103,12 @@
         "reference_minimum_penny": 1070,
         "direction": "programming",
         "autoload_id": "programming-20261218-r166",
-        "avito_id": null,
+        "avito_id": 8456652459,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 15.5,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 167,
@@ -31933,9 +32118,12 @@
         "reference_minimum_penny": 1070,
         "direction": "programming",
         "autoload_id": "programming-20261218-r167",
-        "avito_id": null,
+        "avito_id": 8564858415,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 15.5,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 169,
@@ -31945,9 +32133,12 @@
         "reference_minimum_penny": 920,
         "direction": "programming",
         "autoload_id": "programming-20261218-r169",
-        "avito_id": null,
+        "avito_id": 8538682693,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.3,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 170,
@@ -31957,9 +32148,12 @@
         "reference_minimum_penny": 560,
         "direction": "programming",
         "autoload_id": "programming-20261218-r170",
-        "avito_id": null,
+        "avito_id": 8498305431,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 8.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 171,
@@ -31969,9 +32163,12 @@
         "reference_minimum_penny": 840,
         "direction": "programming",
         "autoload_id": "programming-20261218-r171",
-        "avito_id": null,
+        "avito_id": 8456164237,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 12.2,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 172,
@@ -31981,9 +32178,12 @@
         "reference_minimum_penny": 920,
         "direction": "programming",
         "autoload_id": "programming-20261218-r172",
-        "avito_id": null,
+        "avito_id": 8510621472,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.3,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 173,
@@ -31993,9 +32193,12 @@
         "reference_minimum_penny": 1070,
         "direction": "programming",
         "autoload_id": "programming-20261218-r173",
-        "avito_id": null,
+        "avito_id": 8498548100,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 15.5,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 175,
@@ -32005,9 +32208,12 @@
         "reference_minimum_penny": 1070,
         "direction": "programming",
         "autoload_id": "programming-20261218-r175",
-        "avito_id": null,
+        "avito_id": 8649147526,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 15.5,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 177,
@@ -32017,9 +32223,12 @@
         "reference_minimum_penny": 1070,
         "direction": "programming",
         "autoload_id": "programming-20261218-r177",
-        "avito_id": null,
+        "avito_id": 8518401491,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 15.5,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 178,
@@ -32029,9 +32238,12 @@
         "reference_minimum_penny": 710,
         "direction": "programming",
         "autoload_id": "programming-20261218-r178",
-        "avito_id": null,
+        "avito_id": 8598601733,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 7.1,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 179,
@@ -32041,9 +32253,12 @@
         "reference_minimum_penny": 920,
         "direction": "programming",
         "autoload_id": "programming-20261218-r179",
-        "avito_id": null,
+        "avito_id": 8705533994,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 13.3,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 180,
@@ -32053,9 +32268,12 @@
         "reference_minimum_penny": 1070,
         "direction": "programming",
         "autoload_id": "programming-20261218-r180",
-        "avito_id": null,
+        "avito_id": 8558946438,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 15.5,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       },
       {
         "rank": 181,
@@ -32065,10 +32283,26 @@
         "reference_minimum_penny": 1070,
         "direction": "programming",
         "autoload_id": "programming-20261218-r181",
-        "avito_id": null,
+        "avito_id": 8536687242,
         "scheduled_at": "2026-12-18T17:56:32+03:00",
-        "state": "submitted"
+        "state": "active",
+        "bid_rub": 15.5,
+        "daily_limit_rub": null,
+        "pricing": "base_minimum_verified"
       }
-    ]
+    ],
+    "upload_id": 654488102,
+    "verified_at_moscow": "2026-12-18T18:09:26+03:00",
+    "active_after": 305,
+    "active_by_direction": {
+      "ml": 152,
+      "programming": 153,
+      "tutoring": 0
+    },
+    "paused_count": 71,
+    "active_in_batch": 50,
+    "verified_minimum_count": 50,
+    "unchanged_preexisting_count": 255,
+    "manual_promotion_count_new": 0
   }
 }
